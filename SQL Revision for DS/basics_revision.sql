@@ -1,19 +1,20 @@
 USE sql_basics_revision;
 
-CREATE TABLE employees (
+
+CREATE TABLE Emp_Data (
     employee_id INT PRIMARY KEY,
     employee_name VARCHAR(50),
     department VARCHAR(30),
     city VARCHAR(30),
     salary INT,
-    age INT,
+    age INT CHECK ( age >= 0 AND age <=99 ),
     experience INT,
     joining_date DATE,
     performance_rating DECIMAL(3,1),
     manager_id INT
 );
 
-INSERT INTO employees
+INSERT INTO Emp_Data
 (employee_id, employee_name, department, city, salary, age, experience, joining_date, performance_rating, manager_id)
 VALUES
 (101, 'Amit Sharma', 'IT', 'Pune', 55000, 24, 2, '2023-06-15', 4.2, 201),
@@ -32,4 +33,15 @@ VALUES
 (114, 'Anjali Mane', 'HR', 'Nashik', 47000, 24, 2, '2023-03-19', 3.7, 202),
 (115, 'Deepak Chavan', 'Sales', 'Mumbai', 50000, 27, 4, '2021-09-08', 4.2, 204);
 
-SELECT * FROM employees;
+
+SELECT * FROM Emp_Data;
+
+-- Create Table from Existing Table
+
+CREATE TABLE Sample AS
+SELECT Emp_Data.employee_name,Emp_Data.department,Emp_Data.salary
+FROM Emp_Data;
+
+SELECT * FROM Sample;
+
+
