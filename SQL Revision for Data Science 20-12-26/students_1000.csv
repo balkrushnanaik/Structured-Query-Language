@@ -1,0 +1,1001 @@
+first_name,last_name,date_of_birth,gender,email,mobile_number,department,admission_date,city,state,percentage,fees,is_active
+Dhruv,Saini,2003-07-31,Male,dhruv.saini.0001@students.example.com,0018337028,AI,2021-09-06,Kota,Rajasthan,94.58,26750.00,0
+Radhika,Londhe,2008-08-03,Female,radhika.londhe.0002@students.example.com,0060049017,AI,2025-09-17,Baramati,Maharashtra,84.34,58500.00,1
+Shruti,Gill,2008-08-15,Female,shruti.gill.0003@students.example.com,0022037804,ME,2026-09-24,Amritsar,Punjab,56.11,95000.00,1
+Jay,Borade,2006-09-21,Male,jay.borade.0004@students.example.com,0053253663,CE,2026-06-29,Kolhapur,Maharashtra,66.57,92000.00,1
+Manasi,Nayak,2005-05-23,Female,manasi.nayak.0005@students.example.com,0077332594,ME,2024-06-18,Dharwad,Karnataka,70.54,90000.00,1
+Aniket,Mahajan,2003-03-30,Male,aniket.mahajan.0006@students.example.com,0058065829,ME,2022-08-14,Satara,Maharashtra,86.31,85000.00,0
+Omkar,Raut,2002-07-16,Male,omkar.raut.0007@students.example.com,0081205406,CE,2022-07-07,Nashik,Maharashtra,74.23,41000.00,0
+Roshan,Borade,2003-03-08,Male,roshan.borade.0008@students.example.com,0043329692,CE,2022-07-30,Dhule,Maharashtra,74.51,82000.00,0
+Suraj,Singh,2008-10-24,Male,suraj.singh.0009@students.example.com,0087865878,CS,2026-09-05,Amritsar,Punjab,64.52,56250.00,1
+Swara,Chavan,2006-11-27,Female,swara.chavan.0010@students.example.com,0089857314,AI,2024-08-14,Thane,Maharashtra,71.08,114500.00,1
+Arjun,Goud,2006-02-19,Male,arjun.goud.0011@students.example.com,0039453461,CS,2024-08-20,Hyderabad,Telangana,58.40,107500.00,1
+Samarth,Shinde,2005-03-02,Male,samarth.shinde.0012@students.example.com,0052628385,AI,2024-08-06,Latur,Maharashtra,59.95,85875.00,1
+Shreya,Kamble,2008-11-19,Female,shreya.kamble.0013@students.example.com,0082446358,CS,2026-09-24,Solapur,Maharashtra,83.02,84375.00,1
+Arjun,Rao,2005-01-03,Male,arjun.rao.0014@students.example.com,0094612669,IT,2023-07-05,Hubballi,Karnataka,82.01,51250.00,1
+Arya,Shinde,2004-02-11,Female,arya.shinde.0015@students.example.com,0023508707,IT,2023-09-01,Nagpur,Maharashtra,75.78,102500.00,1
+Rakesh,Srivastava,2008-03-22,Male,rakesh.srivastava.0016@students.example.com,0081757349,E&TC,2026-09-15,Agra,Uttar Pradesh,92.13,99500.00,0
+Diya,Chavan,2002-09-26,Female,diya.chavan.0017@students.example.com,0070435878,E&TC,2022-08-17,Nanded,Maharashtra,47.94,67125.00,0
+Sara,Wagh,2003-01-30,Female,sara.wagh.0018@students.example.com,0043461353,IT,2022-08-18,Jalgaon,Maharashtra,85.07,100000.00,0
+Samarth,Ghadge,2008-12-11,Male,samarth.ghadge.0019@students.example.com,0038094349,CS,2026-09-15,Satara,Maharashtra,54.77,112500.00,1
+Sameer,Kadam,2003-03-20,Male,sameer.kadam.0020@students.example.com,0063506392,ME,2021-06-16,Mumbai,Maharashtra,87.30,82500.00,0
+Parth,Choudhary,2006-06-16,Male,parth.choudhary.0021@students.example.com,0039311708,ME,2025-07-20,Gwalior,Madhya Pradesh,46.75,92500.00,1
+Chaitali,More,2003-01-30,Female,chaitali.more.0022@students.example.com,0078554672,AI,2022-06-16,Kolhapur,Maharashtra,72.45,109500.00,0
+Sneha,Desai,2005-02-21,Female,sneha.desai.0023@students.example.com,0078554115,CS,2024-07-26,Gandhinagar,Gujarat,68.05,107500.00,1
+Sujata,Raju,2005-07-01,Female,sujata.raju.0024@students.example.com,0052881976,CE,2025-08-10,Nizamabad,Telangana,67.46,89500.00,1
+Om,Nimbalkar,2004-06-29,Male,om.nimbalkar.0025@students.example.com,0020052888,IT,2022-09-13,Pune,Maharashtra,72.52,100000.00,0
+Gaurav,Sharma,2007-10-11,Male,gaurav.sharma.0026@students.example.com,0081776335,CS,2026-07-02,Varanasi,Uttar Pradesh,72.08,112500.00,1
+Krishna,Gore,2004-11-28,Male,krishna.gore.0027@students.example.com,0056011870,AI,2024-08-11,Amravati,Maharashtra,67.89,57250.00,1
+Avinash,Gore,2006-05-05,Male,avinash.gore.0028@students.example.com,0095835024,IT,2025-07-27,Jalgaon,Maharashtra,84.47,107500.00,1
+Arya,Gore,2006-01-31,Female,arya.gore.0029@students.example.com,0084996906,AI,2025-06-21,Nanded,Maharashtra,58.57,117000.00,1
+Meera,Kulkarni,2003-09-17,Female,meera.kulkarni.0030@students.example.com,0057873436,E&TC,2022-09-12,Parbhani,Maharashtra,74.67,89500.00,0
+Tushar,Salunkhe,2005-09-22,Male,tushar.salunkhe.0031@students.example.com,0050221209,CE,2023-09-07,Satara,Maharashtra,93.51,42250.00,1
+Esha,More,2005-01-12,Female,esha.more.0032@students.example.com,0079193503,CS,2022-08-29,Latur,Maharashtra,92.99,102500.00,0
+Sanket,Patil,2006-05-30,Male,sanket.patil.0033@students.example.com,0032000086,AI,2024-07-08,Ahilyanagar,Maharashtra,80.88,114500.00,1
+Akash,Prabhu,2006-08-28,Male,akash.prabhu.0034@students.example.com,0014290175,CE,2024-09-15,Vijayapura,Karnataka,69.40,87000.00,1
+Arjun,Verma,2002-08-31,Male,arjun.verma.0035@students.example.com,0088928279,CE,2022-07-16,Ujjain,Madhya Pradesh,66.61,82000.00,0
+Roshan,Nayak,2005-06-12,Male,roshan.nayak.0036@students.example.com,0073050718,CE,2024-08-31,Bengaluru,Karnataka,72.64,43500.00,1
+Esha,Koli,2005-10-23,Female,esha.koli.0037@students.example.com,0066151405,CE,2023-09-14,Nashik,Maharashtra,81.72,84500.00,1
+Meera,Mishra,2002-09-22,Female,meera.mishra.0038@students.example.com,0067719760,ME,2022-08-02,Ujjain,Madhya Pradesh,68.50,85000.00,0
+Krishna,Bendre,2009-05-02,Male,krishna.bendre.0039@students.example.com,0039090555,IT,2026-06-29,Kolhapur,Maharashtra,76.07,110000.00,1
+Swara,Sawant,2006-01-11,Female,swara.sawant.0040@students.example.com,0083711233,ME,2025-08-24,Thane,Maharashtra,64.48,92500.00,1
+Gaurav,Shinde,2008-04-11,Male,gaurav.shinde.0041@students.example.com,0048744963,CS,2026-08-16,Nanded,Maharashtra,63.06,112500.00,1
+Akanksha,Kulkarni,2004-03-22,Female,akanksha.kulkarni.0042@students.example.com,0015515529,CS,2022-07-06,Belagavi,Karnataka,55.61,102500.00,0
+Chinmay,Kulkarni,2003-05-29,Male,chinmay.kulkarni.0043@students.example.com,0044194844,AI,2023-06-17,Mumbai,Maharashtra,61.89,56000.00,1
+Pranali,Shinde,2006-02-11,Female,pranali.shinde.0044@students.example.com,0047950714,CS,2025-07-19,Mumbai,Maharashtra,60.18,110000.00,1
+Vaibhav,Sutar,2004-01-15,Male,vaibhav.sutar.0045@students.example.com,0082254432,IT,2023-09-11,Ahilyanagar,Maharashtra,53.74,102500.00,1
+Dhruv,Salunkhe,2005-03-19,Male,dhruv.salunkhe.0046@students.example.com,0036188587,IT,2025-07-25,Nanded,Maharashtra,71.64,80625.00,1
+Ishaan,Sutar,2006-08-27,Male,ishaan.sutar.0047@students.example.com,0018614429,E&TC,2025-08-10,Thane,Maharashtra,42.11,48500.00,0
+Mihir,Deshpande,2001-05-15,Male,mihir.deshpande.0048@students.example.com,0049776964,E&TC,2021-07-02,Thane,Maharashtra,70.91,87000.00,0
+Vedika,Joshi,2007-03-05,Female,vedika.joshi.0049@students.example.com,0081783912,IT,2026-07-24,Chhatrapati Sambhajinagar,Maharashtra,77.34,82500.00,1
+Mayur,Iyer,2005-07-04,Male,mayur.iyer.0050@students.example.com,0041143077,CS,2023-08-12,Salem,Tamil Nadu,71.50,105000.00,1
+Prem,Shah,2006-12-13,Male,prem.shah.0051@students.example.com,0036981696,CS,2025-07-29,Jamnagar,Gujarat,78.69,55000.00,1
+Amol,Bhatt,2004-10-25,Male,amol.bhatt.0052@students.example.com,0063467757,IT,2024-07-17,Ahmedabad,Gujarat,67.73,105000.00,1
+Ankita,Singh,2006-12-04,Female,ankita.singh.0053@students.example.com,0020193997,E&TC,2026-06-22,Amritsar,Punjab,65.06,99500.00,1
+Vaishnavi,Khale,2004-06-17,Female,vaishnavi.khale.0054@students.example.com,0047738686,CE,2023-09-14,Nagpur,Maharashtra,59.44,84500.00,1
+Avinash,Kamath,2006-12-10,Male,avinash.kamath.0055@students.example.com,0027489424,IT,2025-06-30,Mangaluru,Karnataka,56.52,53750.00,1
+Vandana,Koli,2007-01-02,Female,vandana.koli.0056@students.example.com,0064264378,AI,2026-07-05,Kolhapur,Maharashtra,73.64,119500.00,1
+Niraj,Gokhale,2008-02-29,Male,niraj.gokhale.0057@students.example.com,0090727757,ME,2025-08-24,Amravati,Maharashtra,73.55,92500.00,1
+Parth,Meena,2003-10-18,Male,parth.meena.0058@students.example.com,0015848229,CS,2022-07-31,Udaipur,Rajasthan,61.47,102500.00,0
+Harshal,Shirodkar,2005-08-12,Male,harshal.shirodkar.0059@students.example.com,0020158531,IT,2025-08-24,Mumbai,Maharashtra,93.46,107500.00,1
+Fatima,Deshpande,2006-02-14,Female,fatima.deshpande.0060@students.example.com,0032166364,CS,2026-06-21,Akola,Maharashtra,71.38,112500.00,1
+Sahil,Sapkal,2005-01-11,Male,sahil.sapkal.0061@students.example.com,0024386064,AI,2023-08-23,Dhule,Maharashtra,81.06,112000.00,1
+Rajeshwari,Pansare,2002-08-24,Female,rajeshwari.pansare.0062@students.example.com,0041719827,ME,2022-08-05,Mumbai,Maharashtra,65.37,21250.00,0
+Shweta,Shukla,2007-05-31,Female,shweta.shukla.0063@students.example.com,0054950602,CS,2024-06-27,Akola,Maharashtra,79.20,80625.00,1
+Piyush,Raju,2007-09-24,Male,piyush.raju.0064@students.example.com,0097617951,E&TC,2026-08-15,Hyderabad,Telangana,51.05,49750.00,1
+Khushi,Londhe,2005-07-24,Female,khushi.londhe.0065@students.example.com,0039066874,E&TC,2024-06-16,Satara,Maharashtra,75.63,94500.00,1
+Aryan,Joshi,2007-11-17,Male,aryan.joshi.0066@students.example.com,0091676855,AI,2025-06-17,Amravati,Maharashtra,87.92,117000.00,1
+Suraj,Sutar,2006-06-10,Male,suraj.sutar.0067@students.example.com,0048742207,IT,2026-07-18,Nagpur,Maharashtra,71.50,110000.00,1
+Amol,Nimbalkar,2004-09-05,Male,amol.nimbalkar.0068@students.example.com,0026448458,IT,2021-09-18,Wardha,Maharashtra,77.00,97500.00,0
+Sujata,Kamath,2005-07-13,Female,sujata.kamath.0069@students.example.com,0028812792,CS,2024-08-10,Dharwad,Karnataka,46.10,26875.00,1
+Sakshi,Khale,2006-05-29,Female,sakshi.khale.0070@students.example.com,0059027898,CE,2024-08-08,Solapur,Maharashtra,74.28,65250.00,1
+Harshada,Sane,2009-05-14,Female,harshada.sane.0071@students.example.com,0096414831,CE,2026-08-25,Kolhapur,Maharashtra,89.65,92000.00,1
+Shashank,Jadhav,2008-05-27,Male,shashank.jadhav.0072@students.example.com,0060498796,ME,2025-08-01,Nashik,Maharashtra,65.29,69375.00,1
+Arpita,Desai,2006-07-17,Female,arpita.desai.0073@students.example.com,0080122069,CE,2025-09-07,Vadodara,Gujarat,80.24,44750.00,1
+Ram,Desai,2007-06-17,Male,ram.desai.0074@students.example.com,0084738453,CS,2024-07-27,Belagavi,Karnataka,67.63,107500.00,1
+Neha,Kapse,2002-08-03,Female,neha.kapse.0075@students.example.com,0043656782,CE,2021-07-07,Kolhapur,Maharashtra,46.04,79500.00,0
+Amit,Damle,2003-02-03,Male,amit.damle.0076@students.example.com,0050253124,AI,2022-06-23,Amravati,Maharashtra,83.05,109500.00,0
+Nikhil,Dhumal,2003-03-18,Male,nikhil.dhumal.0077@students.example.com,0079532030,IT,2023-07-08,Kolhapur,Maharashtra,80.38,25625.00,1
+Priya,Dhumal,2004-08-17,Female,priya.dhumal.0078@students.example.com,0034095318,CS,2024-06-29,Dhule,Maharashtra,91.85,107500.00,1
+Prasad,Meena,2003-03-03,Male,prasad.meena.0079@students.example.com,0093651535,IT,2022-07-20,Jaipur,Rajasthan,80.34,50000.00,0
+Darshan,Rathore,2002-12-09,Male,darshan.rathore.0080@students.example.com,0031866952,ME,2021-08-12,Ajmer,Rajasthan,59.63,82500.00,0
+Anushka,Kapse,2005-02-28,Female,anushka.kapse.0081@students.example.com,0017209354,CE,2024-07-01,Latur,Maharashtra,65.51,87000.00,1
+Manish,Gholap,2006-12-30,Male,manish.gholap.0082@students.example.com,0020042772,ME,2025-08-28,Mumbai,Maharashtra,75.18,92500.00,1
+Vedant,Rao,2003-11-05,Male,vedant.rao.0083@students.example.com,0029956505,CE,2023-08-28,Warangal,Telangana,61.48,42250.00,1
+Vinay,Shinde,2006-05-05,Male,vinay.shinde.0084@students.example.com,0068868850,ME,2026-09-23,Ratnagiri,Maharashtra,70.92,95000.00,1
+Sara,Shukla,2002-05-22,Female,sara.shukla.0085@students.example.com,0021781838,CS,2022-09-05,Pimpri-Chinchwad,Maharashtra,99.95,102500.00,0
+Om,Khale,2004-04-07,Male,om.khale.0086@students.example.com,0059832530,AI,2022-07-22,Nanded,Maharashtra,65.02,109500.00,0
+Pranav,Dubey,2005-12-29,Male,pranav.dubey.0087@students.example.com,0060133060,IT,2024-09-06,Indore,Madhya Pradesh,79.26,105000.00,1
+Avinash,Meena,2003-07-07,Male,avinash.meena.0088@students.example.com,0045673332,ME,2021-09-21,Udaipur,Rajasthan,70.74,20625.00,0
+Harshal,Kharat,2004-07-19,Male,harshal.kharat.0089@students.example.com,0064326113,CE,2022-07-07,Ahilyanagar,Maharashtra,91.64,82000.00,0
+Nilesh,Mohite,2003-08-19,Male,nilesh.mohite.0090@students.example.com,0048244858,CS,2023-08-30,Beed,Maharashtra,65.65,105000.00,1
+Prasad,Pereira,2004-10-06,Male,prasad.pereira.0091@students.example.com,0029968845,E&TC,2024-07-02,Panaji,Goa,72.39,94500.00,1
+Sarang,Shirole,2007-04-04,Male,sarang.shirole.0092@students.example.com,0055974209,E&TC,2024-08-05,Baramati,Maharashtra,70.58,94500.00,1
+Vikas,Reddy,2006-03-03,Male,vikas.reddy.0093@students.example.com,0092670619,AI,2025-08-23,Bengaluru,Karnataka,85.20,117000.00,1
+Rucha,Soni,2007-03-07,Female,rucha.soni.0094@students.example.com,0051128055,AI,2025-07-08,Indore,Madhya Pradesh,64.64,117000.00,1
+Sahil,Desai,2008-04-01,Male,sahil.desai.0095@students.example.com,0066474907,CE,2025-07-08,Vadodara,Gujarat,79.52,67125.00,1
+Radhika,Shinde,2003-07-19,Female,radhika.shinde.0096@students.example.com,0057035272,AI,2022-08-24,Dhule,Maharashtra,63.76,54750.00,0
+Vedika,Kapse,2002-07-08,Female,vedika.kapse.0097@students.example.com,0080750365,IT,2022-07-31,Pimpri-Chinchwad,Maharashtra,70.77,100000.00,0
+Siddharth,Sapkal,2007-04-11,Male,siddharth.sapkal.0098@students.example.com,0060122496,CS,2025-06-22,Beed,Maharashtra,70.87,27500.00,1
+Atharva,Sawant,2004-02-25,Male,atharva.sawant.0099@students.example.com,0078586565,CS,2022-08-12,Sangli,Maharashtra,93.67,102500.00,0
+Pranav,Gill,2004-04-01,Male,pranav.gill.0100@students.example.com,0092618522,CS,2024-08-12,Jalandhar,Punjab,67.01,107500.00,1
+Vaishnavi,Bose,2005-08-14,Female,vaishnavi.bose.0101@students.example.com,0017882540,IT,2025-07-31,Siliguri,West Bengal,92.06,107500.00,1
+Pranav,Shah,2001-06-12,Male,pranav.shah.0102@students.example.com,0027922335,AI,2021-09-22,Vadodara,Gujarat,69.20,107000.00,0
+Anjali,Gawande,2004-10-29,Female,anjali.gawande.0103@students.example.com,0085437426,ME,2023-06-16,Dhule,Maharashtra,82.04,87500.00,0
+Sayali,Gandhi,2004-06-06,Female,sayali.gandhi.0104@students.example.com,0044847733,IT,2023-09-10,Jamnagar,Gujarat,86.03,102500.00,1
+Ayesha,Meena,2003-04-14,Female,ayesha.meena.0105@students.example.com,0068255211,CS,2022-09-09,Udaipur,Rajasthan,81.59,102500.00,0
+Vinay,Parmar,2006-10-07,Male,vinay.parmar.0106@students.example.com,0038692715,AI,2025-07-30,Rajkot,Gujarat,61.20,117000.00,1
+Sonali,Shinde,2005-01-01,Female,sonali.shinde.0107@students.example.com,0052873726,ME,2024-09-11,Mumbai,Maharashtra,84.81,90000.00,1
+Karthik,Gholap,2003-05-26,Male,karthik.gholap.0108@students.example.com,0051093417,IT,2021-08-18,Pune,Maharashtra,63.80,97500.00,0
+Sana,Saini,2006-02-23,Female,sana.saini.0109@students.example.com,0082463047,IT,2025-06-17,Jaipur,Rajasthan,60.45,107500.00,1
+Kritika,Bansal,2004-07-31,Female,kritika.bansal.0110@students.example.com,0014600486,CS,2022-06-28,Ludhiana,Punjab,85.42,76875.00,0
+Esha,Bhatt,2001-05-11,Female,esha.bhatt.0111@students.example.com,0023225907,E&TC,2021-08-01,Vadodara,Gujarat,70.29,43500.00,0
+Sachin,Londhe,2006-06-27,Male,sachin.londhe.0112@students.example.com,0098884544,AI,2024-06-28,Baramati,Maharashtra,93.33,57250.00,1
+Karan,Damle,2008-02-11,Male,karan.damle.0113@students.example.com,0075745105,IT,2026-08-14,Dhule,Maharashtra,71.95,110000.00,1
+Mihir,Patekar,2002-02-19,Male,mihir.patekar.0114@students.example.com,0068750931,IT,2021-09-05,Solapur,Maharashtra,66.59,97500.00,0
+Priya,Phadke,2002-08-04,Female,priya.phadke.0115@students.example.com,0016888991,AI,2021-08-23,Amravati,Maharashtra,87.79,80250.00,0
+Vaibhav,Bhosale,2008-08-04,Male,vaibhav.bhosale.0116@students.example.com,0032309363,AI,2026-07-19,Solapur,Maharashtra,79.06,29875.00,1
+Rajeshwari,Singh,2007-03-17,Female,rajeshwari.singh.0117@students.example.com,0093271976,AI,2026-06-17,Ajmer,Rajasthan,87.41,119500.00,1
+Aditi,Nimbalkar,2008-10-26,Female,aditi.nimbalkar.0118@students.example.com,0055984800,CE,2026-07-15,Kolhapur,Maharashtra,72.04,92000.00,1
+Vedant,Gandhi,2001-06-25,Male,vedant.gandhi.0119@students.example.com,0049020775,IT,2021-09-09,Surat,Gujarat,79.68,97500.00,0
+Avinash,Iyer,2007-06-14,Male,avinash.iyer.0120@students.example.com,0090463538,IT,2025-09-21,Madurai,Tamil Nadu,65.80,26875.00,1
+Bhavesh,Soni,2004-02-03,Male,bhavesh.soni.0121@students.example.com,0063741755,CE,2021-08-22,Ujjain,Madhya Pradesh,74.75,59625.00,0
+Rajeshwari,Gill,2004-01-24,Female,rajeshwari.gill.0122@students.example.com,0039877206,CS,2023-08-08,Jalandhar,Punjab,77.69,105000.00,1
+Sumit,Choudhary,2003-06-29,Male,sumit.choudhary.0123@students.example.com,0048833101,ME,2023-06-28,Bhopal,Madhya Pradesh,69.18,87500.00,1
+Samarth,Joseph,2006-02-15,Male,samarth.joseph.0124@students.example.com,0091591077,ME,2025-09-14,Kochi,Kerala,68.35,69375.00,1
+Sachin,Choudhary,2007-09-29,Male,sachin.choudhary.0125@students.example.com,0015786376,AI,2025-09-21,Bhopal,Madhya Pradesh,80.46,117000.00,0
+Arpita,Ghadge,2005-04-30,Female,arpita.ghadge.0126@students.example.com,0027142039,IT,2023-09-20,Nashik,Maharashtra,99.95,102500.00,1
+Ankita,Dhumal,2006-11-22,Female,ankita.dhumal.0127@students.example.com,0018703636,ME,2025-07-17,Ahilyanagar,Maharashtra,78.57,92500.00,1
+Rajat,Reddy,2007-01-24,Male,rajat.reddy.0128@students.example.com,0022463058,CS,2024-07-17,Mysuru,Karnataka,62.66,107500.00,1
+Atharva,Shirodkar,2002-10-14,Male,atharva.shirodkar.0129@students.example.com,0014659191,E&TC,2021-06-21,Solapur,Maharashtra,86.66,87000.00,0
+Sanika,Varma,2008-01-30,Female,sanika.varma.0130@students.example.com,0084431937,CS,2025-09-15,Hyderabad,Telangana,71.67,27500.00,1
+Yashika,Sane,2006-05-31,Female,yashika.sane.0131@students.example.com,0026989350,CS,2023-09-11,Kolhapur,Maharashtra,59.52,78750.00,1
+Vinay,Sutar,2007-08-30,Male,vinay.sutar.0132@students.example.com,0059045974,CE,2025-08-18,Pune,Maharashtra,89.45,89500.00,0
+Amit,Pawar,2007-02-13,Male,amit.pawar.0133@students.example.com,0039694095,AI,2024-07-13,Dhule,Maharashtra,77.13,114500.00,1
+Sarang,Nair,2005-03-08,Male,sarang.nair.0134@students.example.com,0024524815,CS,2022-07-13,Kozhikode,Kerala,67.50,102500.00,0
+Soham,Khan,2003-06-28,Male,soham.khan.0135@students.example.com,0051075880,AI,2021-07-22,Agra,Uttar Pradesh,71.09,107000.00,0
+Akanksha,Jagtap,2002-10-21,Female,akanksha.jagtap.0136@students.example.com,0080009598,CS,2021-07-05,Parbhani,Maharashtra,89.30,100000.00,0
+Aditi,Deshpande,2002-06-16,Female,aditi.deshpande.0137@students.example.com,0038193076,ME,2022-08-09,Nanded,Maharashtra,67.41,85000.00,0
+Yash,Damle,2002-08-28,Male,yash.damle.0138@students.example.com,0028175348,AI,2022-08-27,Pune,Maharashtra,62.45,82125.00,0
+Prem,Nair,2008-02-06,Male,prem.nair.0139@students.example.com,0043646527,IT,2025-06-24,Kozhikode,Kerala,69.48,107500.00,1
+Pranav,Gupta,2008-10-31,Male,pranav.gupta.0140@students.example.com,0028588537,CS,2026-09-01,Ujjain,Madhya Pradesh,72.02,112500.00,1
+Kunal,Nambiar,2006-09-16,Male,kunal.nambiar.0141@students.example.com,0027317515,CE,2026-06-18,Kochi,Kerala,74.49,46000.00,1
+Hrithik,Deshmukh,2001-02-25,Male,hrithik.deshmukh.0142@students.example.com,0078432254,CE,2021-06-27,Solapur,Maharashtra,85.74,79500.00,0
+Dhriti,Agarwal,2007-01-25,Female,dhriti.agarwal.0143@students.example.com,0059814309,IT,2025-09-02,Jodhpur,Rajasthan,70.12,107500.00,1
+Hrithik,Hegde,2004-09-03,Male,hrithik.hegde.0144@students.example.com,0025575954,IT,2023-09-04,Mysuru,Karnataka,71.18,102500.00,1
+Yash,Modi,2001-06-07,Male,yash.modi.0145@students.example.com,0031615358,IT,2021-09-01,Jamnagar,Gujarat,77.66,73125.00,0
+Yashika,Jagtap,2003-08-24,Female,yashika.jagtap.0146@students.example.com,0019481248,ME,2022-06-28,Parbhani,Maharashtra,88.37,85000.00,0
+Megha,Singh,2006-10-24,Female,megha.singh.0147@students.example.com,0043666124,AI,2025-09-19,Jalandhar,Punjab,67.40,87750.00,1
+Sanjana,Deshpande,2004-06-09,Female,sanjana.deshpande.0148@students.example.com,0014829683,CS,2024-08-23,Baramati,Maharashtra,81.95,107500.00,1
+Megha,Raman,2004-09-01,Female,megha.raman.0149@students.example.com,0039474964,CE,2024-07-14,Coimbatore,Tamil Nadu,47.77,43500.00,1
+Shreyas,Rathore,2007-05-05,Male,shreyas.rathore.0150@students.example.com,0060301833,E&TC,2026-08-17,Ajmer,Rajasthan,58.11,99500.00,1
+Rucha,Gaikwad,2003-08-31,Female,rucha.gaikwad.0151@students.example.com,0089718753,CS,2022-06-21,Beed,Maharashtra,66.21,102500.00,0
+Tanmay,Kadam,2001-03-15,Male,tanmay.kadam.0152@students.example.com,0035602522,IT,2021-07-06,Akola,Maharashtra,72.23,97500.00,0
+Komal,Gowda,2006-01-13,Female,komal.gowda.0153@students.example.com,0058635764,CS,2024-08-03,Mysuru,Karnataka,57.51,107500.00,1
+Esha,Kumar,2007-05-08,Female,esha.kumar.0154@students.example.com,0030664691,ME,2026-08-15,Salem,Tamil Nadu,71.39,71250.00,1
+Swara,Pawar,2004-01-23,Female,swara.pawar.0155@students.example.com,0017104509,AI,2023-06-17,Baramati,Maharashtra,90.81,112000.00,1
+Samiksha,Balaji,2004-10-31,Female,samiksha.balaji.0156@students.example.com,0017803120,CS,2022-09-06,Coimbatore,Tamil Nadu,66.90,102500.00,0
+Rucha,Pereira,2004-07-01,Female,rucha.pereira.0157@students.example.com,0021782145,ME,2021-07-27,Margao,Goa,70.38,41250.00,0
+Nidhi,Shah,2005-02-19,Female,nidhi.shah.0158@students.example.com,0057920288,CE,2022-07-20,Rajkot,Gujarat,79.03,82000.00,0
+Rushikesh,Modi,2004-04-04,Male,rushikesh.modi.0159@students.example.com,0071827239,CS,2024-07-11,Rajkot,Gujarat,75.37,107500.00,1
+Parth,Kshirsagar,2003-04-17,Male,parth.kshirsagar.0160@students.example.com,0066334123,IT,2021-07-11,Nagpur,Maharashtra,65.98,97500.00,0
+Dev,Choudhary,2007-09-23,Male,dev.choudhary.0161@students.example.com,0035173171,E&TC,2025-09-02,Bhopal,Madhya Pradesh,71.66,97000.00,1
+Karan,Kadam,2004-04-29,Male,karan.kadam.0162@students.example.com,0067867664,IT,2023-09-07,Latur,Maharashtra,77.50,51250.00,1
+Sachin,Krishnan,2009-07-18,Male,sachin.krishnan.0163@students.example.com,0046226529,AI,2026-08-16,Salem,Tamil Nadu,93.16,119500.00,1
+Arpita,Phadke,2007-08-09,Female,arpita.phadke.0164@students.example.com,0074313589,CE,2025-09-07,Amravati,Maharashtra,72.09,44750.00,1
+Sachin,Gore,2006-11-29,Male,sachin.gore.0165@students.example.com,0056642644,E&TC,2024-09-17,Ratnagiri,Maharashtra,84.25,47250.00,1
+Ajay,Bhagat,2004-06-26,Male,ajay.bhagat.0166@students.example.com,0061018665,ME,2022-07-26,Ratnagiri,Maharashtra,65.10,42500.00,0
+Anushka,Gaikwad,2007-10-11,Female,anushka.gaikwad.0167@students.example.com,0091501589,CE,2026-09-19,Amravati,Maharashtra,70.77,92000.00,1
+Atharva,Bhatt,2007-01-25,Male,atharva.bhatt.0168@students.example.com,0023097053,CS,2024-07-20,Gandhinagar,Gujarat,89.01,107500.00,1
+Yash,Patekar,2008-08-17,Male,yash.patekar.0169@students.example.com,0068811168,CS,2026-09-08,Sangli,Maharashtra,60.88,112500.00,1
+Sahil,Patekar,2005-03-26,Male,sahil.patekar.0170@students.example.com,0044578167,E&TC,2025-06-28,Satara,Maharashtra,80.56,97000.00,1
+Manasi,Dhumal,2001-06-04,Female,manasi.dhumal.0171@students.example.com,0097245645,ME,2021-09-22,Nanded,Maharashtra,69.03,82500.00,0
+Prasad,Kulkarni,2003-10-08,Male,prasad.kulkarni.0172@students.example.com,0061597654,AI,2023-09-10,Ratnagiri,Maharashtra,83.12,112000.00,1
+Sanika,Rao,2005-08-13,Female,sanika.rao.0173@students.example.com,0041062187,ME,2024-08-15,Hubballi,Karnataka,52.03,45000.00,1
+Suhani,Raut,2004-08-13,Female,suhani.raut.0174@students.example.com,0040897911,E&TC,2024-07-02,Baramati,Maharashtra,64.94,94500.00,1
+Dhriti,Chavan,2009-08-06,Female,dhriti.chavan.0175@students.example.com,0026822423,CS,2026-09-12,Parbhani,Maharashtra,69.35,112500.00,1
+Atharva,Hegde,2008-11-04,Male,atharva.hegde.0176@students.example.com,0064515461,AI,2026-08-25,Mangaluru,Karnataka,55.06,59750.00,1
+Priya,Gaikwad,2008-01-19,Female,priya.gaikwad.0177@students.example.com,0055154299,ME,2025-06-18,Amravati,Maharashtra,66.48,69375.00,1
+Gayatri,Pandey,2007-11-14,Female,gayatri.pandey.0178@students.example.com,0042069348,AI,2026-07-28,Noida,Uttar Pradesh,75.61,119500.00,1
+Tanvi,Shinde,2008-06-16,Female,tanvi.shinde.0179@students.example.com,0037039841,ME,2025-07-22,Beed,Maharashtra,76.74,69375.00,1
+Vaishnavi,Goud,2007-05-11,Female,vaishnavi.goud.0180@students.example.com,0044758971,IT,2026-07-17,Nizamabad,Telangana,75.39,55000.00,0
+Pratiksha,Wagh,2005-06-12,Female,pratiksha.wagh.0181@students.example.com,0025220005,IT,2023-07-07,Akola,Maharashtra,63.51,102500.00,1
+Nilesh,Gokhale,2003-04-30,Male,nilesh.gokhale.0182@students.example.com,0029962558,IT,2023-08-22,Parbhani,Maharashtra,66.66,102500.00,1
+Zaid,Shinde,2005-10-28,Male,zaid.shinde.0183@students.example.com,0037460023,CE,2023-09-03,Jalna,Maharashtra,71.32,42250.00,1
+Viraj,Shinde,2003-01-01,Male,viraj.shinde.0184@students.example.com,0011465099,CS,2022-07-25,Akola,Maharashtra,62.38,102500.00,0
+Yashasvi,Bansal,2003-03-16,Female,yashasvi.bansal.0185@students.example.com,0052196172,CE,2022-08-14,Ludhiana,Punjab,96.46,82000.00,0
+Ganesh,Rajan,2007-10-19,Male,ganesh.rajan.0186@students.example.com,0069285250,ME,2025-09-03,Coimbatore,Tamil Nadu,84.64,92500.00,1
+Raj,Bhagat,2005-05-16,Male,raj.bhagat.0187@students.example.com,0058593924,CS,2024-09-13,Solapur,Maharashtra,68.85,107500.00,1
+Neha,Iyer,2006-01-03,Female,neha.iyer.0188@students.example.com,0079878250,CS,2024-07-06,Coimbatore,Tamil Nadu,65.86,107500.00,1
+Anirudh,Londhe,2004-11-14,Male,anirudh.londhe.0189@students.example.com,0047633897,AI,2024-08-27,Nashik,Maharashtra,84.66,114500.00,1
+Yashika,Koli,2006-03-16,Female,yashika.koli.0190@students.example.com,0038004473,CS,2026-06-20,Parbhani,Maharashtra,45.27,112500.00,0
+Rutuja,Phadke,2006-06-11,Female,rutuja.phadke.0191@students.example.com,0015777384,CS,2026-08-16,Latur,Maharashtra,77.27,56250.00,1
+Riya,Balaji,2008-12-04,Female,riya.balaji.0192@students.example.com,0086600903,E&TC,2026-09-04,Coimbatore,Tamil Nadu,65.64,99500.00,1
+Manish,Salunkhe,2007-01-29,Male,manish.salunkhe.0193@students.example.com,0050764811,ME,2024-07-30,Wardha,Maharashtra,69.18,67500.00,1
+Om,Khairnar,2004-07-28,Male,om.khairnar.0194@students.example.com,0018616831,CS,2023-09-11,Beed,Maharashtra,61.36,105000.00,1
+Aditi,Kadam,2003-02-17,Female,aditi.kadam.0195@students.example.com,0010503192,AI,2021-08-26,Ahilyanagar,Maharashtra,59.80,53500.00,0
+Rahul,Bhagat,2006-07-29,Male,rahul.bhagat.0196@students.example.com,0080824395,ME,2025-09-15,Satara,Maharashtra,60.35,46250.00,1
+Prathamesh,Bendre,2005-01-13,Male,prathamesh.bendre.0197@students.example.com,0088424593,IT,2023-07-07,Satara,Maharashtra,66.89,102500.00,1
+Manish,Kadam,2004-07-07,Male,manish.kadam.0198@students.example.com,0058616474,CS,2024-09-18,Sangli,Maharashtra,73.71,53750.00,1
+Nandini,Sharma,2004-06-18,Female,nandini.sharma.0199@students.example.com,0073816034,IT,2024-06-26,Ujjain,Madhya Pradesh,75.40,105000.00,1
+Shweta,Londhe,2007-01-07,Female,shweta.londhe.0200@students.example.com,0076099070,CS,2024-08-18,Akola,Maharashtra,60.26,80625.00,1
+Yashika,Naidu,2007-09-03,Female,yashika.naidu.0201@students.example.com,0080846328,CS,2026-07-12,Karimnagar,Telangana,53.85,56250.00,1
+Hrithik,Yadav,2005-08-08,Male,hrithik.yadav.0202@students.example.com,0067419665,CS,2023-06-18,Ujjain,Madhya Pradesh,67.07,105000.00,1
+Akanksha,Mane,2006-11-21,Female,akanksha.mane.0203@students.example.com,0020306561,E&TC,2024-09-06,Ratnagiri,Maharashtra,75.89,23625.00,1
+Sonali,Srivastava,2005-10-11,Female,sonali.srivastava.0204@students.example.com,0018316544,ME,2023-07-17,Kanpur,Uttar Pradesh,59.43,43750.00,1
+Bhavana,Khot,2007-08-10,Female,bhavana.khot.0205@students.example.com,0062790617,AI,2024-09-22,Mumbai,Maharashtra,89.63,57250.00,1
+Siddharth,Bhosale,2006-04-30,Male,siddharth.bhosale.0206@students.example.com,0098025257,E&TC,2026-06-16,Latur,Maharashtra,65.07,99500.00,1
+Rajeshwari,Joshi,2007-04-09,Female,rajeshwari.joshi.0207@students.example.com,0069264217,IT,2026-06-28,Wardha,Maharashtra,76.31,110000.00,1
+Tejal,Mohite,2003-08-07,Female,tejal.mohite.0208@students.example.com,0088870468,ME,2021-07-18,Solapur,Maharashtra,56.75,41250.00,0
+Sujata,Prabhu,2006-01-27,Female,sujata.prabhu.0209@students.example.com,0029607405,CS,2024-08-27,Mysuru,Karnataka,45.74,107500.00,1
+Rajeshwari,Mohite,2001-12-23,Female,rajeshwari.mohite.0210@students.example.com,0097337705,ME,2021-08-25,Solapur,Maharashtra,77.38,82500.00,0
+Ram,Joshi,2009-06-13,Male,ram.joshi.0211@students.example.com,0050191372,ME,2026-07-16,Gandhinagar,Gujarat,69.08,47500.00,1
+Sana,Joshi,2005-02-07,Female,sana.joshi.0212@students.example.com,0042141027,E&TC,2024-07-29,Jodhpur,Rajasthan,72.91,47250.00,1
+Avinash,Varma,2002-04-18,Male,avinash.varma.0213@students.example.com,0028644839,ME,2022-07-30,Karimnagar,Telangana,85.22,85000.00,0
+Samarth,Gore,2007-08-07,Male,samarth.gore.0214@students.example.com,0040943005,CE,2026-06-22,Mumbai,Maharashtra,71.46,92000.00,1
+Trupti,Kharat,2008-07-14,Female,trupti.kharat.0215@students.example.com,0011902679,CE,2025-09-11,Nanded,Maharashtra,75.72,89500.00,1
+Prathamesh,Patel,2005-08-06,Male,prathamesh.patel.0216@students.example.com,0077772561,E&TC,2023-07-21,Surat,Gujarat,76.97,92000.00,1
+Sneha,Nair,2004-05-31,Female,sneha.nair.0217@students.example.com,0040109841,ME,2021-07-03,Kozhikode,Kerala,74.46,82500.00,0
+Karan,Trivedi,2005-01-04,Male,karan.trivedi.0218@students.example.com,0065217492,CS,2023-06-29,Jamnagar,Gujarat,72.21,105000.00,1
+Aarav,Patel,2007-10-06,Male,aarav.patel.0219@students.example.com,0092612735,CS,2026-08-12,Surat,Gujarat,56.94,112500.00,1
+Rutuja,Gandhi,2007-10-29,Female,rutuja.gandhi.0220@students.example.com,0047440257,ME,2025-09-02,Surat,Gujarat,75.18,92500.00,1
+Yashika,Shirole,2007-04-20,Female,yashika.shirole.0221@students.example.com,0089746692,CS,2026-06-23,Baramati,Maharashtra,68.77,112500.00,1
+Sameer,Joshi,2005-04-16,Male,sameer.joshi.0222@students.example.com,0073063874,ME,2025-08-15,Ajmer,Rajasthan,78.27,92500.00,1
+Kalyani,Mahajan,2009-03-26,Female,kalyani.mahajan.0223@students.example.com,0023186213,IT,2026-07-22,Ratnagiri,Maharashtra,83.45,55000.00,0
+Priyanka,Deshpande,2003-02-01,Female,priyanka.deshpande.0224@students.example.com,0052776620,CE,2023-06-17,Latur,Maharashtra,73.61,42250.00,1
+Mohit,Khale,2005-08-21,Male,mohit.khale.0225@students.example.com,0075941732,CE,2024-07-04,Parbhani,Maharashtra,74.67,65250.00,1
+Vikas,Shinde,2006-06-02,Male,vikas.shinde.0226@students.example.com,0010849109,CE,2026-06-18,Jalgaon,Maharashtra,71.53,69000.00,1
+Anish,Sonawane,2006-04-19,Male,anish.sonawane.0227@students.example.com,0041073778,E&TC,2024-08-26,Pune,Maharashtra,68.17,94500.00,1
+Aditi,Shukla,2008-07-10,Female,aditi.shukla.0228@students.example.com,0027703353,E&TC,2026-09-14,Nashik,Maharashtra,64.62,99500.00,1
+Bhavana,Shirodkar,2008-06-24,Female,bhavana.shirodkar.0229@students.example.com,0011272075,CS,2025-08-23,Nashik,Maharashtra,68.95,110000.00,1
+Anish,Bhosale,2006-04-14,Male,anish.bhosale.0230@students.example.com,0066652590,IT,2026-08-03,Thane,Maharashtra,87.51,110000.00,1
+Shashank,Reddy,2006-09-27,Male,shashank.reddy.0231@students.example.com,0052446504,ME,2025-07-22,Nizamabad,Telangana,68.50,92500.00,1
+Isha,Agarwal,2006-02-02,Female,isha.agarwal.0232@students.example.com,0022061451,ME,2024-08-16,Udaipur,Rajasthan,76.24,45000.00,1
+Bhavana,Verma,2004-06-24,Female,bhavana.verma.0233@students.example.com,0020620297,CE,2024-07-04,Indore,Madhya Pradesh,85.73,87000.00,1
+Priyanka,Sapkal,2006-01-11,Female,priyanka.sapkal.0234@students.example.com,0061558138,CE,2024-08-20,Nanded,Maharashtra,93.82,87000.00,1
+Parth,Khairnar,2004-12-06,Male,parth.khairnar.0235@students.example.com,0085142282,IT,2024-08-15,Baramati,Maharashtra,75.37,52500.00,1
+Nidhi,Gore,2009-05-21,Female,nidhi.gore.0236@students.example.com,0094932590,CS,2026-06-29,Thane,Maharashtra,77.28,28125.00,1
+Yashasvi,Kapse,2009-04-29,Female,yashasvi.kapse.0237@students.example.com,0086531805,E&TC,2026-07-30,Ahilyanagar,Maharashtra,99.95,99500.00,1
+Vaishnavi,Joshi,2004-03-23,Female,vaishnavi.joshi.0238@students.example.com,0085988376,CE,2023-08-01,Jodhpur,Rajasthan,57.33,84500.00,1
+Rohit,Nambiar,2007-06-19,Male,rohit.nambiar.0239@students.example.com,0071304047,CE,2025-08-29,Kozhikode,Kerala,57.02,89500.00,1
+Ayesha,Reddy,2007-05-15,Female,ayesha.reddy.0240@students.example.com,0082382755,CS,2025-08-16,Belagavi,Karnataka,84.90,55000.00,1
+Sahil,Pansare,2005-06-26,Male,sahil.pansare.0241@students.example.com,0049128535,CS,2023-08-05,Parbhani,Maharashtra,76.58,78750.00,0
+Isha,Rathore,2007-03-15,Female,isha.rathore.0242@students.example.com,0087778109,CE,2026-09-24,Ajmer,Rajasthan,76.72,46000.00,1
+Tejal,Patil,2006-08-26,Female,tejal.patil.0243@students.example.com,0032169077,AI,2025-08-14,Belagavi,Karnataka,67.30,58500.00,1
+Prasad,Phadke,2005-04-19,Male,prasad.phadke.0244@students.example.com,0073660671,CS,2023-07-18,Parbhani,Maharashtra,69.45,105000.00,1
+Vidya,Shinde,2007-11-01,Female,vidya.shinde.0245@students.example.com,0076220766,CE,2025-08-08,Thane,Maharashtra,63.29,44750.00,1
+Gayatri,Yadav,2002-07-21,Female,gayatri.yadav.0246@students.example.com,0015362603,IT,2021-08-15,Ujjain,Madhya Pradesh,75.51,97500.00,0
+Imran,Shinde,2005-03-21,Male,imran.shinde.0247@students.example.com,0085388303,E&TC,2022-08-08,Thane,Maharashtra,57.33,89500.00,0
+Aryan,Salunkhe,2004-11-28,Male,aryan.salunkhe.0248@students.example.com,0035943775,IT,2023-07-31,Parbhani,Maharashtra,55.64,76875.00,1
+Pratiksha,Khot,2006-06-30,Female,pratiksha.khot.0249@students.example.com,0052681342,CS,2026-06-30,Sangli,Maharashtra,62.90,112500.00,1
+Raj,Bhat,2003-12-29,Male,raj.bhat.0250@students.example.com,0050071808,CS,2021-08-29,Belagavi,Karnataka,59.37,25000.00,0
+Vedika,Shah,2007-07-17,Female,vedika.shah.0251@students.example.com,0086539810,ME,2024-09-15,Rajkot,Gujarat,79.00,67500.00,1
+Aarav,Mane,2004-04-25,Male,aarav.mane.0252@students.example.com,0025164671,CE,2024-08-01,Nashik,Maharashtra,53.51,87000.00,1
+Tejal,Khot,2006-07-14,Female,tejal.khot.0253@students.example.com,0076513348,IT,2026-08-29,Amravati,Maharashtra,46.86,110000.00,1
+Ram,Patil,2002-02-21,Male,ram.patil.0254@students.example.com,0050369937,ME,2021-07-04,Belagavi,Karnataka,86.88,82500.00,0
+Prasad,Mane,2004-11-16,Male,prasad.mane.0255@students.example.com,0038342797,AI,2024-07-26,Akola,Maharashtra,84.33,114500.00,0
+Pranav,Mishra,2005-01-22,Male,pranav.mishra.0256@students.example.com,0045096095,CS,2023-09-16,Gwalior,Madhya Pradesh,79.57,105000.00,1
+Mitali,Sapkal,2006-03-31,Female,mitali.sapkal.0257@students.example.com,0076013667,CS,2023-09-09,Chhatrapati Sambhajinagar,Maharashtra,62.29,105000.00,1
+Jay,Gore,2007-07-14,Male,jay.gore.0258@students.example.com,0063789548,E&TC,2024-08-24,Sangli,Maharashtra,68.78,94500.00,1
+Rajat,Prabhu,2005-02-23,Male,rajat.prabhu.0259@students.example.com,0086873862,AI,2023-07-21,Hubballi,Karnataka,69.83,112000.00,0
+Darshan,Kamat,2002-12-20,Male,darshan.kamat.0260@students.example.com,0030173903,CS,2021-07-12,Margao,Goa,74.72,100000.00,0
+Pallavi,Pandey,2003-07-03,Female,pallavi.pandey.0261@students.example.com,0045053287,E&TC,2023-09-02,Kanpur,Uttar Pradesh,93.78,69000.00,1
+Ankit,Bhagat,2004-05-07,Male,ankit.bhagat.0262@students.example.com,0047295067,CS,2024-07-30,Beed,Maharashtra,81.48,107500.00,1
+Prem,Khot,2001-09-29,Male,prem.khot.0263@students.example.com,0031862369,CE,2021-08-27,Akola,Maharashtra,84.07,59625.00,0
+Akshay,Phadke,2006-05-14,Male,akshay.phadke.0264@students.example.com,0016686444,E&TC,2023-08-19,Satara,Maharashtra,70.11,69000.00,1
+Vinay,Gore,2005-09-30,Male,vinay.gore.0265@students.example.com,0086047505,E&TC,2025-08-16,Pimpri-Chinchwad,Maharashtra,84.63,97000.00,1
+Rushikesh,Salunkhe,2002-11-16,Male,rushikesh.salunkhe.0266@students.example.com,0091087109,CS,2022-07-21,Beed,Maharashtra,70.63,102500.00,0
+Sahil,Shinde,2004-12-04,Male,sahil.shinde.0267@students.example.com,0067786653,CE,2022-06-26,Pimpri-Chinchwad,Maharashtra,87.34,82000.00,0
+Dhruv,Joshi,2004-06-01,Male,dhruv.joshi.0268@students.example.com,0026405883,CS,2024-08-13,Surat,Gujarat,84.65,53750.00,1
+Hrithik,Shinde,2008-06-06,Male,hrithik.shinde.0269@students.example.com,0051759064,CS,2026-09-21,Pune,Maharashtra,43.21,112500.00,1
+Atharva,Sane,2007-11-19,Male,atharva.sane.0270@students.example.com,0058486160,ME,2026-09-18,Satara,Maharashtra,58.76,95000.00,1
+Diya,Shinde,2004-04-15,Female,diya.shinde.0271@students.example.com,0083046598,CE,2023-07-17,Nashik,Maharashtra,76.97,42250.00,1
+Mrunal,Shirodkar,2004-03-18,Female,mrunal.shirodkar.0272@students.example.com,0081118019,CS,2022-09-16,Dhule,Maharashtra,62.10,102500.00,0
+Sana,Raju,2004-05-19,Female,sana.raju.0273@students.example.com,0012222265,E&TC,2023-06-25,Karimnagar,Telangana,69.48,46000.00,1
+Aarav,Srivastava,2006-03-24,Male,aarav.srivastava.0274@students.example.com,0079319665,ME,2025-07-03,Varanasi,Uttar Pradesh,66.18,46250.00,1
+Simran,Shinde,2003-03-14,Female,simran.shinde.0275@students.example.com,0094334494,CE,2022-06-15,Satara,Maharashtra,75.41,41000.00,0
+Swara,Kadam,2004-08-10,Female,swara.kadam.0276@students.example.com,0031061093,CS,2022-08-11,Chhatrapati Sambhajinagar,Maharashtra,73.52,102500.00,0
+Arpita,Gore,2004-06-10,Female,arpita.gore.0277@students.example.com,0090522754,IT,2024-08-04,Latur,Maharashtra,71.88,105000.00,1
+Komal,Patekar,2005-01-30,Female,komal.patekar.0278@students.example.com,0048431676,CE,2024-07-29,Dhule,Maharashtra,71.65,43500.00,1
+Shweta,Kshirsagar,2004-04-06,Female,shweta.kshirsagar.0279@students.example.com,0014791557,CS,2023-08-03,Nanded,Maharashtra,60.99,78750.00,1
+Rakesh,Gokhale,2002-06-20,Male,rakesh.gokhale.0280@students.example.com,0094002030,ME,2022-07-31,Mumbai,Maharashtra,62.60,42500.00,0
+Vinay,Vyas,2006-11-08,Male,vinay.vyas.0281@students.example.com,0067082390,CE,2025-06-28,Surat,Gujarat,60.19,44750.00,1
+Varsha,Kshirsagar,2007-12-14,Female,varsha.kshirsagar.0282@students.example.com,0065152458,CS,2026-09-24,Thane,Maharashtra,68.32,56250.00,1
+Megha,Mohite,2006-06-05,Female,megha.mohite.0283@students.example.com,0025313600,IT,2023-06-30,Jalna,Maharashtra,79.31,102500.00,1
+Nilesh,Borade,2007-10-14,Male,nilesh.borade.0284@students.example.com,0081244797,CS,2025-07-23,Dhule,Maharashtra,72.51,82500.00,1
+Kunal,Chavan,2006-09-02,Male,kunal.chavan.0285@students.example.com,0085559564,ME,2026-08-10,Akola,Maharashtra,84.01,47500.00,1
+Mrunal,Mehta,2005-07-22,Female,mrunal.mehta.0286@students.example.com,0040841692,CS,2022-08-28,Vadodara,Gujarat,68.40,102500.00,0
+Nidhi,Desai,2005-05-25,Female,nidhi.desai.0287@students.example.com,0094215266,ME,2023-07-29,Gandhinagar,Gujarat,43.86,43750.00,1
+Pranali,Ghadge,2004-04-01,Female,pranali.ghadge.0288@students.example.com,0027148279,IT,2022-09-04,Akola,Maharashtra,66.27,75000.00,0
+Amit,Patil,2009-08-23,Male,amit.patil.0289@students.example.com,0092435055,AI,2026-09-17,Pimpri-Chinchwad,Maharashtra,88.25,59750.00,1
+Vidya,Nambiar,2005-02-18,Female,vidya.nambiar.0290@students.example.com,0071814127,E&TC,2024-06-23,Kochi,Kerala,80.64,23625.00,1
+Vivek,Kharat,2006-06-02,Male,vivek.kharat.0291@students.example.com,0060428228,AI,2023-08-05,Sangli,Maharashtra,74.20,84000.00,1
+Aadhya,Sutar,2007-04-20,Female,aadhya.sutar.0292@students.example.com,0083123370,ME,2024-07-10,Latur,Maharashtra,79.84,90000.00,1
+Sameer,Shinde,2003-04-23,Male,sameer.shinde.0293@students.example.com,0044257905,E&TC,2022-07-23,Dhule,Maharashtra,81.16,44750.00,0
+Madhura,Salunkhe,2009-06-19,Female,madhura.salunkhe.0294@students.example.com,0051912917,IT,2026-07-13,Jalgaon,Maharashtra,58.58,55000.00,1
+Nilesh,Chavan,2007-02-18,Male,nilesh.chavan.0295@students.example.com,0030774471,IT,2025-07-16,Mumbai,Maharashtra,73.16,107500.00,1
+Ajay,Ghadge,2004-12-29,Male,ajay.ghadge.0296@students.example.com,0071310488,AI,2024-08-11,Pimpri-Chinchwad,Maharashtra,61.92,114500.00,1
+Vaishnavi,Koli,2007-05-15,Female,vaishnavi.koli.0297@students.example.com,0078169218,AI,2026-08-26,Chhatrapati Sambhajinagar,Maharashtra,89.48,119500.00,1
+Mayur,Sane,2005-11-26,Male,mayur.sane.0298@students.example.com,0076192879,CE,2025-08-23,Nashik,Maharashtra,84.81,89500.00,1
+Aditi,Kharat,2005-03-14,Female,aditi.kharat.0299@students.example.com,0091904710,E&TC,2022-07-25,Sangli,Maharashtra,69.27,89500.00,0
+Rakesh,Khairnar,2007-04-16,Male,rakesh.khairnar.0300@students.example.com,0046327449,CE,2025-08-30,Baramati,Maharashtra,83.43,67125.00,1
+Rohan,Shirole,2007-02-09,Male,rohan.shirole.0301@students.example.com,0022393655,AI,2024-09-02,Chhatrapati Sambhajinagar,Maharashtra,87.85,85875.00,1
+Vivek,Kulkarni,2005-03-04,Male,vivek.kulkarni.0302@students.example.com,0069219610,IT,2022-09-11,Satara,Maharashtra,73.77,100000.00,0
+Arjun,Sonawane,2007-06-12,Male,arjun.sonawane.0303@students.example.com,0016243396,IT,2025-07-10,Nanded,Maharashtra,86.51,107500.00,1
+Harsh,Shah,2008-10-25,Male,harsh.shah.0304@students.example.com,0023292727,IT,2026-08-08,Surat,Gujarat,68.51,110000.00,1
+Kritika,Patekar,2001-07-28,Female,kritika.patekar.0305@students.example.com,0016934605,IT,2021-08-08,Chhatrapati Sambhajinagar,Maharashtra,74.20,97500.00,0
+Om,Shinde,2005-11-13,Male,om.shinde.0306@students.example.com,0018626261,ME,2025-08-27,Kolhapur,Maharashtra,80.30,92500.00,1
+Pragati,Khairnar,2003-06-18,Female,pragati.khairnar.0307@students.example.com,0093233686,E&TC,2022-07-23,Chhatrapati Sambhajinagar,Maharashtra,73.67,89500.00,0
+Mihir,Bhosale,2006-06-24,Male,mihir.bhosale.0308@students.example.com,0017005320,AI,2023-09-18,Satara,Maharashtra,83.15,84000.00,1
+Vandana,Jadhav,2007-02-01,Female,vandana.jadhav.0309@students.example.com,0084680250,E&TC,2026-07-04,Ahilyanagar,Maharashtra,72.38,74625.00,1
+Megha,Naidu,2004-06-24,Female,megha.naidu.0310@students.example.com,0067087231,ME,2023-07-05,Nizamabad,Telangana,78.03,87500.00,1
+Sana,Koli,2004-04-27,Female,sana.koli.0311@students.example.com,0067787130,CE,2021-09-16,Beed,Maharashtra,73.19,19875.00,0
+Shruti,Joshi,2001-10-31,Female,shruti.joshi.0312@students.example.com,0026045663,AI,2021-08-10,Satara,Maharashtra,73.94,107000.00,0
+Shashank,Bhosale,2005-05-21,Male,shashank.bhosale.0313@students.example.com,0067406950,AI,2022-08-08,Thane,Maharashtra,62.05,109500.00,0
+Sahil,Iyer,2004-09-28,Male,sahil.iyer.0314@students.example.com,0082354923,CS,2024-06-24,Salem,Tamil Nadu,65.67,107500.00,1
+Pooja,Joshi,2008-10-08,Female,pooja.joshi.0315@students.example.com,0016125177,ME,2026-07-19,Beed,Maharashtra,79.93,47500.00,1
+Niraj,Shirole,2003-11-03,Male,niraj.shirole.0316@students.example.com,0091594465,E&TC,2023-09-05,Sangli,Maharashtra,83.80,92000.00,1
+Arjun,Yadav,2003-05-14,Male,arjun.yadav.0317@students.example.com,0061495344,CE,2023-07-20,Varanasi,Uttar Pradesh,68.12,42250.00,1
+Dev,Kamble,2006-04-01,Male,dev.kamble.0318@students.example.com,0020152622,E&TC,2024-07-06,Kolhapur,Maharashtra,85.49,47250.00,1
+Ayush,Shinde,2008-06-09,Male,ayush.shinde.0319@students.example.com,0029588553,IT,2026-06-27,Chhatrapati Sambhajinagar,Maharashtra,61.83,55000.00,1
+Riya,Sharma,2008-10-07,Female,riya.sharma.0320@students.example.com,0077507191,AI,2026-06-29,Varanasi,Uttar Pradesh,63.56,59750.00,1
+Rajat,Shinde,2005-06-03,Male,rajat.shinde.0321@students.example.com,0050875531,CS,2025-07-07,Nagpur,Maharashtra,69.52,55000.00,1
+Sahil,Shirodkar,2004-11-24,Male,sahil.shirodkar.0322@students.example.com,0099934225,ME,2023-07-28,Nagpur,Maharashtra,64.46,21875.00,1
+Aadhya,Gokhale,2006-05-28,Female,aadhya.gokhale.0323@students.example.com,0099764308,CE,2023-06-15,Nagpur,Maharashtra,66.27,42250.00,1
+Nandini,Joshi,2002-12-30,Female,nandini.joshi.0324@students.example.com,0034264109,IT,2021-09-01,Belagavi,Karnataka,69.55,97500.00,0
+Kunal,More,2007-05-20,Male,kunal.more.0325@students.example.com,0097173635,CS,2024-08-06,Pimpri-Chinchwad,Maharashtra,77.73,107500.00,1
+Gaurav,Goud,2007-02-26,Male,gaurav.goud.0326@students.example.com,0096050205,CS,2024-07-26,Hyderabad,Telangana,72.68,107500.00,1
+Divya,Joshi,2008-03-22,Female,divya.joshi.0327@students.example.com,0050146772,E&TC,2026-07-31,Hubballi,Karnataka,86.11,74625.00,1
+Mihir,Phadke,2005-06-25,Male,mihir.phadke.0328@students.example.com,0021128949,E&TC,2025-08-22,Ratnagiri,Maharashtra,63.52,97000.00,1
+Manasi,Bendre,2007-04-05,Female,manasi.bendre.0329@students.example.com,0043304466,E&TC,2025-06-26,Ahilyanagar,Maharashtra,50.80,97000.00,1
+Rucha,Rajan,2005-08-27,Female,rucha.rajan.0330@students.example.com,0074934386,E&TC,2023-08-10,Coimbatore,Tamil Nadu,71.55,23000.00,1
+Rutuja,Pawar,2003-11-10,Female,rutuja.pawar.0331@students.example.com,0069674689,CS,2022-08-21,Latur,Maharashtra,78.82,102500.00,0
+Bhavana,Thorat,2009-07-26,Female,bhavana.thorat.0332@students.example.com,0029724299,CE,2026-09-12,Solapur,Maharashtra,72.23,92000.00,1
+Rushikesh,Nimbalkar,2005-12-17,Male,rushikesh.nimbalkar.0333@students.example.com,0092765069,IT,2023-07-19,Parbhani,Maharashtra,76.69,51250.00,1
+Anjali,Kapoor,2008-12-12,Female,anjali.kapoor.0334@students.example.com,0050028379,CE,2026-07-21,Amritsar,Punjab,71.69,92000.00,1
+Raj,Londhe,2007-05-08,Male,raj.londhe.0335@students.example.com,0045742516,AI,2024-09-02,Jalgaon,Maharashtra,85.30,114500.00,1
+Ganesh,Balaji,2004-06-30,Male,ganesh.balaji.0336@students.example.com,0092423234,ME,2021-07-29,Salem,Tamil Nadu,67.42,82500.00,0
+Karan,Wagh,2004-01-31,Male,karan.wagh.0337@students.example.com,0018842392,CS,2023-08-05,Baramati,Maharashtra,68.53,52500.00,1
+Atharva,Shinde,2006-04-01,Male,atharva.shinde.0338@students.example.com,0081076957,CS,2024-08-16,Mumbai,Maharashtra,75.31,107500.00,1
+Bhavesh,More,2005-12-11,Male,bhavesh.more.0339@students.example.com,0032225395,E&TC,2025-09-09,Dhule,Maharashtra,72.41,48500.00,1
+Tejal,Dubey,2007-06-23,Female,tejal.dubey.0340@students.example.com,0080970057,E&TC,2026-08-05,Bhopal,Madhya Pradesh,76.78,24875.00,1
+Dhriti,Shinde,2001-08-28,Female,dhriti.shinde.0341@students.example.com,0077244902,CS,2021-07-13,Thane,Maharashtra,92.52,100000.00,0
+Zara,Ghosh,2007-03-04,Female,zara.ghosh.0342@students.example.com,0056196895,E&TC,2026-06-19,Kolkata,West Bengal,76.02,49750.00,1
+Suhani,Reddy,2007-09-24,Female,suhani.reddy.0343@students.example.com,0099515186,IT,2026-07-09,Nizamabad,Telangana,68.83,110000.00,1
+Rajeshwari,Bhagat,2008-03-05,Female,rajeshwari.bhagat.0344@students.example.com,0079071680,IT,2026-07-22,Beed,Maharashtra,77.24,110000.00,1
+Anjali,Wagh,2006-06-26,Female,anjali.wagh.0345@students.example.com,0027634113,ME,2024-08-17,Pimpri-Chinchwad,Maharashtra,78.17,45000.00,1
+Roshan,Thomas,2005-07-07,Male,roshan.thomas.0346@students.example.com,0085998315,CS,2023-08-11,Kochi,Kerala,79.72,52500.00,1
+Radhika,Solanki,2002-11-22,Female,radhika.solanki.0347@students.example.com,0086855278,AI,2021-08-04,Ajmer,Rajasthan,69.07,26750.00,0
+Vidya,Jadhav,2004-04-11,Female,vidya.jadhav.0348@students.example.com,0093594432,CS,2023-07-28,Jalgaon,Maharashtra,71.40,105000.00,1
+Rashmi,Gupta,2006-09-13,Female,rashmi.gupta.0349@students.example.com,0042386038,CE,2024-09-07,Ujjain,Madhya Pradesh,62.37,43500.00,0
+Ankit,Mishra,2007-07-31,Male,ankit.mishra.0350@students.example.com,0070928990,AI,2026-07-05,Kanpur,Uttar Pradesh,58.51,119500.00,1
+Fatima,Khot,2005-04-30,Female,fatima.khot.0351@students.example.com,0010152770,AI,2023-08-06,Wardha,Maharashtra,73.91,112000.00,1
+Madhura,Mukherjee,2003-05-11,Female,madhura.mukherjee.0352@students.example.com,0011219405,CE,2023-08-17,Durgapur,West Bengal,73.70,84500.00,1
+Vikas,Raut,2008-11-24,Male,vikas.raut.0353@students.example.com,0072192520,CS,2026-06-20,Pune,Maharashtra,54.01,84375.00,1
+Raj,Jadhav,2004-09-28,Male,raj.jadhav.0354@students.example.com,0089080603,E&TC,2024-06-16,Mumbai,Maharashtra,68.27,94500.00,1
+Arjun,Solanki,2003-11-26,Male,arjun.solanki.0355@students.example.com,0078647176,IT,2021-06-29,Udaipur,Rajasthan,75.62,73125.00,0
+Rajat,Desai,2007-04-06,Male,rajat.desai.0356@students.example.com,0097451612,CS,2024-07-16,Ahmedabad,Gujarat,82.48,107500.00,1
+Mohit,Rao,2006-03-20,Male,mohit.rao.0357@students.example.com,0096591827,AI,2024-07-13,Karimnagar,Telangana,56.97,114500.00,1
+Pranali,Gholap,2007-12-10,Female,pranali.gholap.0358@students.example.com,0053826858,E&TC,2026-06-15,Ratnagiri,Maharashtra,57.87,24875.00,1
+Mahesh,Rao,2006-06-03,Male,mahesh.rao.0359@students.example.com,0038526065,CE,2026-08-07,Nizamabad,Telangana,85.40,92000.00,1
+Sanika,Mohite,2006-11-14,Female,sanika.mohite.0360@students.example.com,0030034444,E&TC,2025-08-11,Akola,Maharashtra,73.41,48500.00,1
+Deepak,Mukherjee,2003-07-31,Male,deepak.mukherjee.0361@students.example.com,0093571367,ME,2023-07-16,Kolkata,West Bengal,80.59,65625.00,1
+Viraj,Bhagat,2005-05-29,Male,viraj.bhagat.0362@students.example.com,0053793378,AI,2024-09-03,Amravati,Maharashtra,71.09,114500.00,1
+Karan,Sharma,2002-04-17,Male,karan.sharma.0363@students.example.com,0033697762,CE,2021-06-30,Indore,Madhya Pradesh,66.23,39750.00,0
+Rucha,Kumar,2004-01-09,Female,rucha.kumar.0364@students.example.com,0074077100,IT,2023-06-20,Hyderabad,Telangana,61.88,76875.00,0
+Aniket,Dhumal,2008-06-27,Male,aniket.dhumal.0365@students.example.com,0092360885,AI,2026-06-24,Beed,Maharashtra,91.80,119500.00,1
+Sanika,Saini,2004-05-07,Female,sanika.saini.0366@students.example.com,0055505833,AI,2024-09-07,Kota,Rajasthan,63.30,114500.00,1
+Prasad,More,2006-01-29,Male,prasad.more.0367@students.example.com,0084975152,IT,2023-07-05,Jalgaon,Maharashtra,70.29,102500.00,0
+Anushka,Rao,2005-06-08,Female,anushka.rao.0368@students.example.com,0061360037,CS,2025-06-29,Hyderabad,Telangana,61.31,110000.00,1
+Aditi,Gupta,2006-12-30,Female,aditi.gupta.0369@students.example.com,0049072378,E&TC,2024-07-24,Gwalior,Madhya Pradesh,67.12,94500.00,1
+Rucha,Pansare,2007-05-24,Female,rucha.pansare.0370@students.example.com,0081753903,AI,2025-08-29,Ahilyanagar,Maharashtra,97.92,117000.00,1
+Anirudh,Joshi,2003-04-18,Male,anirudh.joshi.0371@students.example.com,0098740010,AI,2021-09-22,Mangaluru,Karnataka,88.89,107000.00,0
+Vidya,Solanki,2006-07-13,Female,vidya.solanki.0372@students.example.com,0047305175,ME,2026-08-15,Ajmer,Rajasthan,59.93,47500.00,1
+Yashasvi,Dhumal,2002-02-26,Female,yashasvi.dhumal.0373@students.example.com,0085560450,CS,2021-06-21,Dhule,Maharashtra,71.99,75000.00,0
+Dev,Ghadge,2005-08-21,Male,dev.ghadge.0374@students.example.com,0010991878,CS,2025-09-17,Pimpri-Chinchwad,Maharashtra,59.16,55000.00,1
+Yashasvi,Patekar,2008-05-04,Female,yashasvi.patekar.0375@students.example.com,0054319917,CE,2025-06-20,Pune,Maharashtra,64.25,89500.00,1
+Shweta,Raut,2004-07-05,Female,shweta.raut.0376@students.example.com,0063204717,IT,2022-08-26,Pimpri-Chinchwad,Maharashtra,71.43,100000.00,0
+Suhani,Desai,2006-03-10,Female,suhani.desai.0377@students.example.com,0048912480,AI,2026-06-18,Vadodara,Gujarat,83.35,59750.00,1
+Tanvi,Jain,2005-07-09,Female,tanvi.jain.0378@students.example.com,0066076891,AI,2024-07-29,Ajmer,Rajasthan,86.72,114500.00,1
+Anjali,Kumar,2002-11-29,Female,anjali.kumar.0379@students.example.com,0048664675,CE,2021-07-21,Hyderabad,Telangana,78.51,79500.00,0
+Trupti,Sapkal,2003-05-04,Female,trupti.sapkal.0380@students.example.com,0051801943,E&TC,2023-08-13,Kolhapur,Maharashtra,73.70,92000.00,1
+Priya,Pansare,2005-08-03,Female,priya.pansare.0381@students.example.com,0026604979,CS,2023-07-26,Ratnagiri,Maharashtra,80.95,105000.00,1
+Vaibhav,Menon,2006-11-07,Male,vaibhav.menon.0382@students.example.com,0074190056,CS,2024-08-10,Thiruvananthapuram,Kerala,84.61,80625.00,1
+Komal,Pawar,2006-04-06,Female,komal.pawar.0383@students.example.com,0058675862,CE,2026-06-17,Baramati,Maharashtra,65.04,69000.00,1
+Sarang,Gore,2005-10-28,Male,sarang.gore.0384@students.example.com,0058056615,AI,2023-06-26,Baramati,Maharashtra,54.61,112000.00,0
+Rushikesh,Kulkarni,2008-12-18,Male,rushikesh.kulkarni.0385@students.example.com,0037231060,ME,2026-08-31,Latur,Maharashtra,69.06,47500.00,1
+Nilesh,Sapkal,2006-06-26,Male,nilesh.sapkal.0386@students.example.com,0050633873,AI,2023-07-21,Jalna,Maharashtra,66.62,112000.00,1
+Piyush,Arora,2004-02-09,Male,piyush.arora.0387@students.example.com,0051122159,ME,2023-09-21,Jalandhar,Punjab,76.93,87500.00,1
+Sakshi,Dsouza,2004-06-28,Female,sakshi.dsouza.0388@students.example.com,0030325894,CS,2022-07-25,Margao,Goa,76.76,102500.00,0
+Mihir,Kamath,2004-12-12,Male,mihir.kamath.0389@students.example.com,0074075829,IT,2022-07-22,Mangaluru,Karnataka,64.59,100000.00,0
+Shreyas,Desai,2005-07-13,Male,shreyas.desai.0390@students.example.com,0049809898,CS,2025-06-20,Bengaluru,Karnataka,81.41,110000.00,1
+Pooja,Bose,2008-06-16,Female,pooja.bose.0391@students.example.com,0050248512,IT,2026-09-20,Kolkata,West Bengal,76.56,55000.00,0
+Niraj,Ghadge,2007-03-15,Male,niraj.ghadge.0392@students.example.com,0086813007,IT,2026-08-28,Satara,Maharashtra,71.76,110000.00,1
+Roshan,Phadke,2006-10-25,Male,roshan.phadke.0393@students.example.com,0046643691,IT,2024-06-25,Nanded,Maharashtra,66.46,52500.00,1
+Rucha,Gore,2007-07-29,Female,rucha.gore.0394@students.example.com,0088972736,CS,2026-08-03,Kolhapur,Maharashtra,81.35,112500.00,0
+Prajakta,Meena,2005-08-25,Female,prajakta.meena.0395@students.example.com,0054197335,CE,2024-07-30,Jodhpur,Rajasthan,67.02,65250.00,1
+Rajeshwari,Nimbalkar,2004-03-20,Female,rajeshwari.nimbalkar.0396@students.example.com,0069951674,ME,2024-08-11,Nagpur,Maharashtra,73.93,90000.00,1
+Riya,Choudhary,2008-02-26,Female,riya.choudhary.0397@students.example.com,0056292166,E&TC,2025-08-20,Jabalpur,Madhya Pradesh,55.36,48500.00,1
+Shreyas,Mahajan,2008-11-06,Male,shreyas.mahajan.0398@students.example.com,0088818734,CS,2026-08-09,Amravati,Maharashtra,65.26,112500.00,1
+Chaitali,Mohite,2007-10-01,Female,chaitali.mohite.0399@students.example.com,0081079095,CS,2026-08-02,Jalgaon,Maharashtra,95.80,112500.00,1
+Mohit,Patil,2005-05-08,Male,mohit.patil.0400@students.example.com,0046077943,AI,2023-07-12,Vijayapura,Karnataka,79.81,84000.00,1
+Sumit,Joshi,2005-06-04,Male,sumit.joshi.0401@students.example.com,0067575303,E&TC,2022-07-19,Vadodara,Gujarat,76.73,22375.00,0
+Sumit,Kulkarni,2009-02-01,Male,sumit.kulkarni.0402@students.example.com,0079411375,ME,2026-09-05,Belagavi,Karnataka,72.48,95000.00,1
+Shreyas,Joseph,2002-11-03,Male,shreyas.joseph.0403@students.example.com,0044562444,CS,2022-08-23,Kochi,Kerala,69.38,102500.00,0
+Radha,Borade,2007-10-14,Female,radha.borade.0404@students.example.com,0034948718,IT,2026-07-09,Chhatrapati Sambhajinagar,Maharashtra,95.25,110000.00,1
+Radha,Nimbalkar,2004-04-15,Female,radha.nimbalkar.0405@students.example.com,0047691357,CE,2022-07-22,Solapur,Maharashtra,92.60,41000.00,0
+Ayesha,Menon,2008-01-12,Female,ayesha.menon.0406@students.example.com,0022094527,CE,2025-08-02,Kochi,Kerala,82.42,89500.00,1
+Ashish,Sane,2008-07-14,Male,ashish.sane.0407@students.example.com,0019669664,IT,2026-09-20,Pune,Maharashtra,57.90,55000.00,1
+Pratiksha,Hegde,2003-02-19,Female,pratiksha.hegde.0408@students.example.com,0087807514,CE,2023-06-30,Vijayapura,Karnataka,53.20,21125.00,1
+Swara,Nimbalkar,2009-03-28,Female,swara.nimbalkar.0409@students.example.com,0098624963,AI,2026-08-25,Baramati,Maharashtra,74.11,89625.00,1
+Esha,Ghosh,2005-09-25,Female,esha.ghosh.0410@students.example.com,0064868293,IT,2024-06-28,Durgapur,West Bengal,69.59,105000.00,1
+Tanmay,Shukla,2005-12-14,Male,tanmay.shukla.0411@students.example.com,0078615923,ME,2023-06-24,Satara,Maharashtra,77.11,87500.00,1
+Anish,Patekar,2002-09-04,Male,anish.patekar.0412@students.example.com,0093211298,E&TC,2021-06-28,Sangli,Maharashtra,80.52,87000.00,0
+Aarav,Jagtap,2005-02-09,Male,aarav.jagtap.0413@students.example.com,0013282438,AI,2024-09-06,Pimpri-Chinchwad,Maharashtra,59.50,85875.00,1
+Akash,Deshpande,2003-02-03,Male,akash.deshpande.0414@students.example.com,0049586429,AI,2022-08-26,Mumbai,Maharashtra,74.32,109500.00,0
+Aditya,Rao,2008-01-05,Male,aditya.rao.0415@students.example.com,0032733866,IT,2026-08-10,Karimnagar,Telangana,80.37,110000.00,1
+Shruti,More,2008-07-16,Female,shruti.more.0416@students.example.com,0052619099,CS,2026-08-22,Amravati,Maharashtra,66.92,112500.00,1
+Sneha,Pillai,2003-06-07,Female,sneha.pillai.0417@students.example.com,0055363190,ME,2023-07-29,Thiruvananthapuram,Kerala,45.04,87500.00,1
+Jay,Kulkarni,2004-03-25,Male,jay.kulkarni.0418@students.example.com,0090025811,CS,2021-08-01,Jalna,Maharashtra,84.60,25000.00,0
+Aryan,Modi,2006-07-25,Male,aryan.modi.0419@students.example.com,0030628807,CE,2025-06-27,Surat,Gujarat,73.41,89500.00,1
+Aditya,Sutar,2001-11-22,Male,aditya.sutar.0420@students.example.com,0088307148,E&TC,2021-09-19,Mumbai,Maharashtra,94.65,87000.00,0
+Omkar,Das,2006-08-09,Male,omkar.das.0421@students.example.com,0065201880,CE,2026-08-23,Kolkata,West Bengal,80.71,92000.00,1
+Ajay,Desai,2003-07-11,Male,ajay.desai.0422@students.example.com,0027133773,CS,2022-08-19,Mysuru,Karnataka,87.55,102500.00,0
+Trupti,Thomas,2007-05-17,Female,trupti.thomas.0423@students.example.com,0012094778,AI,2025-07-24,Thiruvananthapuram,Kerala,56.26,117000.00,1
+Sayali,Kale,2006-10-01,Female,sayali.kale.0424@students.example.com,0088204927,CE,2025-06-27,Wardha,Maharashtra,56.37,44750.00,1
+Madhura,Bhat,2007-10-06,Female,madhura.bhat.0425@students.example.com,0072850118,CE,2025-09-13,Vijayapura,Karnataka,67.06,89500.00,0
+Trupti,Jain,2003-12-13,Female,trupti.jain.0426@students.example.com,0045552621,E&TC,2021-09-03,Ujjain,Madhya Pradesh,72.64,87000.00,0
+Hrithik,Nair,2004-03-15,Male,hrithik.nair.0427@students.example.com,0044314592,AI,2024-06-18,Kozhikode,Kerala,76.08,114500.00,1
+Mihir,Kulkarni,2005-12-08,Male,mihir.kulkarni.0428@students.example.com,0057078968,CS,2024-07-19,Vijayapura,Karnataka,77.44,80625.00,1
+Rutuja,Prabhu,2006-04-13,Female,rutuja.prabhu.0429@students.example.com,0079090336,IT,2025-07-28,Mapusa,Goa,64.75,107500.00,1
+Yashasvi,Shinde,2006-01-25,Female,yashasvi.shinde.0430@students.example.com,0058870872,CS,2025-08-02,Latur,Maharashtra,80.29,110000.00,1
+Darshan,Deshpande,2007-01-06,Male,darshan.deshpande.0431@students.example.com,0082030770,IT,2026-07-03,Pune,Maharashtra,75.19,110000.00,1
+Vedika,Thorat,2004-04-05,Female,vedika.thorat.0432@students.example.com,0037327971,IT,2024-08-07,Chhatrapati Sambhajinagar,Maharashtra,82.48,52500.00,1
+Tanvi,Kapse,2006-09-30,Female,tanvi.kapse.0433@students.example.com,0076603564,ME,2024-09-20,Ratnagiri,Maharashtra,62.82,90000.00,1
+Dhruv,Damle,2006-02-24,Male,dhruv.damle.0434@students.example.com,0041205969,CE,2025-07-31,Ratnagiri,Maharashtra,65.50,89500.00,1
+Sahil,Meena,2008-08-29,Male,sahil.meena.0435@students.example.com,0067164876,CS,2026-07-13,Jodhpur,Rajasthan,46.43,112500.00,1
+Viraj,Sutar,2006-11-23,Male,viraj.sutar.0436@students.example.com,0061043543,AI,2026-06-25,Baramati,Maharashtra,84.43,89625.00,1
+Ganesh,Shirole,2004-06-10,Male,ganesh.shirole.0437@students.example.com,0056796376,CS,2022-08-24,Sangli,Maharashtra,79.80,25625.00,0
+Varsha,Chavan,2007-05-21,Female,varsha.chavan.0438@students.example.com,0036543746,ME,2024-06-16,Latur,Maharashtra,65.91,90000.00,1
+Divya,Bhagat,2004-01-08,Female,divya.bhagat.0439@students.example.com,0034566049,IT,2023-07-13,Ratnagiri,Maharashtra,97.27,51250.00,1
+Soham,Mane,2005-06-11,Male,soham.mane.0440@students.example.com,0035712286,IT,2023-07-15,Pimpri-Chinchwad,Maharashtra,92.71,102500.00,1
+Diya,Mohite,2003-10-10,Female,diya.mohite.0441@students.example.com,0089954042,AI,2021-08-23,Chhatrapati Sambhajinagar,Maharashtra,69.62,107000.00,0
+Imran,Ghadge,2007-06-21,Male,imran.ghadge.0442@students.example.com,0011729735,ME,2025-06-23,Nagpur,Maharashtra,87.25,46250.00,1
+Raj,Dubey,2008-03-26,Male,raj.dubey.0443@students.example.com,0065528624,ME,2025-07-29,Ujjain,Madhya Pradesh,74.87,92500.00,1
+Rashmi,Rao,2004-02-21,Female,rashmi.rao.0444@students.example.com,0043110215,CS,2022-07-31,Belagavi,Karnataka,76.57,102500.00,0
+Megha,Goud,2004-01-26,Female,megha.goud.0445@students.example.com,0096460738,IT,2023-07-30,Hyderabad,Telangana,72.12,76875.00,1
+Swara,Kapse,2007-12-27,Female,swara.kapse.0446@students.example.com,0048617897,E&TC,2025-07-07,Baramati,Maharashtra,73.60,97000.00,1
+Rohit,Koli,2003-03-27,Male,rohit.koli.0447@students.example.com,0049301264,CS,2023-08-15,Nashik,Maharashtra,66.09,105000.00,1
+Mihir,Thorat,2004-11-04,Male,mihir.thorat.0448@students.example.com,0031217124,CE,2022-07-07,Sangli,Maharashtra,77.45,82000.00,0
+Akshay,Parmar,2004-06-26,Male,akshay.parmar.0449@students.example.com,0043067857,CS,2024-08-22,Rajkot,Gujarat,60.51,107500.00,1
+Sneha,Bendre,2007-05-01,Female,sneha.bendre.0450@students.example.com,0082937441,AI,2024-07-17,Parbhani,Maharashtra,71.75,114500.00,1
+Sana,Gawande,2006-10-04,Female,sana.gawande.0451@students.example.com,0052879015,CE,2025-07-04,Kolhapur,Maharashtra,46.70,67125.00,1
+Samarth,Bhagat,2007-09-03,Male,samarth.bhagat.0452@students.example.com,0022102655,ME,2026-09-13,Ahilyanagar,Maharashtra,62.81,95000.00,1
+Anjali,Khale,2003-08-15,Female,anjali.khale.0453@students.example.com,0040578786,ME,2022-08-19,Chhatrapati Sambhajinagar,Maharashtra,80.30,85000.00,0
+Sumit,Shukla,2006-03-03,Male,sumit.shukla.0454@students.example.com,0093150161,AI,2025-06-19,Solapur,Maharashtra,74.87,58500.00,1
+Ajay,Gokhale,2003-12-31,Male,ajay.gokhale.0455@students.example.com,0057974529,CS,2022-08-23,Jalna,Maharashtra,53.32,51250.00,0
+Riya,Sapkal,2003-05-02,Female,riya.sapkal.0456@students.example.com,0023711680,CS,2022-08-02,Kolhapur,Maharashtra,70.47,102500.00,0
+Tushar,Gawande,2009-08-29,Male,tushar.gawande.0457@students.example.com,0026216385,AI,2026-09-21,Ratnagiri,Maharashtra,72.31,119500.00,1
+Shashank,Modi,2004-07-31,Male,shashank.modi.0458@students.example.com,0018371872,E&TC,2022-09-14,Surat,Gujarat,72.37,89500.00,0
+Jay,Sen,2006-11-11,Male,jay.sen.0459@students.example.com,0086741710,AI,2024-08-31,Siliguri,West Bengal,81.02,114500.00,1
+Rakesh,Shah,2007-01-31,Male,rakesh.shah.0460@students.example.com,0076881845,ME,2026-07-15,Ahmedabad,Gujarat,73.49,95000.00,1
+Rohit,Mohite,2006-07-14,Male,rohit.mohite.0461@students.example.com,0098249218,CS,2025-07-12,Akola,Maharashtra,66.44,82500.00,1
+Sakshi,Kharat,2004-12-25,Female,sakshi.kharat.0462@students.example.com,0010048457,CS,2022-08-21,Akola,Maharashtra,56.30,51250.00,0
+Amol,Gore,2006-09-30,Male,amol.gore.0463@students.example.com,0041295682,CS,2025-08-02,Akola,Maharashtra,73.78,110000.00,1
+Ashish,Thorat,2006-02-03,Male,ashish.thorat.0464@students.example.com,0030594808,CE,2025-07-13,Chhatrapati Sambhajinagar,Maharashtra,72.35,89500.00,1
+Pranali,Joshi,2003-08-13,Female,pranali.joshi.0465@students.example.com,0044933295,ME,2023-08-20,Rajkot,Gujarat,60.53,87500.00,1
+Piyush,Deshpande,2004-01-12,Male,piyush.deshpande.0466@students.example.com,0061973760,IT,2023-06-15,Baramati,Maharashtra,64.89,102500.00,1
+Siddhant,Shirodkar,2006-12-28,Male,siddhant.shirodkar.0467@students.example.com,0033698894,AI,2024-07-28,Pune,Maharashtra,65.50,114500.00,1
+Om,Wagh,2007-05-22,Male,om.wagh.0468@students.example.com,0020709748,IT,2026-09-10,Satara,Maharashtra,56.57,110000.00,1
+Trupti,Kulkarni,2006-12-28,Female,trupti.kulkarni.0469@students.example.com,0083524323,CE,2026-09-20,Belagavi,Karnataka,80.67,92000.00,1
+Ishaan,Jain,2002-09-28,Male,ishaan.jain.0470@students.example.com,0036827646,AI,2022-07-21,Ujjain,Madhya Pradesh,86.16,109500.00,0
+Vedika,Shirodkar,2009-05-14,Female,vedika.shirodkar.0471@students.example.com,0073983617,ME,2026-08-04,Pimpri-Chinchwad,Maharashtra,79.05,95000.00,1
+Yash,Shirole,2005-10-23,Male,yash.shirole.0472@students.example.com,0057666540,CE,2024-07-18,Mumbai,Maharashtra,83.16,87000.00,1
+Deepali,Joshi,2002-06-25,Female,deepali.joshi.0473@students.example.com,0068916865,CS,2022-08-19,Ratnagiri,Maharashtra,82.49,51250.00,0
+Chetan,Joshi,2006-04-05,Male,chetan.joshi.0474@students.example.com,0082813374,E&TC,2025-07-20,Wardha,Maharashtra,64.96,72750.00,1
+Sanika,Sharma,2002-07-28,Female,sanika.sharma.0475@students.example.com,0087445331,IT,2021-09-04,Lucknow,Uttar Pradesh,95.97,97500.00,0
+Vivek,Chavan,2004-01-06,Male,vivek.chavan.0476@students.example.com,0030848297,ME,2023-06-21,Thane,Maharashtra,64.24,43750.00,1
+Darshan,Khot,2007-08-24,Male,darshan.khot.0477@students.example.com,0095467557,E&TC,2026-07-18,Dhule,Maharashtra,75.71,49750.00,1
+Saurabh,Gore,2004-04-16,Male,saurabh.gore.0478@students.example.com,0032873599,ME,2024-08-19,Parbhani,Maharashtra,69.19,45000.00,0
+Anjali,Verma,2006-12-31,Female,anjali.verma.0479@students.example.com,0038146618,E&TC,2026-09-09,Jabalpur,Madhya Pradesh,83.01,74625.00,1
+Pallavi,Jagtap,2008-01-31,Female,pallavi.jagtap.0480@students.example.com,0099258114,IT,2025-07-11,Nashik,Maharashtra,74.13,107500.00,1
+Saurabh,Shukla,2004-05-16,Male,saurabh.shukla.0481@students.example.com,0084897860,ME,2022-06-29,Ahilyanagar,Maharashtra,85.41,42500.00,0
+Harshada,Reddy,2007-04-01,Female,harshada.reddy.0482@students.example.com,0043852143,E&TC,2025-06-21,Dharwad,Karnataka,78.95,48500.00,1
+Piyush,Gokhale,2006-06-07,Male,piyush.gokhale.0483@students.example.com,0031123459,CS,2026-08-22,Pune,Maharashtra,57.69,112500.00,1
+Priyanka,Khan,2009-01-10,Female,priyanka.khan.0484@students.example.com,0050750626,IT,2026-07-29,Agra,Uttar Pradesh,74.62,55000.00,1
+Rashmi,Naik,2006-12-09,Female,rashmi.naik.0485@students.example.com,0011970008,AI,2026-07-24,Margao,Goa,76.94,59750.00,1
+Anish,Nair,2007-04-12,Male,anish.nair.0486@students.example.com,0031196898,ME,2025-07-05,Chennai,Tamil Nadu,61.96,46250.00,1
+Esha,Trivedi,2006-11-28,Female,esha.trivedi.0487@students.example.com,0028227324,CS,2024-07-04,Vadodara,Gujarat,68.98,107500.00,1
+Fatima,Bhat,2007-09-12,Female,fatima.bhat.0488@students.example.com,0016406056,AI,2026-07-02,Mangaluru,Karnataka,71.40,119500.00,1
+Meera,Deshpande,2007-04-16,Female,meera.deshpande.0489@students.example.com,0028279540,ME,2025-08-01,Jalgaon,Maharashtra,72.87,92500.00,1
+Harshada,Fernandes,2008-04-20,Female,harshada.fernandes.0490@students.example.com,0077155747,ME,2026-08-18,Mapusa,Goa,64.78,95000.00,1
+Aditi,Thorat,2004-08-13,Female,aditi.thorat.0491@students.example.com,0035104789,IT,2024-07-05,Wardha,Maharashtra,58.67,52500.00,1
+Manish,Damle,2004-11-07,Male,manish.damle.0492@students.example.com,0049739036,CE,2024-07-27,Akola,Maharashtra,83.05,87000.00,1
+Anushka,Salunkhe,2005-10-09,Female,anushka.salunkhe.0493@students.example.com,0014385168,AI,2025-08-07,Nashik,Maharashtra,62.25,58500.00,1
+Aryan,Wagh,2004-06-08,Male,aryan.wagh.0494@students.example.com,0080968648,ME,2024-08-17,Nagpur,Maharashtra,84.07,90000.00,1
+Vikas,Kshirsagar,2007-03-23,Male,vikas.kshirsagar.0495@students.example.com,0089635450,CE,2024-08-16,Satara,Maharashtra,61.60,87000.00,1
+Isha,Gholap,2006-05-15,Female,isha.gholap.0496@students.example.com,0087589263,E&TC,2026-06-16,Solapur,Maharashtra,56.42,99500.00,1
+Yashika,Nayak,2002-07-15,Female,yashika.nayak.0497@students.example.com,0065027333,CE,2022-09-19,Dharwad,Karnataka,67.16,82000.00,0
+Ganesh,Koli,2004-12-05,Male,ganesh.koli.0498@students.example.com,0026003567,CE,2022-06-16,Baramati,Maharashtra,81.86,82000.00,0
+Vedant,Meena,2006-11-03,Male,vedant.meena.0499@students.example.com,0088546238,CS,2026-08-07,Jodhpur,Rajasthan,70.52,112500.00,1
+Priya,Borade,2006-08-20,Female,priya.borade.0500@students.example.com,0010787805,CE,2026-07-15,Nashik,Maharashtra,69.60,46000.00,1
+Sara,Bansal,2006-08-12,Female,sara.bansal.0501@students.example.com,0018102658,E&TC,2024-08-29,Jalandhar,Punjab,58.90,70875.00,1
+Parth,Jain,2006-05-27,Male,parth.jain.0502@students.example.com,0040258798,IT,2026-07-20,Ujjain,Madhya Pradesh,74.07,55000.00,1
+Megha,Hegde,2008-01-05,Female,megha.hegde.0503@students.example.com,0058300592,IT,2026-06-18,Belagavi,Karnataka,61.47,110000.00,1
+Vivek,Shirole,2008-03-07,Male,vivek.shirole.0504@students.example.com,0033980442,ME,2026-06-22,Ahilyanagar,Maharashtra,99.95,95000.00,1
+Akanksha,Borade,2008-07-28,Female,akanksha.borade.0505@students.example.com,0030496671,IT,2026-08-26,Jalna,Maharashtra,79.37,82500.00,1
+Pranav,Sharma,2004-07-30,Male,pranav.sharma.0506@students.example.com,0086392926,E&TC,2023-07-15,Bhopal,Madhya Pradesh,84.11,92000.00,1
+Rucha,Modi,2006-05-24,Female,rucha.modi.0507@students.example.com,0086665071,CE,2024-09-21,Gandhinagar,Gujarat,42.62,87000.00,1
+Ayesha,Mohite,2004-09-28,Female,ayesha.mohite.0508@students.example.com,0041346702,CS,2022-06-22,Dhule,Maharashtra,66.59,102500.00,0
+Nilesh,Thomas,2006-10-26,Male,nilesh.thomas.0509@students.example.com,0031090696,CE,2026-07-18,Kochi,Kerala,94.99,92000.00,1
+Priyanka,Khale,2008-05-26,Female,priyanka.khale.0510@students.example.com,0013460353,IT,2026-08-15,Latur,Maharashtra,65.37,55000.00,1
+Samiksha,Patil,2001-07-18,Female,samiksha.patil.0511@students.example.com,0079067052,ME,2021-08-14,Jalgaon,Maharashtra,72.57,20625.00,0
+Vedant,Sane,2008-05-15,Male,vedant.sane.0512@students.example.com,0097982083,CS,2026-08-26,Sangli,Maharashtra,67.87,112500.00,1
+Pranali,Deshpande,2002-10-12,Female,pranali.deshpande.0513@students.example.com,0084669623,IT,2022-06-21,Beed,Maharashtra,63.27,100000.00,0
+Zara,Bhatt,2004-08-21,Female,zara.bhatt.0514@students.example.com,0037339275,E&TC,2022-08-06,Rajkot,Gujarat,78.60,44750.00,0
+Dhriti,Sonawane,2005-07-19,Female,dhriti.sonawane.0515@students.example.com,0055011245,CS,2023-08-20,Akola,Maharashtra,69.31,78750.00,1
+Samiksha,Jagtap,2004-07-20,Female,samiksha.jagtap.0516@students.example.com,0072799031,E&TC,2023-08-10,Akola,Maharashtra,86.54,92000.00,1
+Mayur,Rathore,2007-03-30,Male,mayur.rathore.0517@students.example.com,0087905300,E&TC,2026-07-07,Ajmer,Rajasthan,79.34,99500.00,1
+Rohit,Pillai,2006-09-24,Male,rohit.pillai.0518@students.example.com,0039207153,ME,2026-09-20,Madurai,Tamil Nadu,67.66,95000.00,1
+Pooja,Saini,2005-08-06,Female,pooja.saini.0519@students.example.com,0091367490,AI,2024-09-05,Ajmer,Rajasthan,77.03,114500.00,1
+Nilesh,Sonawane,2005-03-02,Male,nilesh.sonawane.0520@students.example.com,0016731953,CE,2025-06-19,Beed,Maharashtra,73.06,44750.00,1
+Sahil,Malhotra,2008-02-24,Male,sahil.malhotra.0521@students.example.com,0087759207,E&TC,2026-06-16,Amritsar,Punjab,66.76,99500.00,1
+Pragati,Saini,2001-07-26,Female,pragati.saini.0522@students.example.com,0063114052,ME,2021-09-02,Ajmer,Rajasthan,90.78,41250.00,0
+Nilesh,Khairnar,2004-10-21,Male,nilesh.khairnar.0523@students.example.com,0073430819,CS,2024-07-27,Jalgaon,Maharashtra,57.19,107500.00,1
+Manish,Meena,2005-03-22,Male,manish.meena.0524@students.example.com,0051369506,E&TC,2022-09-03,Jodhpur,Rajasthan,54.72,22375.00,0
+Sana,Jadhav,2002-11-15,Female,sana.jadhav.0525@students.example.com,0032056924,CE,2021-06-15,Thane,Maharashtra,65.89,79500.00,0
+Siddhant,Kumar,2004-03-23,Male,siddhant.kumar.0526@students.example.com,0048050839,CE,2023-07-28,Nizamabad,Telangana,79.60,63375.00,1
+Tanmay,Salunkhe,2007-06-19,Male,tanmay.salunkhe.0527@students.example.com,0073408209,ME,2025-07-29,Chhatrapati Sambhajinagar,Maharashtra,77.95,92500.00,1
+Rajat,Sharma,2008-06-07,Male,rajat.sharma.0528@students.example.com,0057238578,CE,2026-06-29,Gwalior,Madhya Pradesh,55.89,92000.00,1
+Bhakti,Patil,2008-12-16,Female,bhakti.patil.0529@students.example.com,0042342898,E&TC,2026-08-17,Sangli,Maharashtra,89.05,99500.00,1
+Piyush,Gawande,2008-07-04,Male,piyush.gawande.0530@students.example.com,0029297876,ME,2025-08-08,Jalgaon,Maharashtra,58.50,92500.00,1
+Kritika,Bhosale,2004-06-14,Female,kritika.bhosale.0531@students.example.com,0070039598,CS,2023-07-27,Nashik,Maharashtra,55.82,78750.00,1
+Kunal,Kadam,2007-08-19,Male,kunal.kadam.0532@students.example.com,0059265992,CE,2025-06-25,Pimpri-Chinchwad,Maharashtra,52.26,44750.00,1
+Neha,Sharma,2001-08-22,Female,neha.sharma.0533@students.example.com,0058501098,CS,2021-09-17,Varanasi,Uttar Pradesh,54.87,100000.00,0
+Tanmay,Kapse,2009-04-12,Male,tanmay.kapse.0534@students.example.com,0048022635,ME,2026-07-12,Dhule,Maharashtra,72.32,95000.00,1
+Vedant,Raju,2005-02-13,Male,vedant.raju.0535@students.example.com,0085206446,IT,2022-06-25,Nizamabad,Telangana,69.54,100000.00,0
+Rashmi,Meena,2007-01-19,Female,rashmi.meena.0536@students.example.com,0022609589,AI,2024-07-30,Ajmer,Rajasthan,67.24,57250.00,1
+Mrunal,Nayak,2002-06-08,Female,mrunal.nayak.0537@students.example.com,0087130252,CE,2022-06-29,Mangaluru,Karnataka,79.55,82000.00,0
+Chaitali,Jain,2005-12-21,Female,chaitali.jain.0538@students.example.com,0042192456,E&TC,2025-09-06,Udaipur,Rajasthan,74.10,97000.00,1
+Neha,Singh,2007-01-22,Female,neha.singh.0539@students.example.com,0065805695,CS,2024-08-02,Lucknow,Uttar Pradesh,74.90,53750.00,1
+Meera,Kumar,2005-12-11,Female,meera.kumar.0540@students.example.com,0063537867,E&TC,2023-06-25,Hyderabad,Telangana,79.85,69000.00,1
+Riya,Mehta,2003-09-06,Female,riya.mehta.0541@students.example.com,0031796513,CS,2022-06-21,Ahmedabad,Gujarat,79.01,102500.00,0
+Deepali,Khairnar,2004-11-08,Female,deepali.khairnar.0542@students.example.com,0072486299,E&TC,2024-08-22,Mumbai,Maharashtra,66.53,94500.00,1
+Dhriti,Soni,2004-12-31,Female,dhriti.soni.0543@students.example.com,0076294937,ME,2023-08-29,Gwalior,Madhya Pradesh,58.02,87500.00,1
+Yashika,Joshi,2005-01-15,Female,yashika.joshi.0544@students.example.com,0061849321,CS,2023-07-04,Nagpur,Maharashtra,70.03,78750.00,1
+Chetan,Pansare,2004-03-02,Male,chetan.pansare.0545@students.example.com,0017313936,IT,2023-06-18,Jalgaon,Maharashtra,65.77,102500.00,1
+Atharva,Koli,2004-06-04,Male,atharva.koli.0546@students.example.com,0029460059,ME,2021-08-07,Pune,Maharashtra,99.28,41250.00,0
+Darshan,Joshi,2007-03-02,Male,darshan.joshi.0547@students.example.com,0088624556,E&TC,2024-08-20,Sangli,Maharashtra,72.85,94500.00,1
+Nandini,Sane,2006-09-16,Female,nandini.sane.0548@students.example.com,0033379943,E&TC,2025-07-05,Pimpri-Chinchwad,Maharashtra,74.16,97000.00,1
+Suhani,Bhatt,2004-05-09,Female,suhani.bhatt.0549@students.example.com,0073618773,IT,2024-08-07,Rajkot,Gujarat,81.12,105000.00,1
+Sonali,Shirodkar,2006-08-21,Female,sonali.shirodkar.0550@students.example.com,0039667067,E&TC,2026-07-27,Baramati,Maharashtra,81.36,99500.00,1
+Arjun,Chavan,2006-05-13,Male,arjun.chavan.0551@students.example.com,0048744227,CS,2023-09-07,Baramati,Maharashtra,75.35,105000.00,0
+Arpita,Raju,2002-06-29,Female,arpita.raju.0552@students.example.com,0079952406,IT,2021-07-21,Nizamabad,Telangana,79.27,97500.00,0
+Sachin,Thorat,2005-09-29,Male,sachin.thorat.0553@students.example.com,0082546063,IT,2024-09-05,Wardha,Maharashtra,73.76,105000.00,1
+Ananya,Gupta,2006-12-08,Female,ananya.gupta.0554@students.example.com,0057703141,ME,2026-06-26,Gwalior,Madhya Pradesh,47.73,95000.00,1
+Nilesh,Gholap,2006-11-22,Male,nilesh.gholap.0555@students.example.com,0079181319,AI,2026-08-19,Amravati,Maharashtra,74.34,29875.00,1
+Darshan,Salunkhe,2004-06-21,Male,darshan.salunkhe.0556@students.example.com,0034427014,AI,2024-07-18,Baramati,Maharashtra,87.92,114500.00,1
+Fatima,Khairnar,2002-11-12,Female,fatima.khairnar.0557@students.example.com,0079307373,ME,2021-09-22,Baramati,Maharashtra,73.94,41250.00,0
+Sumit,Verma,2007-12-01,Male,sumit.verma.0558@students.example.com,0048207009,IT,2025-07-22,Jabalpur,Madhya Pradesh,68.99,107500.00,1
+Vaishnavi,Jadhav,2006-06-03,Female,vaishnavi.jadhav.0559@students.example.com,0063817665,AI,2025-08-22,Beed,Maharashtra,73.31,117000.00,1
+Ashish,Shinde,2005-06-03,Male,ashish.shinde.0560@students.example.com,0059148411,CE,2022-08-01,Nashik,Maharashtra,80.21,41000.00,0
+Roshan,Londhe,2008-04-15,Male,roshan.londhe.0561@students.example.com,0015522436,ME,2025-07-12,Amravati,Maharashtra,95.04,46250.00,1
+Rajeshwari,Desai,2004-03-29,Female,rajeshwari.desai.0562@students.example.com,0092544638,AI,2024-07-13,Rajkot,Gujarat,94.27,114500.00,1
+Sayali,Kshirsagar,2008-09-04,Female,sayali.kshirsagar.0563@students.example.com,0078888699,CS,2026-08-04,Thane,Maharashtra,69.40,112500.00,1
+Rutuja,Kshirsagar,2001-06-11,Female,rutuja.kshirsagar.0564@students.example.com,0083004996,CS,2021-07-26,Jalgaon,Maharashtra,65.37,100000.00,0
+Simran,Mishra,2006-04-21,Female,simran.mishra.0565@students.example.com,0064002140,IT,2026-08-23,Jabalpur,Madhya Pradesh,62.95,82500.00,1
+Harshada,Bhagat,2005-07-23,Female,harshada.bhagat.0566@students.example.com,0074096009,IT,2024-08-28,Ratnagiri,Maharashtra,59.26,105000.00,1
+Vivek,Kale,2004-07-27,Male,vivek.kale.0567@students.example.com,0026459142,E&TC,2023-06-26,Jalgaon,Maharashtra,65.64,92000.00,1
+Sarang,Ghosh,2005-07-19,Male,sarang.ghosh.0568@students.example.com,0037381038,AI,2023-09-11,Kolkata,West Bengal,68.24,112000.00,1
+Anushka,Gupta,2006-04-13,Female,anushka.gupta.0569@students.example.com,0051148458,CE,2025-07-30,Jabalpur,Madhya Pradesh,66.29,44750.00,1
+Vandana,Varghese,2004-12-17,Female,vandana.varghese.0570@students.example.com,0094604680,E&TC,2024-08-10,Thrissur,Kerala,91.48,94500.00,1
+Lakshmi,Gore,2003-10-02,Female,lakshmi.gore.0571@students.example.com,0071839976,ME,2022-09-22,Jalgaon,Maharashtra,66.60,63750.00,0
+Pooja,Mitra,2006-08-06,Female,pooja.mitra.0572@students.example.com,0033146152,E&TC,2026-08-18,Siliguri,West Bengal,64.59,99500.00,1
+Diya,Kshirsagar,2006-11-17,Female,diya.kshirsagar.0573@students.example.com,0069281487,CS,2026-07-19,Parbhani,Maharashtra,81.98,112500.00,1
+Tanvi,Pansare,2007-10-17,Female,tanvi.pansare.0574@students.example.com,0060184701,CE,2025-08-26,Jalgaon,Maharashtra,81.97,89500.00,1
+Rakesh,Kulkarni,2005-08-20,Male,rakesh.kulkarni.0575@students.example.com,0050774374,CS,2025-09-11,Solapur,Maharashtra,62.64,82500.00,1
+Dev,Khairnar,2005-12-22,Male,dev.khairnar.0576@students.example.com,0096752860,E&TC,2024-07-24,Thane,Maharashtra,91.89,94500.00,1
+Rushikesh,Sawant,2005-04-01,Male,rushikesh.sawant.0577@students.example.com,0034878472,IT,2022-06-21,Kolhapur,Maharashtra,77.26,50000.00,0
+Sahil,Bose,2004-01-10,Male,sahil.bose.0578@students.example.com,0032553958,ME,2022-08-14,Kolkata,West Bengal,83.82,85000.00,0
+Saurabh,Kamat,2002-12-01,Male,saurabh.kamat.0579@students.example.com,0047798639,E&TC,2022-09-17,Margao,Goa,79.69,89500.00,0
+Shreya,Mehta,2002-12-22,Female,shreya.mehta.0580@students.example.com,0074738831,AI,2022-06-22,Vadodara,Gujarat,60.98,54750.00,0
+Kalyani,Wagh,2005-04-10,Female,kalyani.wagh.0581@students.example.com,0048130236,CS,2022-08-18,Dhule,Maharashtra,63.07,102500.00,0
+Sneha,Koli,2004-05-28,Female,sneha.koli.0582@students.example.com,0022634656,IT,2024-06-25,Chhatrapati Sambhajinagar,Maharashtra,63.58,52500.00,1
+Suraj,Thorat,2006-03-07,Male,suraj.thorat.0583@students.example.com,0045032262,CE,2024-07-26,Beed,Maharashtra,51.49,87000.00,1
+Vidya,Kamath,2005-08-04,Female,vidya.kamath.0584@students.example.com,0089231343,CE,2024-06-15,Mangaluru,Karnataka,56.77,87000.00,1
+Sahil,Khale,2005-06-22,Male,sahil.khale.0585@students.example.com,0053824129,AI,2023-07-28,Chhatrapati Sambhajinagar,Maharashtra,72.57,84000.00,1
+Siddhant,Khan,2003-10-14,Male,siddhant.khan.0586@students.example.com,0027792924,CE,2023-08-20,Noida,Uttar Pradesh,77.09,84500.00,1
+Vaibhav,Mane,2005-12-29,Male,vaibhav.mane.0587@students.example.com,0065341626,ME,2024-08-13,Solapur,Maharashtra,53.44,90000.00,1
+Priya,Kharat,2007-11-15,Female,priya.kharat.0588@students.example.com,0061613956,E&TC,2025-09-12,Ahilyanagar,Maharashtra,78.22,48500.00,1
+Prajakta,Londhe,2004-12-11,Female,prajakta.londhe.0589@students.example.com,0026298501,CE,2024-06-16,Chhatrapati Sambhajinagar,Maharashtra,45.58,43500.00,1
+Pooja,Gawande,2007-08-21,Female,pooja.gawande.0590@students.example.com,0050731058,AI,2026-07-23,Pimpri-Chinchwad,Maharashtra,69.62,119500.00,1
+Sanika,Sapkal,2002-09-30,Female,sanika.sapkal.0591@students.example.com,0010496404,CE,2022-06-19,Satara,Maharashtra,79.69,82000.00,0
+Bhavesh,Deshpande,2004-10-09,Male,bhavesh.deshpande.0592@students.example.com,0095653612,CS,2024-08-27,Nashik,Maharashtra,46.93,53750.00,1
+Ayush,Shetty,2005-08-29,Male,ayush.shetty.0593@students.example.com,0011764135,IT,2024-07-29,Hubballi,Karnataka,86.96,78750.00,1
+Bhavesh,Kamble,2003-06-22,Male,bhavesh.kamble.0594@students.example.com,0098181020,AI,2022-09-16,Jalgaon,Maharashtra,99.95,109500.00,0
+Tanvi,Wagh,2004-07-19,Female,tanvi.wagh.0595@students.example.com,0085768853,CS,2024-08-22,Pune,Maharashtra,64.90,107500.00,1
+Gayatri,Borade,2006-11-27,Female,gayatri.borade.0596@students.example.com,0012034517,ME,2024-09-20,Baramati,Maharashtra,70.22,90000.00,1
+Niraj,Pandey,2005-10-15,Male,niraj.pandey.0597@students.example.com,0056500305,CE,2023-09-10,Noida,Uttar Pradesh,79.68,84500.00,1
+Lakshmi,Raju,2004-07-30,Female,lakshmi.raju.0598@students.example.com,0037262361,ME,2022-09-03,Nizamabad,Telangana,78.50,85000.00,0
+Parth,Gandhi,2005-12-14,Male,parth.gandhi.0599@students.example.com,0086870322,ME,2025-09-21,Ahmedabad,Gujarat,66.69,69375.00,1
+Manasi,Deshmukh,2003-10-04,Female,manasi.deshmukh.0600@students.example.com,0096518464,ME,2021-08-19,Satara,Maharashtra,61.32,82500.00,0
+Sanket,Jadhav,2004-07-03,Male,sanket.jadhav.0601@students.example.com,0058599014,CS,2024-06-24,Ratnagiri,Maharashtra,76.12,80625.00,1
+Sanika,Jadhav,2007-09-27,Female,sanika.jadhav.0602@students.example.com,0090363767,ME,2026-07-08,Parbhani,Maharashtra,75.85,71250.00,1
+Arya,Nambiar,2006-03-11,Female,arya.nambiar.0603@students.example.com,0070053798,CE,2025-08-29,Kochi,Kerala,79.05,89500.00,1
+Vedant,Solanki,2007-02-07,Male,vedant.solanki.0604@students.example.com,0015097436,AI,2025-08-15,Kota,Rajasthan,91.11,29250.00,1
+Neha,Saini,2005-10-23,Female,neha.saini.0605@students.example.com,0082114245,ME,2025-09-16,Ajmer,Rajasthan,64.68,92500.00,1
+Khushi,Sonawane,2003-09-12,Female,khushi.sonawane.0606@students.example.com,0055598395,ME,2022-09-22,Baramati,Maharashtra,75.57,85000.00,0
+Mayur,Ghadge,2008-01-23,Male,mayur.ghadge.0607@students.example.com,0030933192,CS,2026-09-06,Ahilyanagar,Maharashtra,62.41,112500.00,0
+Shreyas,Shinde,2008-02-28,Male,shreyas.shinde.0608@students.example.com,0050013996,CS,2025-08-30,Pune,Maharashtra,80.77,55000.00,1
+Aadhya,Khairnar,2008-09-18,Female,aadhya.khairnar.0609@students.example.com,0045716734,ME,2026-07-29,Dhule,Maharashtra,70.34,95000.00,1
+Sanket,Khale,2007-08-21,Male,sanket.khale.0610@students.example.com,0084407697,CS,2026-06-21,Jalgaon,Maharashtra,50.70,112500.00,1
+Esha,Sawant,2003-03-21,Female,esha.sawant.0611@students.example.com,0065843596,CE,2021-09-14,Nagpur,Maharashtra,77.78,79500.00,0
+Anirudh,Sapkal,2004-11-08,Male,anirudh.sapkal.0612@students.example.com,0080076218,ME,2022-07-02,Mumbai,Maharashtra,73.90,85000.00,0
+Rushikesh,Sharma,2001-08-24,Male,rushikesh.sharma.0613@students.example.com,0014782205,CE,2021-08-24,Gwalior,Madhya Pradesh,73.26,39750.00,0
+Pranav,Joshi,2009-07-16,Male,pranav.joshi.0614@students.example.com,0027490022,CE,2026-08-21,Mangaluru,Karnataka,82.29,92000.00,1
+Sara,Solanki,2006-06-16,Female,sara.solanki.0615@students.example.com,0045359555,IT,2026-08-29,Kota,Rajasthan,89.20,110000.00,1
+Rashmi,Gokhale,2005-12-15,Female,rashmi.gokhale.0616@students.example.com,0075420203,AI,2025-08-30,Kolhapur,Maharashtra,57.04,29250.00,1
+Aniket,Kumar,2005-01-24,Male,aniket.kumar.0617@students.example.com,0048001922,ME,2023-07-08,Hyderabad,Telangana,57.84,87500.00,1
+Rashmi,Jain,2005-08-06,Female,rashmi.jain.0618@students.example.com,0078164076,CE,2022-09-04,Ajmer,Rajasthan,52.91,82000.00,0
+Harsh,Shirodkar,2005-02-27,Male,harsh.shirodkar.0619@students.example.com,0018249323,CS,2022-08-26,Thane,Maharashtra,74.16,51250.00,0
+Ashish,Rao,2002-01-25,Male,ashish.rao.0620@students.example.com,0062098792,ME,2021-08-28,Dharwad,Karnataka,70.72,82500.00,0
+Ankit,Sane,2004-01-25,Male,ankit.sane.0621@students.example.com,0092042383,CS,2021-08-20,Ahilyanagar,Maharashtra,62.10,100000.00,0
+Kalyani,Phadke,2007-08-16,Female,kalyani.phadke.0622@students.example.com,0050735519,IT,2025-09-14,Ratnagiri,Maharashtra,65.00,53750.00,1
+Ayesha,Bhagat,2006-11-08,Female,ayesha.bhagat.0623@students.example.com,0072882504,CE,2025-07-12,Nagpur,Maharashtra,75.50,89500.00,1
+Bhavesh,Thorat,2008-08-06,Male,bhavesh.thorat.0624@students.example.com,0040870634,CS,2026-06-23,Jalgaon,Maharashtra,69.21,84375.00,1
+Rakesh,Choudhary,2007-06-08,Male,rakesh.choudhary.0625@students.example.com,0083663811,E&TC,2025-09-01,Ujjain,Madhya Pradesh,56.15,72750.00,1
+Mitali,Reddy,2002-03-03,Female,mitali.reddy.0626@students.example.com,0077056528,AI,2021-08-24,Bengaluru,Karnataka,72.83,107000.00,0
+Sanjana,Gholap,2006-12-27,Female,sanjana.gholap.0627@students.example.com,0067789094,IT,2024-09-18,Chhatrapati Sambhajinagar,Maharashtra,82.18,26250.00,1
+Kedar,Mukherjee,2005-04-18,Male,kedar.mukherjee.0628@students.example.com,0052576547,IT,2022-07-19,Siliguri,West Bengal,53.96,50000.00,0
+Apurva,Kamble,2009-05-30,Female,apurva.kamble.0629@students.example.com,0039761490,CS,2026-08-15,Latur,Maharashtra,72.58,112500.00,1
+Ankit,Kapse,2002-06-10,Male,ankit.kapse.0630@students.example.com,0044168736,ME,2021-07-24,Sangli,Maharashtra,82.25,82500.00,0
+Akshay,Mahajan,2004-03-31,Male,akshay.mahajan.0631@students.example.com,0048221408,IT,2023-08-23,Jalna,Maharashtra,65.45,102500.00,1
+Bhavesh,Damle,2001-11-30,Male,bhavesh.damle.0632@students.example.com,0091986552,IT,2021-07-31,Nashik,Maharashtra,78.47,48750.00,0
+Tejas,Pansare,2007-03-16,Male,tejas.pansare.0633@students.example.com,0033942261,AI,2025-07-31,Akola,Maharashtra,99.17,117000.00,1
+Deepak,Pandey,2005-12-01,Male,deepak.pandey.0634@students.example.com,0091814059,IT,2025-06-18,Varanasi,Uttar Pradesh,69.13,107500.00,1
+Rajeshwari,Khot,2007-12-28,Female,rajeshwari.khot.0635@students.example.com,0073382236,ME,2026-07-02,Nashik,Maharashtra,57.40,95000.00,1
+Komal,More,2006-07-15,Female,komal.more.0636@students.example.com,0055636315,CE,2024-08-04,Wardha,Maharashtra,77.33,87000.00,1
+Chinmay,Gokhale,2005-08-29,Male,chinmay.gokhale.0637@students.example.com,0070219132,CS,2025-08-21,Satara,Maharashtra,86.34,82500.00,0
+Mohit,Kulkarni,2004-07-16,Male,mohit.kulkarni.0638@students.example.com,0062743358,CE,2023-08-27,Nanded,Maharashtra,67.45,84500.00,1
+Aniket,Gaikwad,2004-11-29,Male,aniket.gaikwad.0639@students.example.com,0037533153,E&TC,2024-06-24,Nanded,Maharashtra,57.47,94500.00,1
+Sonali,Gokhale,2003-11-23,Female,sonali.gokhale.0640@students.example.com,0024139781,E&TC,2023-06-20,Chhatrapati Sambhajinagar,Maharashtra,68.52,69000.00,1
+Kirti,Shukla,2009-01-14,Female,kirti.shukla.0641@students.example.com,0045971972,AI,2026-09-01,Akola,Maharashtra,78.75,59750.00,1
+Dev,Kulkarni,2008-08-28,Male,dev.kulkarni.0642@students.example.com,0073102993,CS,2026-08-04,Baramati,Maharashtra,60.79,56250.00,1
+Diya,Rathore,2005-04-07,Female,diya.rathore.0643@students.example.com,0017982326,AI,2024-07-10,Ajmer,Rajasthan,68.76,114500.00,1
+Sneha,Parmar,2008-05-07,Female,sneha.parmar.0644@students.example.com,0071123480,IT,2025-06-25,Jamnagar,Gujarat,61.44,80625.00,1
+Shashank,Patil,2007-09-22,Male,shashank.patil.0645@students.example.com,0095125578,CE,2026-08-18,Sangli,Maharashtra,63.86,69000.00,1
+Anirudh,Nair,2006-07-04,Male,anirudh.nair.0646@students.example.com,0072581981,CS,2023-07-29,Thiruvananthapuram,Kerala,99.95,105000.00,1
+Karthik,Kadam,2004-04-10,Male,karthik.kadam.0647@students.example.com,0059674227,CS,2022-06-27,Nashik,Maharashtra,60.27,102500.00,0
+Hrithik,Jagtap,2002-05-05,Male,hrithik.jagtap.0648@students.example.com,0010572945,E&TC,2022-06-17,Latur,Maharashtra,66.45,89500.00,0
+Imran,Phadke,2007-05-12,Male,imran.phadke.0649@students.example.com,0045618684,AI,2024-07-12,Amravati,Maharashtra,81.51,57250.00,1
+Tejas,Bansal,2008-06-17,Male,tejas.bansal.0650@students.example.com,0090909106,IT,2026-09-15,Jalandhar,Punjab,82.93,110000.00,0
+Kunal,Reddy,2008-02-05,Male,kunal.reddy.0651@students.example.com,0056569983,CS,2026-07-21,Mysuru,Karnataka,55.42,112500.00,1
+Omkar,Sane,2007-05-30,Male,omkar.sane.0652@students.example.com,0017864287,IT,2026-09-19,Nanded,Maharashtra,73.99,82500.00,1
+Yashika,Rathore,2006-04-30,Female,yashika.rathore.0653@students.example.com,0012085089,ME,2024-08-06,Kota,Rajasthan,64.69,90000.00,1
+Shreyas,Joshi,2008-01-13,Male,shreyas.joshi.0654@students.example.com,0067116009,E&TC,2025-06-28,Solapur,Maharashtra,74.98,97000.00,1
+Ashish,Ghadge,2003-06-06,Male,ashish.ghadge.0655@students.example.com,0024718345,ME,2021-07-25,Jalgaon,Maharashtra,83.91,82500.00,0
+Meera,Soni,2007-03-31,Female,meera.soni.0656@students.example.com,0033241866,CE,2026-09-15,Bhopal,Madhya Pradesh,72.32,69000.00,1
+Zaid,Gupta,2007-11-05,Male,zaid.gupta.0657@students.example.com,0025375474,IT,2025-07-17,Indore,Madhya Pradesh,76.20,107500.00,1
+Mahesh,Mishra,2008-09-20,Male,mahesh.mishra.0658@students.example.com,0076657561,IT,2026-08-25,Indore,Madhya Pradesh,86.05,110000.00,1
+Kritika,Yadav,2007-04-07,Female,kritika.yadav.0659@students.example.com,0030564189,E&TC,2024-07-17,Gwalior,Madhya Pradesh,67.60,94500.00,0
+Harshal,Kumar,2005-03-29,Male,harshal.kumar.0660@students.example.com,0042781148,ME,2025-06-15,Karimnagar,Telangana,86.00,92500.00,1
+Shreyas,Rao,2008-08-14,Male,shreyas.rao.0661@students.example.com,0033465565,CE,2025-09-08,Bengaluru,Karnataka,78.84,89500.00,1
+Dhruv,Kulkarni,2006-09-20,Male,dhruv.kulkarni.0662@students.example.com,0031632325,IT,2026-08-22,Nanded,Maharashtra,60.46,27500.00,1
+Prasad,Shukla,2007-11-02,Male,prasad.shukla.0663@students.example.com,0021166987,IT,2025-08-14,Sangli,Maharashtra,75.20,107500.00,1
+Esha,Sharma,2006-05-04,Female,esha.sharma.0664@students.example.com,0065904709,AI,2025-08-01,Ujjain,Madhya Pradesh,74.02,29250.00,1
+Varsha,Shirodkar,2006-10-04,Female,varsha.shirodkar.0665@students.example.com,0045062059,CE,2024-07-29,Wardha,Maharashtra,56.51,87000.00,1
+Vikas,Gill,2004-05-15,Male,vikas.gill.0666@students.example.com,0042869052,E&TC,2022-08-26,Amritsar,Punjab,52.52,67125.00,0
+Arjun,Tripathi,2003-11-22,Male,arjun.tripathi.0667@students.example.com,0049848306,AI,2021-06-28,Lucknow,Uttar Pradesh,72.36,107000.00,0
+Kalyani,Kulkarni,2005-04-18,Female,kalyani.kulkarni.0668@students.example.com,0019241009,AI,2022-09-04,Nanded,Maharashtra,82.87,109500.00,0
+Parth,Joseph,2009-01-09,Male,parth.joseph.0669@students.example.com,0046111305,CE,2026-07-19,Kozhikode,Kerala,81.06,92000.00,1
+Shreyas,Pansare,2003-09-13,Male,shreyas.pansare.0670@students.example.com,0091604383,CE,2023-08-05,Jalna,Maharashtra,53.87,84500.00,1
+Megha,Gaikwad,2004-03-09,Female,megha.gaikwad.0671@students.example.com,0075552506,E&TC,2022-07-06,Sangli,Maharashtra,65.43,89500.00,0
+Shreya,Mohite,2003-03-06,Female,shreya.mohite.0672@students.example.com,0022321636,E&TC,2023-06-21,Jalna,Maharashtra,56.83,92000.00,1
+Akshay,Agarwal,2004-04-06,Male,akshay.agarwal.0673@students.example.com,0050101327,CS,2021-07-27,Jaipur,Rajasthan,64.70,100000.00,0
+Rajeshwari,Bhosale,2008-12-15,Female,rajeshwari.bhosale.0674@students.example.com,0088981718,CS,2026-07-08,Nanded,Maharashtra,80.86,84375.00,1
+Yashasvi,Sonawane,2003-11-15,Female,yashasvi.sonawane.0675@students.example.com,0080698902,CS,2021-07-24,Amravati,Maharashtra,62.30,100000.00,0
+Fatima,Kumar,2006-09-01,Female,fatima.kumar.0676@students.example.com,0028654601,AI,2025-06-30,Coimbatore,Tamil Nadu,69.16,117000.00,1
+Sachin,Kharat,2005-06-22,Male,sachin.kharat.0677@students.example.com,0080334248,E&TC,2025-09-17,Pune,Maharashtra,60.47,97000.00,1
+Dev,Gowda,2007-04-11,Male,dev.gowda.0678@students.example.com,0017392025,AI,2025-06-24,Vijayapura,Karnataka,68.40,117000.00,1
+Gauri,Rathore,2004-05-23,Female,gauri.rathore.0679@students.example.com,0043647683,CE,2021-08-15,Jodhpur,Rajasthan,72.20,39750.00,0
+Manish,Pereira,2006-12-16,Male,manish.pereira.0680@students.example.com,0094875767,AI,2026-06-30,Mapusa,Goa,85.22,89625.00,1
+Atharva,Deshmukh,2008-04-30,Male,atharva.deshmukh.0681@students.example.com,0019338663,CE,2025-07-13,Wardha,Maharashtra,88.76,89500.00,1
+Shreya,Kapse,2005-03-22,Female,shreya.kapse.0682@students.example.com,0082625449,CS,2024-09-22,Nagpur,Maharashtra,68.40,107500.00,1
+Saurabh,Shirole,2005-06-23,Male,saurabh.shirole.0683@students.example.com,0021298280,IT,2024-08-21,Nagpur,Maharashtra,66.66,105000.00,1
+Rajat,Patekar,2007-07-12,Male,rajat.patekar.0684@students.example.com,0080411777,ME,2024-09-07,Amravati,Maharashtra,76.28,90000.00,1
+Priya,Ghadge,2003-10-07,Female,priya.ghadge.0685@students.example.com,0057617067,CS,2022-07-22,Ratnagiri,Maharashtra,96.45,102500.00,0
+Sachin,Mahajan,2006-06-13,Male,sachin.mahajan.0686@students.example.com,0070620143,IT,2026-08-13,Wardha,Maharashtra,76.26,110000.00,1
+Mayur,Joshi,2008-08-26,Male,mayur.joshi.0687@students.example.com,0052997981,CS,2026-09-18,Jamnagar,Gujarat,79.68,112500.00,1
+Pragati,Gandhi,2004-07-09,Female,pragati.gandhi.0688@students.example.com,0027091759,AI,2024-09-11,Surat,Gujarat,90.68,114500.00,1
+Sameer,Raman,2005-02-23,Male,sameer.raman.0689@students.example.com,0079807883,IT,2022-08-24,Chennai,Tamil Nadu,85.62,100000.00,0
+Jay,Nair,2007-05-08,Male,jay.nair.0690@students.example.com,0025108316,E&TC,2024-09-14,Salem,Tamil Nadu,68.71,94500.00,1
+Prajakta,Deshpande,2003-07-30,Female,prajakta.deshpande.0691@students.example.com,0081929336,CS,2022-08-08,Nagpur,Maharashtra,83.80,102500.00,0
+Nidhi,Reddy,2004-02-04,Female,nidhi.reddy.0692@students.example.com,0028505451,CS,2023-09-18,Warangal,Telangana,77.19,26250.00,1
+Manish,Roy,2005-04-04,Male,manish.roy.0693@students.example.com,0084458492,CS,2025-08-04,Siliguri,West Bengal,63.66,110000.00,1
+Kedar,Gore,2007-02-03,Male,kedar.gore.0694@students.example.com,0099281128,AI,2025-07-25,Chhatrapati Sambhajinagar,Maharashtra,56.95,117000.00,0
+Vinay,Mahajan,2001-04-14,Male,vinay.mahajan.0695@students.example.com,0061932451,CS,2021-07-02,Nagpur,Maharashtra,74.83,25000.00,0
+Ankit,Raman,2008-04-05,Male,ankit.raman.0696@students.example.com,0027218683,CE,2025-09-24,Coimbatore,Tamil Nadu,70.59,67125.00,1
+Apurva,Shirole,2008-01-09,Female,apurva.shirole.0697@students.example.com,0028268908,IT,2025-08-19,Thane,Maharashtra,64.11,53750.00,1
+Deepali,More,2005-07-02,Female,deepali.more.0698@students.example.com,0028498904,CS,2023-08-03,Nanded,Maharashtra,73.62,26250.00,1
+Sneha,Shinde,2003-05-20,Female,sneha.shinde.0699@students.example.com,0058134811,ME,2023-07-09,Ratnagiri,Maharashtra,49.35,43750.00,1
+Shreyas,Gandhi,2004-04-22,Male,shreyas.gandhi.0700@students.example.com,0080916080,ME,2022-08-04,Gandhinagar,Gujarat,88.15,42500.00,0
+Yash,Wagh,2004-11-03,Male,yash.wagh.0701@students.example.com,0060632597,IT,2023-06-28,Parbhani,Maharashtra,70.14,102500.00,1
+Harshal,Naik,2003-12-25,Male,harshal.naik.0702@students.example.com,0042649343,E&TC,2023-08-16,Panaji,Goa,70.34,92000.00,1
+Anjali,Deshmukh,2006-05-20,Female,anjali.deshmukh.0703@students.example.com,0016376757,AI,2026-08-30,Pune,Maharashtra,67.26,119500.00,1
+Chetan,Varma,2005-04-20,Male,chetan.varma.0704@students.example.com,0098193721,E&TC,2024-09-16,Karimnagar,Telangana,66.38,94500.00,1
+Zara,Kulkarni,2002-12-08,Female,zara.kulkarni.0705@students.example.com,0068598229,CE,2021-06-30,Mangaluru,Karnataka,78.50,79500.00,0
+Kalyani,Raut,2007-05-31,Female,kalyani.raut.0706@students.example.com,0077805070,ME,2024-09-14,Thane,Maharashtra,58.10,90000.00,1
+Arya,Salunkhe,2002-01-13,Female,arya.salunkhe.0707@students.example.com,0040416491,AI,2021-06-19,Beed,Maharashtra,43.84,53500.00,0
+Siddharth,Choudhary,2007-08-19,Male,siddharth.choudhary.0708@students.example.com,0068525812,IT,2025-07-19,Ujjain,Madhya Pradesh,84.47,107500.00,1
+Shreyas,Deshpande,2002-06-09,Male,shreyas.deshpande.0709@students.example.com,0060856849,E&TC,2022-09-18,Nagpur,Maharashtra,73.92,89500.00,0
+Vinay,Sapkal,2005-06-10,Male,vinay.sapkal.0710@students.example.com,0076287505,CS,2023-09-24,Satara,Maharashtra,76.63,78750.00,1
+Aryan,Nimbalkar,2006-10-22,Male,aryan.nimbalkar.0711@students.example.com,0045215979,IT,2026-07-23,Chhatrapati Sambhajinagar,Maharashtra,76.62,110000.00,1
+Deepak,Phadke,2004-12-12,Male,deepak.phadke.0712@students.example.com,0065109076,IT,2022-08-31,Satara,Maharashtra,63.00,50000.00,0
+Mitali,Shetty,2005-02-27,Female,mitali.shetty.0713@students.example.com,0099808656,AI,2022-08-29,Belagavi,Karnataka,58.46,109500.00,0
+Divya,Hegde,2004-04-25,Female,divya.hegde.0714@students.example.com,0032773895,E&TC,2021-07-03,Belagavi,Karnataka,67.92,65250.00,0
+Vaishnavi,Mishra,2002-11-28,Female,vaishnavi.mishra.0715@students.example.com,0013272210,AI,2021-08-05,Agra,Uttar Pradesh,62.60,107000.00,0
+Mohit,Kumar,2002-04-18,Male,mohit.kumar.0716@students.example.com,0090308301,AI,2021-08-29,Salem,Tamil Nadu,71.49,107000.00,0
+Divya,Kharat,2004-01-14,Female,divya.kharat.0717@students.example.com,0024839429,IT,2022-09-14,Sangli,Maharashtra,71.32,25000.00,0
+Riya,Verma,2003-06-11,Female,riya.verma.0718@students.example.com,0092872691,E&TC,2022-08-24,Jabalpur,Madhya Pradesh,72.76,44750.00,0
+Vivek,Joshi,2006-04-29,Male,vivek.joshi.0719@students.example.com,0054709880,CE,2026-08-13,Udaipur,Rajasthan,62.39,46000.00,1
+Amol,Patel,2006-07-02,Male,amol.patel.0720@students.example.com,0020109329,IT,2024-08-11,Jamnagar,Gujarat,71.70,78750.00,1
+Sana,Sutar,2003-10-06,Female,sana.sutar.0721@students.example.com,0061018259,IT,2021-09-22,Latur,Maharashtra,69.59,48750.00,0
+Sumit,Shirole,2007-11-24,Male,sumit.shirole.0722@students.example.com,0044443408,IT,2025-07-15,Ahilyanagar,Maharashtra,73.49,107500.00,1
+Vandana,Kshirsagar,2006-11-05,Female,vandana.kshirsagar.0723@students.example.com,0033649628,CS,2024-07-05,Nagpur,Maharashtra,60.88,53750.00,1
+Yash,Kamath,2005-03-09,Male,yash.kamath.0724@students.example.com,0095254768,ME,2024-09-01,Vijayapura,Karnataka,67.84,45000.00,1
+Karan,Kamath,2003-01-02,Male,karan.kamath.0725@students.example.com,0055424229,CE,2021-09-16,Mysuru,Karnataka,65.88,79500.00,0
+Amrita,Jagtap,2002-12-02,Female,amrita.jagtap.0726@students.example.com,0059814828,CS,2021-07-01,Jalna,Maharashtra,84.83,100000.00,0
+Arpita,Bhat,2004-09-20,Female,arpita.bhat.0727@students.example.com,0080509899,CE,2022-09-15,Vijayapura,Karnataka,73.00,82000.00,0
+Amrita,Borade,2002-08-20,Female,amrita.borade.0728@students.example.com,0014245271,ME,2021-08-26,Jalgaon,Maharashtra,78.61,82500.00,0
+Yashika,Shinde,2003-07-25,Female,yashika.shinde.0729@students.example.com,0028853178,CS,2023-08-23,Nanded,Maharashtra,66.76,105000.00,1
+Karthik,Krishnan,2008-02-04,Male,karthik.krishnan.0730@students.example.com,0081155520,IT,2026-08-09,Madurai,Tamil Nadu,73.14,82500.00,1
+Vaibhav,Patil,2006-05-27,Male,vaibhav.patil.0731@students.example.com,0033057898,CE,2026-07-21,Belagavi,Karnataka,71.69,92000.00,1
+Prasad,Trivedi,2009-04-15,Male,prasad.trivedi.0732@students.example.com,0048285662,AI,2026-08-04,Vadodara,Gujarat,73.57,89625.00,1
+Pratiksha,Sane,2005-01-13,Female,pratiksha.sane.0733@students.example.com,0056876339,E&TC,2022-06-22,Amravati,Maharashtra,70.37,67125.00,0
+Sakshi,Gill,2005-08-02,Female,sakshi.gill.0734@students.example.com,0042420733,E&TC,2025-08-26,Patiala,Punjab,64.71,97000.00,1
+Khushi,Bhosale,2004-08-26,Female,khushi.bhosale.0735@students.example.com,0078940602,E&TC,2024-07-13,Amravati,Maharashtra,66.30,94500.00,1
+Sara,Krishnan,2005-06-15,Female,sara.krishnan.0736@students.example.com,0059159141,CE,2023-08-10,Chennai,Tamil Nadu,66.17,84500.00,1
+Gauri,Dsouza,2006-01-13,Female,gauri.dsouza.0737@students.example.com,0033343465,E&TC,2025-06-19,Mapusa,Goa,75.42,48500.00,1
+Rucha,Goud,2003-02-03,Female,rucha.goud.0738@students.example.com,0050727436,CE,2022-07-21,Warangal,Telangana,69.62,20500.00,0
+Gayatri,Salunkhe,2004-02-03,Female,gayatri.salunkhe.0739@students.example.com,0052213736,CE,2021-09-12,Nashik,Maharashtra,68.19,79500.00,0
+Mrunal,More,2002-11-26,Female,mrunal.more.0740@students.example.com,0076663257,ME,2022-09-05,Amravati,Maharashtra,89.75,42500.00,0
+Trupti,Ghadge,2009-03-05,Female,trupti.ghadge.0741@students.example.com,0010848034,ME,2026-07-20,Ahilyanagar,Maharashtra,76.26,95000.00,1
+Siddharth,Vyas,2006-05-10,Male,siddharth.vyas.0742@students.example.com,0043866408,CS,2024-07-19,Gandhinagar,Gujarat,68.39,107500.00,1
+Karthik,Prabhu,2005-08-22,Male,karthik.prabhu.0743@students.example.com,0093434473,AI,2025-09-08,Belagavi,Karnataka,54.82,117000.00,1
+Gauri,Yadav,2005-04-19,Female,gauri.yadav.0744@students.example.com,0021092365,CE,2022-08-12,Jabalpur,Madhya Pradesh,71.52,82000.00,0
+Gauri,Bhosale,2005-01-20,Female,gauri.bhosale.0745@students.example.com,0075582148,CE,2023-08-31,Pimpri-Chinchwad,Maharashtra,77.38,42250.00,1
+Rajat,Trivedi,2008-10-19,Male,rajat.trivedi.0746@students.example.com,0099198683,E&TC,2026-08-31,Vadodara,Gujarat,68.58,99500.00,1
+Akshay,Roy,2007-04-03,Male,akshay.roy.0747@students.example.com,0026719681,AI,2025-07-28,Howrah,West Bengal,59.79,117000.00,1
+Janhavi,Desai,2003-01-22,Female,janhavi.desai.0748@students.example.com,0059436438,CE,2022-07-30,Hubballi,Karnataka,74.94,82000.00,0
+Akash,Pereira,2003-02-01,Male,akash.pereira.0749@students.example.com,0081031468,CS,2022-09-14,Panaji,Goa,92.71,76875.00,0
+Raj,Sapkal,2006-01-11,Male,raj.sapkal.0750@students.example.com,0076724009,AI,2023-08-11,Beed,Maharashtra,74.34,56000.00,1
+Kirti,Khale,2008-04-03,Female,kirti.khale.0751@students.example.com,0018302481,IT,2025-06-27,Mumbai,Maharashtra,68.54,53750.00,1
+Shreyas,Ghosh,2007-06-28,Male,shreyas.ghosh.0752@students.example.com,0027463006,ME,2024-07-21,Durgapur,West Bengal,65.98,90000.00,1
+Pratiksha,Chavan,2008-05-10,Female,pratiksha.chavan.0753@students.example.com,0063867244,IT,2025-09-19,Pimpri-Chinchwad,Maharashtra,56.68,80625.00,1
+Simran,Hegde,2006-08-27,Female,simran.hegde.0754@students.example.com,0043208236,ME,2024-08-16,Dharwad,Karnataka,64.25,90000.00,1
+Rutuja,Jadhav,2005-06-06,Female,rutuja.jadhav.0755@students.example.com,0099742705,ME,2024-07-21,Nanded,Maharashtra,83.22,90000.00,1
+Meera,Joshi,2008-05-12,Female,meera.joshi.0756@students.example.com,0010492148,AI,2026-09-12,Mangaluru,Karnataka,66.96,89625.00,1
+Radha,Chavan,2003-11-24,Female,radha.chavan.0757@students.example.com,0044454099,IT,2022-07-01,Ratnagiri,Maharashtra,75.43,75000.00,0
+Arjun,Desai,2008-06-04,Male,arjun.desai.0758@students.example.com,0011046457,ME,2026-07-29,Surat,Gujarat,81.68,23750.00,1
+Sachin,More,2003-09-05,Male,sachin.more.0759@students.example.com,0011373374,IT,2023-09-22,Baramati,Maharashtra,67.50,102500.00,1
+Anirudh,Kapse,2003-03-11,Male,anirudh.kapse.0760@students.example.com,0089941370,E&TC,2021-07-13,Thane,Maharashtra,46.63,87000.00,0
+Nilesh,Deshpande,2007-07-06,Male,nilesh.deshpande.0761@students.example.com,0016154986,E&TC,2025-07-21,Satara,Maharashtra,80.04,97000.00,0
+Vedant,Jagtap,2003-06-04,Male,vedant.jagtap.0762@students.example.com,0086828764,E&TC,2023-08-31,Akola,Maharashtra,76.05,92000.00,1
+Suraj,Borade,2007-11-30,Male,suraj.borade.0763@students.example.com,0095517271,E&TC,2026-07-03,Ahilyanagar,Maharashtra,82.80,99500.00,1
+Pragati,Reddy,2005-04-24,Female,pragati.reddy.0764@students.example.com,0072297253,IT,2025-06-18,Warangal,Telangana,74.52,107500.00,1
+Isha,Bhosale,2007-10-19,Female,isha.bhosale.0765@students.example.com,0066389186,E&TC,2025-07-25,Latur,Maharashtra,73.20,48500.00,1
+Om,Jadhav,2007-07-14,Male,om.jadhav.0766@students.example.com,0057973969,IT,2025-06-21,Jalgaon,Maharashtra,64.53,107500.00,1
+Zaid,Mahajan,2004-07-21,Male,zaid.mahajan.0767@students.example.com,0078149311,CS,2024-06-16,Beed,Maharashtra,81.19,53750.00,1
+Aryan,Dubey,2003-02-03,Male,aryan.dubey.0768@students.example.com,0057260939,CS,2021-08-30,Ujjain,Madhya Pradesh,90.03,100000.00,0
+Kirti,Sapkal,2002-10-24,Female,kirti.sapkal.0769@students.example.com,0087998331,E&TC,2022-07-06,Wardha,Maharashtra,78.51,89500.00,0
+Pranali,Jain,2008-12-02,Female,pranali.jain.0770@students.example.com,0038442289,CS,2026-07-18,Jaipur,Rajasthan,80.28,112500.00,1
+Sanika,Bhatt,2006-10-30,Female,sanika.bhatt.0771@students.example.com,0045168384,CS,2025-08-05,Jamnagar,Gujarat,77.72,82500.00,1
+Radha,Sutar,2007-12-24,Female,radha.sutar.0772@students.example.com,0086904436,IT,2025-09-20,Parbhani,Maharashtra,85.03,107500.00,1
+Zara,Shukla,2004-10-27,Female,zara.shukla.0773@students.example.com,0080840179,CS,2024-07-24,Wardha,Maharashtra,58.03,107500.00,1
+Nisha,Gholap,2004-06-27,Female,nisha.gholap.0774@students.example.com,0068325028,E&TC,2023-09-08,Beed,Maharashtra,71.79,92000.00,1
+Divya,Kamat,2006-04-24,Female,divya.kamat.0775@students.example.com,0026113915,ME,2024-06-20,Margao,Goa,55.31,45000.00,1
+Atharva,Sonawane,2007-06-02,Male,atharva.sonawane.0776@students.example.com,0082958283,ME,2025-08-19,Sangli,Maharashtra,72.44,92500.00,1
+Tushar,Sharma,2008-03-26,Male,tushar.sharma.0777@students.example.com,0081441882,ME,2026-06-17,Bhopal,Madhya Pradesh,81.24,95000.00,1
+Apurva,Jain,2005-06-05,Female,apurva.jain.0778@students.example.com,0023489210,CS,2024-07-11,Kota,Rajasthan,59.49,80625.00,1
+Anish,Londhe,2004-11-05,Male,anish.londhe.0779@students.example.com,0025879728,CE,2023-06-21,Nanded,Maharashtra,85.27,84500.00,1
+Radha,Khairnar,2004-02-21,Female,radha.khairnar.0780@students.example.com,0017782144,ME,2022-08-12,Mumbai,Maharashtra,87.07,42500.00,0
+Vaishnavi,Shinde,2006-03-04,Female,vaishnavi.shinde.0781@students.example.com,0089346429,IT,2024-07-21,Pimpri-Chinchwad,Maharashtra,76.16,105000.00,1
+Sonali,Gaikwad,2006-04-29,Female,sonali.gaikwad.0782@students.example.com,0070932720,E&TC,2025-09-16,Jalna,Maharashtra,74.96,97000.00,1
+Viraj,Gandhi,2005-11-04,Male,viraj.gandhi.0783@students.example.com,0065861647,IT,2025-09-22,Rajkot,Gujarat,47.82,107500.00,1
+Rohan,Shinde,2003-06-04,Male,rohan.shinde.0784@students.example.com,0085512585,IT,2022-09-08,Jalna,Maharashtra,67.32,100000.00,0
+Pooja,Patel,2007-03-06,Female,pooja.patel.0785@students.example.com,0076605720,CE,2025-07-12,Ahmedabad,Gujarat,75.32,89500.00,1
+Amol,Naik,2007-03-07,Male,amol.naik.0786@students.example.com,0081159358,CS,2024-07-15,Mapusa,Goa,73.35,80625.00,0
+Vaibhav,Gandhi,2007-02-06,Male,vaibhav.gandhi.0787@students.example.com,0011742043,CE,2025-06-26,Rajkot,Gujarat,76.71,89500.00,1
+Rutuja,Thorat,2007-12-17,Female,rutuja.thorat.0788@students.example.com,0019562400,E&TC,2025-07-24,Parbhani,Maharashtra,61.23,48500.00,1
+Priya,Desai,2002-05-10,Female,priya.desai.0789@students.example.com,0077618200,AI,2022-06-16,Surat,Gujarat,97.85,54750.00,0
+Amol,Parmar,2005-12-09,Male,amol.parmar.0790@students.example.com,0065932251,CS,2023-07-21,Gandhinagar,Gujarat,75.73,105000.00,1
+Amit,Mishra,2004-04-17,Male,amit.mishra.0791@students.example.com,0050590421,ME,2022-09-14,Bhopal,Madhya Pradesh,70.91,85000.00,0
+Mahesh,Mane,2005-08-15,Male,mahesh.mane.0792@students.example.com,0018419988,AI,2025-08-10,Baramati,Maharashtra,59.07,117000.00,1
+Diya,Pawar,2007-08-22,Female,diya.pawar.0793@students.example.com,0051909121,CE,2025-08-03,Solapur,Maharashtra,81.35,89500.00,1
+Soham,Rao,2004-02-18,Male,soham.rao.0794@students.example.com,0020072296,E&TC,2023-07-14,Belagavi,Karnataka,86.54,46000.00,1
+Arjun,Kapse,2008-01-02,Male,arjun.kapse.0795@students.example.com,0074155519,E&TC,2025-09-10,Mumbai,Maharashtra,77.08,97000.00,1
+Arpita,Shukla,2001-12-15,Female,arpita.shukla.0796@students.example.com,0073407415,E&TC,2021-09-09,Ahilyanagar,Maharashtra,80.03,65250.00,0
+Piyush,Salunkhe,2002-06-05,Male,piyush.salunkhe.0797@students.example.com,0041671521,CE,2021-08-21,Ahilyanagar,Maharashtra,72.05,79500.00,0
+Zaid,Menon,2003-12-13,Male,zaid.menon.0798@students.example.com,0012620999,AI,2021-06-24,Kochi,Kerala,62.64,107000.00,0
+Siddhant,Nayak,2008-01-12,Male,siddhant.nayak.0799@students.example.com,0057032475,CE,2026-07-05,Vijayapura,Karnataka,59.40,92000.00,1
+Tanvi,Kamble,2004-05-09,Female,tanvi.kamble.0800@students.example.com,0050999618,IT,2022-08-23,Beed,Maharashtra,90.67,100000.00,0
+Fatima,Raju,2006-04-18,Female,fatima.raju.0801@students.example.com,0079879129,AI,2025-08-29,Nizamabad,Telangana,79.05,87750.00,1
+Parth,Ghadge,2006-09-07,Male,parth.ghadge.0802@students.example.com,0043879845,CS,2026-09-06,Thane,Maharashtra,80.08,84375.00,1
+Manasi,Pillai,2008-09-04,Female,manasi.pillai.0803@students.example.com,0086654293,CS,2026-09-12,Coimbatore,Tamil Nadu,49.67,84375.00,1
+Sanika,Joshi,2006-06-23,Female,sanika.joshi.0804@students.example.com,0094578656,ME,2026-07-10,Satara,Maharashtra,99.49,23750.00,1
+Karthik,Yadav,2005-09-02,Male,karthik.yadav.0805@students.example.com,0016358049,CS,2025-09-05,Bhopal,Madhya Pradesh,83.42,110000.00,1
+Radha,Kumar,2006-05-24,Female,radha.kumar.0806@students.example.com,0070223165,CE,2023-07-01,Hyderabad,Telangana,73.77,84500.00,1
+Kavya,Rathore,2004-07-21,Female,kavya.rathore.0807@students.example.com,0068923341,AI,2021-08-13,Jodhpur,Rajasthan,77.86,80250.00,0
+Rahul,Reddy,2008-12-12,Male,rahul.reddy.0808@students.example.com,0024046348,IT,2026-08-14,Mysuru,Karnataka,67.65,110000.00,1
+Tanmay,Shirole,2007-02-23,Male,tanmay.shirole.0809@students.example.com,0025764939,AI,2025-09-10,Solapur,Maharashtra,52.58,117000.00,1
+Parth,Phadke,2006-06-19,Male,parth.phadke.0810@students.example.com,0093773631,ME,2026-07-13,Mumbai,Maharashtra,72.57,95000.00,1
+Manish,Sane,2002-04-07,Male,manish.sane.0811@students.example.com,0038672253,IT,2022-08-23,Latur,Maharashtra,60.92,100000.00,0
+Gauri,Gaikwad,2003-03-02,Female,gauri.gaikwad.0812@students.example.com,0049723440,ME,2021-09-06,Mumbai,Maharashtra,84.22,82500.00,0
+Vikas,Koli,2006-03-13,Male,vikas.koli.0813@students.example.com,0034482836,CS,2026-07-11,Nagpur,Maharashtra,64.73,112500.00,1
+Meera,Gupta,2004-08-27,Female,meera.gupta.0814@students.example.com,0020674993,E&TC,2023-09-11,Lucknow,Uttar Pradesh,75.99,92000.00,1
+Anushka,Prabhu,2005-06-18,Female,anushka.prabhu.0815@students.example.com,0088862652,CS,2022-08-23,Mapusa,Goa,65.13,102500.00,0
+Aarav,Bhosale,2005-03-24,Male,aarav.bhosale.0816@students.example.com,0099252467,CS,2024-07-23,Ahilyanagar,Maharashtra,68.03,53750.00,1
+Nandini,Kulkarni,2001-04-06,Female,nandini.kulkarni.0817@students.example.com,0044491894,IT,2021-07-30,Mysuru,Karnataka,73.59,48750.00,0
+Dev,Sawant,2007-06-19,Male,dev.sawant.0818@students.example.com,0086693014,ME,2026-08-15,Jalna,Maharashtra,77.42,95000.00,1
+Saurabh,Dhumal,2004-01-21,Male,saurabh.dhumal.0819@students.example.com,0076216835,ME,2023-08-12,Amravati,Maharashtra,77.67,87500.00,1
+Rutuja,Sen,2004-11-09,Female,rutuja.sen.0820@students.example.com,0011383151,CE,2024-07-04,Howrah,West Bengal,57.48,87000.00,1
+Darshan,Rao,2001-09-30,Male,darshan.rao.0821@students.example.com,0041042782,ME,2021-06-25,Nizamabad,Telangana,61.16,82500.00,0
+Manish,Parmar,2006-10-10,Male,manish.parmar.0822@students.example.com,0068900180,CS,2024-08-18,Jamnagar,Gujarat,69.28,107500.00,1
+Tanmay,Gaikwad,2007-07-26,Male,tanmay.gaikwad.0823@students.example.com,0026696534,E&TC,2024-08-18,Baramati,Maharashtra,55.74,70875.00,1
+Tushar,Shirole,2005-05-17,Male,tushar.shirole.0824@students.example.com,0012483564,E&TC,2025-08-20,Solapur,Maharashtra,79.47,48500.00,1
+Mohit,Bansal,2008-02-28,Male,mohit.bansal.0825@students.example.com,0064889755,ME,2026-07-05,Amritsar,Punjab,94.98,95000.00,1
+Zaid,Ghadge,2005-02-20,Male,zaid.ghadge.0826@students.example.com,0056482586,ME,2023-07-08,Parbhani,Maharashtra,86.49,21875.00,0
+Atharva,Nayak,2007-11-13,Male,atharva.nayak.0827@students.example.com,0067203948,ME,2026-07-01,Bengaluru,Karnataka,56.89,95000.00,0
+Radha,Damle,2003-08-09,Female,radha.damle.0828@students.example.com,0023476051,AI,2021-06-29,Chhatrapati Sambhajinagar,Maharashtra,98.75,107000.00,0
+Imran,Srivastava,2008-11-08,Male,imran.srivastava.0829@students.example.com,0062936750,IT,2026-07-03,Lucknow,Uttar Pradesh,48.83,110000.00,1
+Siddharth,Nambiar,2006-05-15,Male,siddharth.nambiar.0830@students.example.com,0021371692,IT,2026-07-10,Kozhikode,Kerala,76.90,110000.00,1
+Sachin,Sharma,2005-11-15,Male,sachin.sharma.0831@students.example.com,0032954626,ME,2025-08-03,Ajmer,Rajasthan,73.65,69375.00,1
+Riya,Koli,2005-05-24,Female,riya.koli.0832@students.example.com,0076282704,CE,2024-08-05,Baramati,Maharashtra,69.73,87000.00,1
+Ayush,Sawant,2004-09-17,Male,ayush.sawant.0833@students.example.com,0091258050,CS,2022-06-20,Latur,Maharashtra,91.53,102500.00,0
+Ankit,Mehta,2006-11-27,Male,ankit.mehta.0834@students.example.com,0073172525,IT,2024-08-06,Vadodara,Gujarat,78.04,26250.00,1
+Viraj,Prabhu,2005-08-24,Male,viraj.prabhu.0835@students.example.com,0090230069,ME,2023-09-04,Vijayapura,Karnataka,72.02,65625.00,1
+Manish,Sutar,2002-12-22,Male,manish.sutar.0836@students.example.com,0015457135,E&TC,2021-06-21,Ahilyanagar,Maharashtra,78.76,87000.00,0
+Shreyas,Vyas,2003-06-09,Male,shreyas.vyas.0837@students.example.com,0025678077,ME,2021-08-18,Gandhinagar,Gujarat,90.05,82500.00,0
+Harshada,Tiwari,2008-07-27,Female,harshada.tiwari.0838@students.example.com,0084813993,CS,2025-09-22,Gwalior,Madhya Pradesh,67.34,82500.00,1
+Akshay,Mane,2008-12-29,Male,akshay.mane.0839@students.example.com,0040483454,CS,2026-08-12,Nanded,Maharashtra,82.01,28125.00,1
+Sanika,Pansare,2008-06-08,Female,sanika.pansare.0840@students.example.com,0069146976,AI,2026-07-29,Ahilyanagar,Maharashtra,92.16,119500.00,1
+Ishaan,Shinde,2003-10-18,Male,ishaan.shinde.0841@students.example.com,0011628272,IT,2023-07-26,Ratnagiri,Maharashtra,54.76,102500.00,1
+Neha,Prabhu,2007-08-09,Female,neha.prabhu.0842@students.example.com,0095956041,E&TC,2026-08-11,Mangaluru,Karnataka,56.37,74625.00,0
+Vikas,Salunkhe,2003-06-20,Male,vikas.salunkhe.0843@students.example.com,0077068729,IT,2021-08-16,Nagpur,Maharashtra,89.46,73125.00,0
+Sara,Soni,2008-08-31,Female,sara.soni.0844@students.example.com,0054215491,E&TC,2026-07-14,Jabalpur,Madhya Pradesh,92.02,74625.00,0
+Yash,Joseph,2003-12-24,Male,yash.joseph.0845@students.example.com,0067851380,IT,2022-07-27,Kochi,Kerala,63.25,100000.00,0
+Mrunal,Sonawane,2006-12-03,Female,mrunal.sonawane.0846@students.example.com,0015304640,AI,2026-06-23,Thane,Maharashtra,81.91,119500.00,1
+Tejas,Joshi,2004-09-28,Male,tejas.joshi.0847@students.example.com,0018640847,IT,2023-06-29,Jamnagar,Gujarat,80.14,51250.00,1
+Swara,Sharma,2007-02-25,Female,swara.sharma.0848@students.example.com,0082530848,CE,2026-08-02,Patiala,Punjab,60.76,92000.00,1
+Trupti,Joshi,2006-04-09,Female,trupti.joshi.0849@students.example.com,0039765004,IT,2026-07-21,Vijayapura,Karnataka,70.95,110000.00,1
+Nisha,Patel,2003-05-26,Female,nisha.patel.0850@students.example.com,0079375308,E&TC,2021-07-24,Ahmedabad,Gujarat,75.83,65250.00,0
+Megha,Sane,2003-05-12,Female,megha.sane.0851@students.example.com,0072454511,IT,2023-07-18,Sangli,Maharashtra,86.80,102500.00,1
+Simran,Dubey,2006-02-28,Female,simran.dubey.0852@students.example.com,0019509680,IT,2024-07-15,Indore,Madhya Pradesh,62.94,105000.00,1
+Chaitali,Patekar,2003-08-25,Female,chaitali.patekar.0853@students.example.com,0050001521,ME,2021-07-08,Mumbai,Maharashtra,66.69,41250.00,0
+Pallavi,Solanki,2004-12-04,Female,pallavi.solanki.0854@students.example.com,0031042373,CE,2023-09-13,Jaipur,Rajasthan,71.65,84500.00,1
+Tushar,Varma,2001-05-31,Male,tushar.varma.0855@students.example.com,0024959981,CE,2021-07-08,Hyderabad,Telangana,70.80,79500.00,0
+Roshan,Jagtap,2005-04-23,Male,roshan.jagtap.0856@students.example.com,0017469377,AI,2024-09-15,Wardha,Maharashtra,55.10,114500.00,1
+Avinash,Kale,2006-10-15,Male,avinash.kale.0857@students.example.com,0066210848,AI,2024-07-02,Beed,Maharashtra,62.37,85875.00,1
+Chetan,Patil,2004-03-28,Male,chetan.patil.0858@students.example.com,0060532629,CE,2023-09-08,Vijayapura,Karnataka,68.52,42250.00,1
+Sanket,Gawande,2004-05-17,Male,sanket.gawande.0859@students.example.com,0049626451,CE,2024-07-16,Ahilyanagar,Maharashtra,78.83,87000.00,1
+Ayush,Pansare,2003-12-05,Male,ayush.pansare.0860@students.example.com,0016784261,CS,2023-06-16,Dhule,Maharashtra,50.89,105000.00,1
+Dhriti,Nayak,2002-03-05,Female,dhriti.nayak.0861@students.example.com,0013362591,ME,2021-09-10,Belagavi,Karnataka,74.08,41250.00,0
+Mohit,Fernandes,2008-05-09,Male,mohit.fernandes.0862@students.example.com,0031203418,CS,2026-09-21,Mapusa,Goa,78.72,56250.00,1
+Meera,Bhagat,2007-02-27,Female,meera.bhagat.0863@students.example.com,0080988864,CS,2025-06-21,Jalgaon,Maharashtra,78.83,82500.00,1
+Amrita,Pansare,2004-12-15,Female,amrita.pansare.0864@students.example.com,0018832295,CS,2024-08-01,Satara,Maharashtra,64.13,107500.00,1
+Yashasvi,Prabhu,2004-06-07,Female,yashasvi.prabhu.0865@students.example.com,0015757014,IT,2023-07-27,Belagavi,Karnataka,53.01,76875.00,1
+Khushi,Gupta,2008-03-11,Female,khushi.gupta.0866@students.example.com,0057490116,ME,2026-09-13,Kanpur,Uttar Pradesh,57.28,95000.00,1
+Tanmay,Shinde,2003-12-27,Male,tanmay.shinde.0867@students.example.com,0094517711,IT,2023-09-01,Solapur,Maharashtra,91.63,76875.00,1
+Fatima,Kharat,2003-04-21,Female,fatima.kharat.0868@students.example.com,0080952867,AI,2023-08-31,Latur,Maharashtra,71.03,112000.00,1
+Sayali,Nambiar,2006-11-18,Female,sayali.nambiar.0869@students.example.com,0032289467,ME,2026-07-27,Kozhikode,Kerala,82.67,95000.00,1
+Priyanka,Joshi,2003-01-18,Female,priyanka.joshi.0870@students.example.com,0048015367,ME,2021-08-01,Amravati,Maharashtra,66.36,82500.00,0
+Vikas,Thorat,2003-04-07,Male,vikas.thorat.0871@students.example.com,0091703451,ME,2022-09-16,Jalgaon,Maharashtra,89.17,42500.00,0
+Rohan,Patil,2004-01-23,Male,rohan.patil.0872@students.example.com,0042115368,CS,2023-09-10,Wardha,Maharashtra,87.90,105000.00,1
+Aryan,Rathore,2004-07-01,Male,aryan.rathore.0873@students.example.com,0069794884,IT,2024-09-05,Ajmer,Rajasthan,63.61,26250.00,1
+Tushar,Kapse,2006-12-29,Male,tushar.kapse.0874@students.example.com,0095048409,IT,2024-06-30,Jalna,Maharashtra,76.00,105000.00,1
+Komal,Patil,2006-02-16,Female,komal.patil.0875@students.example.com,0073064791,E&TC,2023-06-25,Dharwad,Karnataka,75.45,92000.00,1
+Tushar,Sonawane,2005-02-24,Male,tushar.sonawane.0876@students.example.com,0010625262,CE,2023-07-30,Nagpur,Maharashtra,50.72,84500.00,1
+Madhura,Joshi,2002-03-05,Female,madhura.joshi.0877@students.example.com,0038419379,IT,2022-07-14,Mysuru,Karnataka,72.14,100000.00,0
+Karthik,Rao,2006-07-13,Male,karthik.rao.0878@students.example.com,0063281491,CE,2024-09-05,Bengaluru,Karnataka,61.70,43500.00,1
+Aryan,Gupta,2009-05-15,Male,aryan.gupta.0879@students.example.com,0026129008,ME,2026-09-22,Indore,Madhya Pradesh,77.55,95000.00,1
+Neha,Raut,2006-07-29,Female,neha.raut.0880@students.example.com,0061911863,CS,2026-07-25,Beed,Maharashtra,73.73,28125.00,0
+Chinmay,Reddy,2005-06-16,Male,chinmay.reddy.0881@students.example.com,0086466108,AI,2023-07-16,Nizamabad,Telangana,81.51,56000.00,1
+Chaitali,Mukherjee,2007-03-12,Female,chaitali.mukherjee.0882@students.example.com,0033562395,CS,2024-09-16,Siliguri,West Bengal,61.56,107500.00,1
+Rakesh,Ghosh,2006-10-10,Male,rakesh.ghosh.0883@students.example.com,0070061188,CS,2025-09-19,Durgapur,West Bengal,92.08,55000.00,1
+Sana,Kulkarni,2007-02-08,Female,sana.kulkarni.0884@students.example.com,0081693093,CE,2025-07-12,Dharwad,Karnataka,78.70,89500.00,1
+Dhriti,Patekar,2002-04-16,Female,dhriti.patekar.0885@students.example.com,0058670644,IT,2021-09-17,Beed,Maharashtra,82.23,48750.00,0
+Shashank,Mitra,2005-01-24,Male,shashank.mitra.0886@students.example.com,0072353125,IT,2022-08-06,Siliguri,West Bengal,71.38,100000.00,0
+Saurabh,Chavan,2006-03-30,Male,saurabh.chavan.0887@students.example.com,0076700840,AI,2024-09-24,Pimpri-Chinchwad,Maharashtra,56.92,114500.00,1
+Varsha,Shah,2009-02-06,Female,varsha.shah.0888@students.example.com,0041384886,CS,2026-07-10,Rajkot,Gujarat,74.35,112500.00,1
+Vivek,Yadav,2004-03-19,Male,vivek.yadav.0889@students.example.com,0083829539,E&TC,2023-06-29,Jabalpur,Madhya Pradesh,52.58,92000.00,1
+Akash,Ghosh,2007-03-12,Male,akash.ghosh.0890@students.example.com,0041554859,CE,2026-08-21,Howrah,West Bengal,64.46,92000.00,1
+Rohit,Meena,2003-07-20,Male,rohit.meena.0891@students.example.com,0077039342,E&TC,2022-07-17,Udaipur,Rajasthan,85.97,44750.00,0
+Divya,Gill,2007-07-04,Female,divya.gill.0892@students.example.com,0095660194,IT,2025-07-01,Jalandhar,Punjab,48.68,107500.00,1
+Kunal,Srivastava,2005-12-28,Male,kunal.srivastava.0893@students.example.com,0067054470,E&TC,2023-08-08,Kanpur,Uttar Pradesh,91.61,69000.00,1
+Karthik,Gawande,2006-03-20,Male,karthik.gawande.0894@students.example.com,0074564671,ME,2026-07-23,Amravati,Maharashtra,60.97,71250.00,1
+Janhavi,Sutar,2005-07-27,Female,janhavi.sutar.0895@students.example.com,0099248420,AI,2025-07-30,Dhule,Maharashtra,81.94,117000.00,1
+Karthik,Shah,2006-03-10,Male,karthik.shah.0896@students.example.com,0034698713,CS,2024-07-19,Rajkot,Gujarat,70.86,107500.00,1
+Niraj,Yadav,2006-10-25,Male,niraj.yadav.0897@students.example.com,0083040676,CS,2026-07-21,Lucknow,Uttar Pradesh,75.25,112500.00,1
+Kirti,Mane,2007-11-18,Female,kirti.mane.0898@students.example.com,0077199761,AI,2026-08-20,Ahilyanagar,Maharashtra,66.97,119500.00,1
+Rahul,Kadam,2003-02-01,Male,rahul.kadam.0899@students.example.com,0014300731,E&TC,2021-07-22,Kolhapur,Maharashtra,89.90,87000.00,0
+Aditya,Jadhav,2007-05-12,Male,aditya.jadhav.0900@students.example.com,0038670917,CE,2025-09-16,Kolhapur,Maharashtra,63.63,89500.00,1
+Hrithik,Sonawane,2004-07-25,Male,hrithik.sonawane.0901@students.example.com,0090360530,AI,2022-09-11,Parbhani,Maharashtra,68.86,82125.00,0
+Aditi,Joshi,2007-02-23,Female,aditi.joshi.0902@students.example.com,0063251435,AI,2026-09-18,Thane,Maharashtra,83.67,59750.00,1
+Nilesh,Kulkarni,2007-08-01,Male,nilesh.kulkarni.0903@students.example.com,0037983027,IT,2026-08-31,Satara,Maharashtra,62.75,27500.00,1
+Prem,Reddy,2005-12-26,Male,prem.reddy.0904@students.example.com,0054097879,IT,2025-09-19,Mysuru,Karnataka,65.39,107500.00,1
+Vaishnavi,Gore,2006-06-12,Female,vaishnavi.gore.0905@students.example.com,0082504687,IT,2024-06-22,Latur,Maharashtra,69.65,105000.00,1
+Aryan,Bose,2007-04-23,Male,aryan.bose.0906@students.example.com,0065084138,CS,2025-07-29,Durgapur,West Bengal,49.01,82500.00,1
+Isha,Kapse,2006-05-29,Female,isha.kapse.0907@students.example.com,0064379323,ME,2025-09-10,Kolhapur,Maharashtra,75.78,92500.00,1
+Dev,Mahajan,2003-04-26,Male,dev.mahajan.0908@students.example.com,0025218443,IT,2022-06-20,Chhatrapati Sambhajinagar,Maharashtra,75.09,75000.00,0
+Manasi,Bhatt,2005-02-23,Female,manasi.bhatt.0909@students.example.com,0029888758,CS,2025-07-17,Gandhinagar,Gujarat,84.27,110000.00,1
+Jay,Varma,2006-12-27,Male,jay.varma.0910@students.example.com,0012770087,IT,2025-09-01,Karimnagar,Telangana,71.86,107500.00,1
+Simran,Mehta,2006-10-11,Female,simran.mehta.0911@students.example.com,0063979603,IT,2026-09-08,Surat,Gujarat,67.76,110000.00,1
+Sahil,Gore,2007-05-04,Male,sahil.gore.0912@students.example.com,0061929888,IT,2026-08-25,Dhule,Maharashtra,62.35,110000.00,1
+Sanket,Gokhale,2005-08-29,Male,sanket.gokhale.0913@students.example.com,0074545852,ME,2023-07-23,Jalna,Maharashtra,71.09,87500.00,1
+Deepak,Joshi,2005-03-29,Male,deepak.joshi.0914@students.example.com,0076942189,CE,2024-09-18,Solapur,Maharashtra,93.84,87000.00,1
+Pallavi,Shah,2008-04-29,Female,pallavi.shah.0915@students.example.com,0035997286,E&TC,2026-07-15,Jamnagar,Gujarat,74.62,74625.00,1
+Apurva,Shinde,2002-10-08,Female,apurva.shinde.0916@students.example.com,0033208711,AI,2021-09-22,Nashik,Maharashtra,73.33,107000.00,0
+Komal,Gawande,2003-03-17,Female,komal.gawande.0917@students.example.com,0032987744,ME,2022-07-19,Nagpur,Maharashtra,63.27,63750.00,0
+Avinash,Shinde,2001-03-09,Male,avinash.shinde.0918@students.example.com,0038378073,IT,2021-07-20,Satara,Maharashtra,73.37,48750.00,0
+Ayush,Shirodkar,2003-02-05,Male,ayush.shirodkar.0919@students.example.com,0047234035,CE,2022-08-14,Pimpri-Chinchwad,Maharashtra,61.10,41000.00,0
+Siddhant,Gawande,2008-07-26,Male,siddhant.gawande.0920@students.example.com,0031205540,ME,2026-09-02,Ratnagiri,Maharashtra,81.22,95000.00,1
+Rajeshwari,Deshpande,2008-04-15,Female,rajeshwari.deshpande.0921@students.example.com,0049060015,ME,2026-09-18,Solapur,Maharashtra,49.80,47500.00,1
+Fatima,Rao,2006-06-30,Female,fatima.rao.0922@students.example.com,0063044997,ME,2025-08-19,Warangal,Telangana,54.61,69375.00,1
+Mayur,Soni,2002-07-03,Male,mayur.soni.0923@students.example.com,0090093570,AI,2022-08-14,Gwalior,Madhya Pradesh,80.65,109500.00,0
+Kedar,Goud,2005-12-20,Male,kedar.goud.0924@students.example.com,0014422475,IT,2024-09-19,Warangal,Telangana,47.87,26250.00,1
+Kalyani,Koli,2004-01-06,Female,kalyani.koli.0925@students.example.com,0062917797,IT,2023-09-14,Chhatrapati Sambhajinagar,Maharashtra,71.82,76875.00,1
+Tanmay,Mane,2004-02-28,Male,tanmay.mane.0926@students.example.com,0058635690,E&TC,2021-06-28,Jalgaon,Maharashtra,67.42,65250.00,0
+Ishaan,Jadhav,2005-08-24,Male,ishaan.jadhav.0927@students.example.com,0068368146,E&TC,2025-08-01,Pune,Maharashtra,83.73,97000.00,1
+Ishaan,Patel,2008-08-05,Male,ishaan.patel.0928@students.example.com,0048243572,AI,2026-09-13,Surat,Gujarat,60.69,89625.00,1
+Harsh,Dhumal,2008-10-07,Male,harsh.dhumal.0929@students.example.com,0012292565,CE,2026-08-17,Mumbai,Maharashtra,96.62,92000.00,1
+Sarang,Rao,2007-12-29,Male,sarang.rao.0930@students.example.com,0096634157,CS,2025-09-12,Hubballi,Karnataka,69.39,110000.00,1
+Anjali,Sharma,2004-03-18,Female,anjali.sharma.0931@students.example.com,0024947609,ME,2024-07-28,Jabalpur,Madhya Pradesh,70.73,90000.00,1
+Aniket,Reddy,2005-09-20,Male,aniket.reddy.0932@students.example.com,0029278246,CE,2025-09-06,Vijayapura,Karnataka,85.83,89500.00,1
+Aryan,Gill,2004-12-26,Male,aryan.gill.0933@students.example.com,0031911484,CS,2022-07-30,Jalandhar,Punjab,67.39,102500.00,0
+Divya,Nayak,2004-12-11,Female,divya.nayak.0934@students.example.com,0049270738,AI,2022-06-26,Hubballi,Karnataka,70.87,82125.00,0
+Hrithik,Deshpande,2007-10-31,Male,hrithik.deshpande.0935@students.example.com,0079634320,ME,2025-07-25,Jalgaon,Maharashtra,71.53,92500.00,1
+Ayush,Londhe,2006-07-04,Male,ayush.londhe.0936@students.example.com,0058312268,ME,2024-07-26,Pimpri-Chinchwad,Maharashtra,70.47,90000.00,1
+Fatima,Parmar,2005-04-12,Female,fatima.parmar.0937@students.example.com,0072991859,E&TC,2023-06-19,Gandhinagar,Gujarat,76.34,92000.00,1
+Samiksha,Bansal,2002-12-30,Female,samiksha.bansal.0938@students.example.com,0073593973,CE,2022-08-31,Ludhiana,Punjab,64.34,82000.00,0
+Amrita,Malhotra,2006-08-12,Female,amrita.malhotra.0939@students.example.com,0072672868,ME,2025-09-11,Amritsar,Punjab,38.85,46250.00,1
+Vidya,Naik,2005-08-08,Female,vidya.naik.0940@students.example.com,0063376651,CS,2025-09-11,Margao,Goa,82.67,55000.00,1
+Prajakta,Nair,2008-07-29,Female,prajakta.nair.0941@students.example.com,0045186959,IT,2026-09-09,Salem,Tamil Nadu,57.23,110000.00,1
+Tejal,Hegde,2006-02-22,Female,tejal.hegde.0942@students.example.com,0023870610,IT,2025-07-12,Belagavi,Karnataka,70.31,107500.00,1
+Janhavi,More,2005-09-03,Female,janhavi.more.0943@students.example.com,0062127287,E&TC,2024-08-22,Pimpri-Chinchwad,Maharashtra,79.10,47250.00,1
+Bhavana,Nayak,2002-09-17,Female,bhavana.nayak.0944@students.example.com,0091741924,E&TC,2021-08-03,Vijayapura,Karnataka,85.44,43500.00,0
+Ankita,Joshi,2006-06-02,Female,ankita.joshi.0945@students.example.com,0047524845,IT,2026-09-16,Mysuru,Karnataka,76.53,110000.00,1
+Vinay,Jain,2008-10-16,Male,vinay.jain.0946@students.example.com,0087494312,CS,2026-07-25,Ujjain,Madhya Pradesh,64.75,112500.00,1
+Rohit,Kulkarni,2006-10-05,Male,rohit.kulkarni.0947@students.example.com,0098830315,IT,2025-08-24,Ratnagiri,Maharashtra,94.48,107500.00,1
+Sonali,Khot,2004-04-09,Female,sonali.khot.0948@students.example.com,0080559092,CE,2024-06-17,Satara,Maharashtra,70.75,87000.00,1
+Rohan,Joshi,2006-07-05,Male,rohan.joshi.0949@students.example.com,0087869896,E&TC,2024-08-28,Baramati,Maharashtra,86.12,94500.00,1
+Rajat,Bhosale,2007-03-09,Male,rajat.bhosale.0950@students.example.com,0096682350,IT,2025-07-21,Wardha,Maharashtra,66.56,80625.00,1
+Gayatri,Choudhary,2007-06-12,Female,gayatri.choudhary.0951@students.example.com,0011428911,CS,2025-09-04,Ujjain,Madhya Pradesh,66.78,110000.00,1
+Mayur,Gill,2005-09-23,Male,mayur.gill.0952@students.example.com,0033279169,IT,2025-07-28,Jalandhar,Punjab,85.63,80625.00,1
+Piyush,Rathore,2005-01-19,Male,piyush.rathore.0953@students.example.com,0052982138,AI,2022-06-27,Jodhpur,Rajasthan,80.06,109500.00,0
+Bhavesh,Modi,2006-07-14,Male,bhavesh.modi.0954@students.example.com,0094187446,E&TC,2024-07-26,Vadodara,Gujarat,69.29,94500.00,1
+Mayur,More,2006-03-17,Male,mayur.more.0955@students.example.com,0079256431,AI,2024-08-11,Ahilyanagar,Maharashtra,94.63,114500.00,1
+Kunal,Gupta,2006-06-08,Male,kunal.gupta.0956@students.example.com,0063386280,ME,2025-06-26,Gwalior,Madhya Pradesh,74.90,92500.00,1
+Chaitali,Kulkarni,2007-11-15,Female,chaitali.kulkarni.0957@students.example.com,0041213297,E&TC,2026-06-17,Sangli,Maharashtra,84.99,99500.00,1
+Sakshi,Phadke,2004-10-25,Female,sakshi.phadke.0958@students.example.com,0062706957,IT,2022-07-28,Satara,Maharashtra,76.35,50000.00,0
+Nandini,Verma,2004-05-11,Female,nandini.verma.0959@students.example.com,0036089922,CE,2024-07-20,Indore,Madhya Pradesh,77.99,65250.00,1
+Ashish,Nimbalkar,2003-01-22,Male,ashish.nimbalkar.0960@students.example.com,0026062676,CE,2022-09-20,Satara,Maharashtra,67.91,41000.00,0
+Arjun,Jadhav,2004-03-21,Male,arjun.jadhav.0961@students.example.com,0050145604,CS,2024-07-31,Jalgaon,Maharashtra,71.86,80625.00,1
+Kalyani,Varma,2006-07-03,Female,kalyani.varma.0962@students.example.com,0057231621,AI,2025-07-22,Hyderabad,Telangana,83.48,58500.00,1
+Bhavesh,Sutar,2008-08-13,Male,bhavesh.sutar.0963@students.example.com,0015894391,AI,2026-08-21,Thane,Maharashtra,81.94,119500.00,1
+Rohan,Kamble,2006-03-17,Male,rohan.kamble.0964@students.example.com,0088276901,AI,2023-08-28,Ahilyanagar,Maharashtra,79.31,112000.00,1
+Dev,Kshirsagar,2006-04-21,Male,dev.kshirsagar.0965@students.example.com,0015123973,CE,2024-09-03,Pune,Maharashtra,83.90,87000.00,1
+Chetan,Mahajan,2005-10-09,Male,chetan.mahajan.0966@students.example.com,0097958058,CS,2025-07-02,Sangli,Maharashtra,67.19,55000.00,1
+Shreya,Gokhale,2005-11-09,Female,shreya.gokhale.0967@students.example.com,0054619073,E&TC,2025-06-17,Sangli,Maharashtra,74.26,72750.00,1
+Shruti,Joseph,2007-01-25,Female,shruti.joseph.0968@students.example.com,0046704325,IT,2024-06-20,Thrissur,Kerala,71.48,105000.00,1
+Fatima,Joshi,2003-07-06,Female,fatima.joshi.0969@students.example.com,0080591014,CS,2021-06-22,Thane,Maharashtra,77.22,25000.00,0
+Harshada,Shah,2003-08-23,Female,harshada.shah.0970@students.example.com,0045073829,CS,2022-09-02,Ahmedabad,Gujarat,83.97,51250.00,0
+Dhruv,Londhe,2006-10-03,Male,dhruv.londhe.0971@students.example.com,0045065172,E&TC,2025-07-14,Parbhani,Maharashtra,83.73,97000.00,1
+Mohit,Shirole,2004-05-07,Male,mohit.shirole.0972@students.example.com,0054619987,AI,2023-06-27,Chhatrapati Sambhajinagar,Maharashtra,79.63,112000.00,1
+Manish,Sonawane,2005-10-06,Male,manish.sonawane.0973@students.example.com,0020206689,AI,2024-07-20,Jalgaon,Maharashtra,73.77,114500.00,1
+Megha,Joshi,2007-01-06,Female,megha.joshi.0974@students.example.com,0038298245,E&TC,2024-06-20,Jamnagar,Gujarat,76.98,94500.00,1
+Kedar,Deshpande,2006-07-20,Male,kedar.deshpande.0975@students.example.com,0085340170,E&TC,2023-09-10,Jalgaon,Maharashtra,74.57,92000.00,1
+Gauri,Shirole,2001-11-05,Female,gauri.shirole.0976@students.example.com,0050828138,E&TC,2021-06-29,Nashik,Maharashtra,81.94,87000.00,0
+Sujata,Shah,2003-06-15,Female,sujata.shah.0977@students.example.com,0016630448,AI,2023-08-01,Ahmedabad,Gujarat,60.20,56000.00,1
+Kedar,Shirole,2006-05-15,Male,kedar.shirole.0978@students.example.com,0077805534,E&TC,2023-07-28,Beed,Maharashtra,82.06,92000.00,1
+Aarav,Desai,2007-04-28,Male,aarav.desai.0979@students.example.com,0032970207,CS,2024-07-24,Dharwad,Karnataka,69.51,107500.00,1
+Amit,Joshi,2007-12-27,Male,amit.joshi.0980@students.example.com,0074221426,AI,2025-09-05,Solapur,Maharashtra,66.17,58500.00,1
+Kunal,Bhagat,2005-11-11,Male,kunal.bhagat.0981@students.example.com,0088196814,CS,2023-09-12,Mumbai,Maharashtra,87.16,105000.00,1
+Esha,Khot,2006-06-29,Female,esha.khot.0982@students.example.com,0083290770,ME,2026-07-16,Sangli,Maharashtra,91.80,47500.00,1
+Suraj,Desai,2008-07-20,Male,suraj.desai.0983@students.example.com,0026375161,CS,2026-06-21,Mysuru,Karnataka,60.40,56250.00,1
+Sana,Rajan,2004-05-23,Female,sana.rajan.0984@students.example.com,0085157047,CS,2024-07-30,Chennai,Tamil Nadu,58.19,53750.00,1
+Fatima,Sharma,2006-01-08,Female,fatima.sharma.0985@students.example.com,0031213328,CS,2024-07-05,Kota,Rajasthan,88.56,53750.00,0
+Parth,Deshpande,2004-09-29,Male,parth.deshpande.0986@students.example.com,0033006526,AI,2023-09-12,Thane,Maharashtra,74.89,84000.00,1
+Jay,Kadam,2007-08-31,Male,jay.kadam.0987@students.example.com,0040414027,CE,2026-07-13,Mumbai,Maharashtra,67.44,69000.00,1
+Ankita,Iyer,2005-10-17,Female,ankita.iyer.0988@students.example.com,0021636053,ME,2024-08-15,Chennai,Tamil Nadu,89.02,45000.00,1
+Mrunal,Mane,2004-12-15,Female,mrunal.mane.0989@students.example.com,0081528011,CE,2024-08-13,Ahilyanagar,Maharashtra,74.07,43500.00,1
+Gauri,Koli,2002-11-26,Female,gauri.koli.0990@students.example.com,0014058893,AI,2022-09-18,Pune,Maharashtra,74.31,109500.00,0
+Aditi,Kamath,2007-05-14,Female,aditi.kamath.0991@students.example.com,0068363498,IT,2026-08-30,Dharwad,Karnataka,70.33,110000.00,1
+Harsh,Sane,2007-05-19,Male,harsh.sane.0992@students.example.com,0078009565,E&TC,2025-09-17,Latur,Maharashtra,74.89,48500.00,1
+Akash,Gaikwad,2006-07-21,Male,akash.gaikwad.0993@students.example.com,0010868555,E&TC,2024-09-05,Parbhani,Maharashtra,93.79,94500.00,1
+Simran,Sawant,2005-06-15,Female,simran.sawant.0994@students.example.com,0091459633,AI,2023-06-20,Pimpri-Chinchwad,Maharashtra,64.92,112000.00,1
+Akanksha,Salunkhe,2005-07-25,Female,akanksha.salunkhe.0995@students.example.com,0086654032,IT,2023-07-27,Ratnagiri,Maharashtra,53.05,102500.00,1
+Jay,Nambiar,2007-10-31,Male,jay.nambiar.0996@students.example.com,0098523928,AI,2025-08-18,Thiruvananthapuram,Kerala,79.02,58500.00,1
+Vedant,Patekar,2008-01-02,Male,vedant.patekar.0997@students.example.com,0054264180,E&TC,2026-07-08,Mumbai,Maharashtra,66.87,99500.00,1
+Tanvi,Pandey,2006-05-19,Female,tanvi.pandey.0998@students.example.com,0014054063,ME,2025-09-24,Agra,Uttar Pradesh,91.00,92500.00,1
+Manish,Shinde,2005-03-12,Male,manish.shinde.0999@students.example.com,0014755525,IT,2022-08-24,Latur,Maharashtra,81.57,100000.00,0
+Gauri,Sutar,2005-10-19,Female,gauri.sutar.1000@students.example.com,0094480649,CE,2024-06-24,Nashik,Maharashtra,74.37,87000.00,1
