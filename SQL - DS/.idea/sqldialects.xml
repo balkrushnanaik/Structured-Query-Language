@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/Delete_Statement_.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/Insert Query.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/Select_Statement.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/update statement in sql.sql" dialect="MySQL" />
   </component>
 </project>

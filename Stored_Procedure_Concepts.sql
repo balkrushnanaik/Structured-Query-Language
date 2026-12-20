@@ -1,6 +1,6 @@
 USE advanced_sql_topics;
 
-SELECT * FROM employees;
+EXPLAIN SELECT * FROM employees;
 SELECT * FROM students;
 
 -- Stored Procedure: A Stored Procedure is a precompiled collection of one or more SQL statements that is stored in the database and can be executed whenever needed by calling its name.

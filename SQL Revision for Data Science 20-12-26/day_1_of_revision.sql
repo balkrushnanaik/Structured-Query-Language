@@ -1,0 +1,4 @@
+CREATE DATABASE IF NOT EXISTS Revision_of_SQL;
+
+USE Revision_of_SQL;
+

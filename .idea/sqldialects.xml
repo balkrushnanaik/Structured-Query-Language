@@ -4,6 +4,8 @@
     <file url="file://$PROJECT_DIR$/../Logic Building/SQL/Problem1.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/../Logic Building/SQL/advanced_sql.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/Create_Table_From_Existing_Table.sql" dialect="MySQL" />
+    <file url="file://$PROJECT_DIR$/SQL Revision for Data Science 20-12-26/basics_revision.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Stored_Procedure_Concepts.sql" dialect="MySQL" />
     <file url="file://$PROJECT_DIR$/leetcode_30.sql" dialect="MySQL" />
   </component>
 </project>
