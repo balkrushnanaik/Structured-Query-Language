@@ -98,3 +98,19 @@ Q5. Customer Spending on Seeds
 Find the total amount spent by each registered customer on products belonging to the 'Seeds' category. Consider only delivered orders and arrange the results from highest to lowest spending.
 
  */
+
+ SELECT * FROM orders;
+SELECT * FROM products;
+SELECT * FROM order_items;
+
+SELECT c1.customer_name, SUM(i1.quantity * i1.unit_price_inr) AS total_amount
+FROM customers AS c1
+JOIN orders AS o1
+ON c1.customer_id = o1.customer_id
+JOIN order_items AS i1
+ON o1.order_id = i1.order_id
+JOIN products AS p1
+ON i1.product_id = p1.product_id
+WHERE o1.customer_type = 'Registered' AND p1.category = 'Seeds' AND o1.order_status = 'Delivered'
+GROUP BY c1.customer_id, c1.customer_name
+ORDER BY total_amount DESC;
