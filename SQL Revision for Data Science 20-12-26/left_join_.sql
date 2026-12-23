@@ -51,3 +51,10 @@ SELECT c1.customer_id, c1.customer_name, c1.city, o1.order_id, o1.order_date, o1
 FROM customers AS c1
 LEFT JOIN orders AS o1
 ON c1.customer_id = o1.customer_id;
+
+-- Find the customer ID, customer name and city of customers who have never placed an order.
+SELECT c1.customer_id, c1.customer_name, c1.city, COALESCE(o1.order_id, 0) AS Zero_Order
+FROM customers AS c1
+LEFT JOIN orders AS o1
+ON c1.customer_id = o1.customer_id
+WHERE o1.order_id IS NULL;
