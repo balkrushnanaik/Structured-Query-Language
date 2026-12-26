@@ -85,3 +85,20 @@ ON o.order_id = oi.order_id
 WHERE MONTHNAME(o.order_date) = 'November'
 AND YEAR(o.order_date) = 2026;
 
+/*
+ Q5. Customer Order History 🟢
+Retrieve the customer IDs of registered customers who have delivered orders and cancelled orders using two separate SELECT queries.
+- Combine both results using UNION ALL.
+- Retain duplicate customer IDs.
+- Display only the customer ID.
+Table — orders
+Expected output — 23 rows
+ */
+
+ SELECT customer_id
+ FROM orders
+ WHERE customer_type = "Registered" AND order_status = "Delivered"
+ UNION ALL
+ SELECT customer_id
+ FROM orders
+ WHERE customer_type = "Registered" AND order_status = "Cancelled";
