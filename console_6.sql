@@ -35,3 +35,24 @@ RIGHT JOIN products AS p
 ON p.product_id = o.product_id
 GROUP BY p.product_id, p.product_name
 ORDER BY total_quantity DESC;
+
+/*
+ Q3. Delivered and Cancelled Orders 🟢
+Write two separate SELECT queries to retrieve the customer IDs of registered customers who have:
+- At least one delivered order.
+- At least one cancelled order.
+Combine both results using UNION and remove duplicate customer IDs.
+
+Table — orders
+Expected output — 16 rows
+ */
+ SELECT DISTINCT * FROM orders;
+
+ SELECT customer_id
+ FROM orders
+ WHERE customer_type = "Registered" AND order_status = "Delivered"
+ UNION
+ SELECT customer_id
+ FROM orders
+ WHERE customer_type = "Registered" AND order_status = "Cancelled";
+
