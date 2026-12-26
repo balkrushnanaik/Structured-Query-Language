@@ -145,3 +145,21 @@ SELECT * FROM customers;
 SELECT c.customer_name, p.product_name
 FROM customers AS c
 CROSS JOIN products AS p;
+
+/*
+ Q10. Seed Recommendations for Pune Customers 🟡
+Generate every possible combination of customers living in Pune and products belonging to the 'Seeds' category.
+
+Display:
+- Customer name
+- City
+- Product name
+- Category
+Tables — customers, products
+Expected output — 16 rows
+ */
+
+SELECT c.customer_name, c.city, p.product_name, p.category
+FROM customers c
+CROSS JOIN products p
+WHERE c.city = "Pune" AND p.category = "Seeds";
