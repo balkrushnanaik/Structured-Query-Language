@@ -56,3 +56,32 @@ Expected output — 16 rows
  FROM orders
  WHERE customer_type = "Registered" AND order_status = "Cancelled";
 
+/*
+ Q4. Products Ordered in Different Months 🟡
+Find the unique product IDs of products ordered during October 2026 or November 2026.
+- Write a separate SELECT query for each month.
+- Include all order statuses.
+- Remove duplicate product IDs.
+Tables — orders, order_items
+Expected output — 12 rows
+ */
+
+SELECT * FROM orders;
+SELECT * FROM order_items;
+
+SELECT oi.product_id
+FROM orders AS o
+JOIN order_items AS oi
+ON o.order_id = oi.order_id
+WHERE MONTHNAME(o.order_date) = 'October'
+AND YEAR(o.order_date) = 2026
+
+UNION
+
+SELECT oi.product_id
+FROM orders AS o
+JOIN order_items AS oi
+ON o.order_id = oi.order_id
+WHERE MONTHNAME(o.order_date) = 'November'
+AND YEAR(o.order_date) = 2026;
+
