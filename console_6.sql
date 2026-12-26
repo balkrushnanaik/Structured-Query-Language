@@ -102,3 +102,30 @@ Expected output — 23 rows
  SELECT customer_id
  FROM orders
  WHERE customer_type = "Registered" AND order_status = "Cancelled";
+
+
+/*
+ Q6. Monthly Product Order History 🟡
+Display the product IDs of all order items recorded during October 2026 and November 2026.
+- Write a separate SELECT query for each month.
+- Include all order statuses.
+- Retain repeated product IDs.
+Tables — orders, order_items
+Expected output — 53 rows
+ */
+
+ SELECT oi.product_id
+FROM orders AS o
+JOIN order_items AS oi
+ON o.order_id = oi.order_id
+WHERE MONTHNAME(o.order_date) = 'October'
+AND YEAR(o.order_date) = 2026
+
+UNION ALL
+
+SELECT oi.product_id
+FROM orders AS o
+JOIN order_items AS oi
+ON o.order_id = oi.order_id
+WHERE MONTHNAME(o.order_date) = 'November'
+AND YEAR(o.order_date) = 2026;
