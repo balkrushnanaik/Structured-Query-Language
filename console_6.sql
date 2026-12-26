@@ -129,3 +129,19 @@ JOIN order_items AS oi
 ON o.order_id = oi.order_id
 WHERE MONTHNAME(o.order_date) = 'November'
 AND YEAR(o.order_date) = 2026;
+
+/*
+ Q9. All Customer and Product Combinations 🟢
+Generate every possible combination of customers and products.
+
+Display the customer name and product name.
+
+Tables — customers, products
+Expected output — 300 rows
+ */
+ SELECT * FROM products;
+SELECT * FROM customers;
+
+SELECT c.customer_name, p.product_name
+FROM customers AS c
+CROSS JOIN products AS p;
