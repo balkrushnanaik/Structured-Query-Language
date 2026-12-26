@@ -14,3 +14,24 @@ SELECT o.order_id, o.order_date, o.order_status, c.customer_name
 FROM customers AS c
 RIGHT JOIN orders AS o
 ON c.customer_id = o.customer_id;
+
+
+/*
+ Q2. Total Quantity Ordered per Product 🟡
+Display the product ID, product name and total quantity ordered for every product.
+- Include products that have never been ordered.
+- Display zero for products without orders.
+- Arrange the results from highest to lowest quantity.
+Tables — order_items, products
+Expected output — 15 rows
+ */
+
+ SELECT * FROM order_items;
+ SELECT * FROM products;
+
+SELECT p.product_id, p.product_name, COALESCE(SUM(o.quantity), 0) AS total_quantity
+FROM order_items AS o
+RIGHT JOIN products AS p
+ON p.product_id = o.product_id
+GROUP BY p.product_id, p.product_name
+ORDER BY total_quantity DESC;
