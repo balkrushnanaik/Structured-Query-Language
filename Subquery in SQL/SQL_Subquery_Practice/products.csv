@@ -1,0 +1,121 @@
+product_id,product_name,category,list_price,stock_quantity
+2001,Wireless Mouse,Electronics,649,120
+2002,Mechanical Keyboard,Electronics,2799,38
+2003,USB Hub,Electronics,899,4
+2004,Bluetooth Speaker,Electronics,1799,84
+2005,Power Bank,Electronics,1499,14
+2006,Fitness Watch,Electronics,3499,158
+2007,Webcam,Electronics,1899,44
+2008,Phone Tripod,Electronics,599,63
+2009,Wired Earphones,Electronics,499,20
+2010,Travel Charger,Electronics,999,50
+2011,Laptop Stand,Electronics,1299,49
+2012,Noise Cancelling Headphones,Electronics,4999,107
+2013,Tablet Case,Electronics,849,14
+2014,HDMI Cable,Electronics,349,113
+2015,Desk Microphone,Electronics,2199,72
+2016,Steel Lunch Box,Kitchen,650,49
+2017,Tea Strainer,Kitchen,99,128
+2018,Electric Kettle,Kitchen,1449,155
+2019,Glass Jar Set,Kitchen,549,15
+2020,Nonstick Tawa,Kitchen,949,98
+2021,Pressure Cooker,Kitchen,2199,23
+2022,Copper Bottle,Kitchen,899,103
+2023,Chopping Board,Kitchen,299,65
+2024,Measuring Cup Set,Kitchen,249,23
+2025,Mixer Grinder,Kitchen,3499,130
+2026,Silicone Spatula,Kitchen,149,66
+2027,Coffee Filter,Kitchen,499,47
+2028,Steel Bowl Set,Kitchen,699,7
+2029,Vegetable Peeler,Kitchen,129,88
+2030,Frying Pan,Kitchen,1199,94
+2031,Grid Notebook,Stationery,149,66
+2032,Black Gel Pen Set,Stationery,125,92
+2033,Sketchbook,Stationery,249,52
+2034,Weekly Planner,Stationery,399,30
+2035,Document Folder,Stationery,99,117
+2036,Colour Pencils,Stationery,299,129
+2037,Sticky Notes,Stationery,89,116
+2038,Pencil Case,Stationery,199,126
+2039,Whiteboard Markers,Stationery,189,115
+2040,A4 Paper Pack,Stationery,349,133
+2041,Highlighter Set,Stationery,179,26
+2042,Desk Organiser,Stationery,449,37
+2043,Scientific Calculator,Stationery,1199,8
+2044,Stapler,Stationery,159,95
+2045,Art Brush Set,Stationery,249,47
+2046,Yoga Mat,Fitness,899,103
+2047,Skipping Rope,Fitness,229,2
+2048,Resistance Bands,Fitness,499,63
+2049,Training Gloves,Fitness,399,98
+2050,Dumbbell Pair,Fitness,1699,9
+2051,Gym Bag,Fitness,999,46
+2052,Shaker Bottle,Fitness,349,19
+2053,Foam Roller,Fitness,749,113
+2054,Hand Gripper,Fitness,249,149
+2055,Running Belt,Fitness,459,75
+2056,Yoga Block,Fitness,329,28
+2057,Exercise Ball,Fitness,999,129
+2058,Kettlebell,Fitness,1999,116
+2059,Ankle Weights,Fitness,699,108
+2060,Push Up Bars,Fitness,549,133
+2061,Cotton Bedsheet,Home,1149,101
+2062,LED Desk Lamp,Home,999,15
+2063,Cushion Covers,Home,349,121
+2064,Wall Clock,Home,749,75
+2065,Bath Towel,Home,499,77
+2066,Curtain Pair,Home,1499,63
+2067,Bamboo Basket,Home,599,101
+2068,Shoe Rack,Home,1899,93
+2069,Coir Doormat,Home,299,78
+2070,Blanket,Home,1599,40
+2071,Laundry Hamper,Home,799,28
+2072,Storage Box,Home,329,115
+2073,Pillow Pair,Home,1099,142
+2074,Table Runner,Home,449,63
+2075,Clothes Hangers,Home,249,131
+2076,Cabin Backpack,Travel,1999,29
+2077,Neck Pillow,Travel,449,14
+2078,Passport Holder,Travel,349,148
+2079,Packing Cubes,Travel,699,78
+2080,Luggage Tag Set,Travel,149,14
+2081,Rain Cover,Travel,249,164
+2082,Duffel Bag,Travel,1549,104
+2083,Travel Pouch,Travel,479,64
+2084,Foldable Umbrella,Travel,649,134
+2085,Trolley Suitcase,Travel,3999,157
+2086,Travel Wallet,Travel,659,103
+2087,Daypack,Travel,1299,79
+2088,Insulated Flask,Travel,849,114
+2089,Eye Mask,Travel,199,153
+2090,Cable Pouch,Travel,329,144
+2091,Watering Can,Gardening,399,52
+2092,Steel Trowel,Gardening,229,74
+2093,Pruning Shears,Gardening,549,149
+2094,Potting Mix 5 kg,Gardening,299,45
+2095,Grow Bag Set,Gardening,449,60
+2096,Garden Gloves,Gardening,199,3
+2097,Basil Seeds,Gardening,79,144
+2098,Balcony Planter,Gardening,349,163
+2099,Hose Pipe 10 m,Gardening,899,7
+2100,Hand Rake,Gardening,249,67
+2101,Compost 2 kg,Gardening,189,42
+2102,Seedling Tray,Gardening,129,116
+2103,Spray Bottle,Gardening,159,119
+2104,Plant Support Set,Gardening,279,141
+2105,Garden Tool Kit,Gardening,1199,34
+2106,Aloe Face Wash,Personal Care,249,50
+2107,Coconut Shampoo,Personal Care,339,99
+2108,Bath Soap Pack,Personal Care,149,137
+2109,Sunscreen SPF 50,Personal Care,499,115
+2110,Herbal Toothpaste,Personal Care,99,32
+2111,Body Lotion,Personal Care,349,24
+2112,Neem Comb,Personal Care,129,144
+2113,Beard Trimmer,Personal Care,1599,62
+2114,Hand Cream,Personal Care,199,15
+2115,Lip Balm,Personal Care,119,52
+2116,Hair Conditioner,Personal Care,319,105
+2117,Face Towel Set,Personal Care,249,51
+2118,Shaving Kit,Personal Care,649,156
+2119,Electric Toothbrush,Personal Care,1299,155
+2120,Rose Water,Personal Care,169,11
